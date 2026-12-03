@@ -1,46 +1,6 @@
 {
  "runs": [
   {
-   "active": 2711,
-   "analysis": {
-    "llm": 0,
-    "llm_disabled": true,
-    "llm_error": null,
-    "model": null,
-    "personalised": {
-     "photocopy": 40,
-     "vehicles": 46
-    },
-    "rules": 2711
-   },
-   "attempts": 1,
-   "briefing": {
-    "picks": 6,
-    "source": "template"
-   },
-   "crawl": {
-    "closed": 349,
-    "complete": true,
-    "detail_errors": 0,
-    "details_disabled": false,
-    "listed": 1824,
-    "new": 90,
-    "organisations": 91,
-    "removed": 1,
-    "unchanged": 1699,
-    "updated": 35
-   },
-   "duration_seconds": 269,
-   "error": null,
-   "gem": {
-    "error": "no fresh GeM snapshot (data/gem_bids.json); run the 'GeM bids (this PC)' workflow"
-   },
-   "pruned": 0,
-   "requests": 217,
-   "started": "2026-11-03T08:28",
-   "status": "ok"
-  },
-  {
    "active": 2597,
    "analysis": {
     "llm": 0,
@@ -1987,6 +1947,50 @@
    },
    "started": "2026-12-03T15:25",
    "status": "ok"
+  },
+  {
+   "active": 379,
+   "analysis": {
+    "llm": 0,
+    "llm_disabled": true,
+    "llm_error": null,
+    "model": null,
+    "personalised": {
+     "photocopy": 9,
+     "vehicles": 2
+    },
+    "rules": 379
+   },
+   "attempts": 2,
+   "briefing": {
+    "picks": 6,
+    "source": "template"
+   },
+   "duration_seconds": 1330,
+   "eproc_error": "RuntimeError: GET https://eproc.rajasthan.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page failed after 3 attempts: HTTPSConnectionPool(host='eproc.rajasthan.gov.in', port=443): Max retries exceeded with url: /nicgep/app?page=FrontEndTendersByOrganisation&service=page (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.rajasthan.gov.in', port=443) at 0x7a49e65e3e60>, 'Connection to eproc.rajasthan.gov.in timed out. (connect timeout=60)'))",
+   "error": null,
+   "gem": {
+    "error": "no fresh GeM snapshot (data/gem_bids.json); run the 'GeM bids (this PC)' workflow"
+   },
+   "pruned": 0,
+   "requests": 0,
+   "shpp": {
+    "already_closed": 138,
+    "cancelled": 50,
+    "closed": 2,
+    "fetched_at": "2026-12-03T14:00",
+    "from_snapshot": true,
+    "listed": 188,
+    "new": 0,
+    "pages": 1,
+    "removed": 0,
+    "rows": 238,
+    "unchanged": 45,
+    "updated": 0,
+    "via": "web reader copy"
+   },
+   "started": "2026-12-04T02:33",
+   "status": "ok"
   }
  ],
  "tenders": {
@@ -2093,7 +2097,7 @@
   },
   "2022_JVVNL_270741_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -2206,7 +2210,7 @@
   },
   "2025_PHCJ_456206_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -2304,7 +2308,7 @@
   },
   "2025_PHCJ_463291_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -2402,7 +2406,7 @@
   },
   "2025_PHCJ_463684_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -2500,7 +2504,7 @@
   },
   "2025_PHCJ_466348_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -2598,7 +2602,7 @@
   },
   "2025_PHCJ_469956_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -2696,7 +2700,7 @@
   },
   "2025_PHCJ_469963_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -4410,20 +4414,20 @@
   },
   "2026_ADA_605370_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 1 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 1 दिन शेष",
+    "reason": "Not feasible yet: only 0 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "offline payment",
      "large contract: needs capital for machines/staff/stock"
     ],
@@ -6214,7 +6218,7 @@
   },
   "2026_ADA_606323_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -8042,19 +8046,19 @@
   },
   "2026_AUK_606408_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -8141,21 +8145,21 @@
   },
   "2026_AUK_606414_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "too large for a first order (stock funding)",
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी)",
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: too large for a first order (stock funding); licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: too large for a first order (stock funding); licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -8242,19 +8246,19 @@
   },
   "2026_AUK_606423_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -8341,7 +8345,7 @@
   },
   "2026_AVVNL_580086_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "needs A class and above registration",
      "above Rs 1 crore (no startup relaxation)"
@@ -16238,7 +16242,7 @@
   },
   "2026_BIDA_605925_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -16251,8 +16255,8 @@
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs AA class registration; above Rs 1 crore (no startup relaxation); only 4 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); AA class पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); केवल 4 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs AA class registration; above Rs 1 crore (no startup relaxation); only 3 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); AA class पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -16729,7 +16733,8 @@
    "published": "2026-11-03T09:00",
    "ref_no": "BLMCL/MD/JPR/2026-27/104",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_BLMCL_605246_1",
    "title": "Tender for Design Supply Build and Commission Operation and Maintenance Of 20 MLD extendable up to 25 MLD Reverse Osmosis RO Plant utilizing brackish water as input from Kapurdi and Jalipa Lignite Mines of BLMCL, District Barmer, Rajasthan"
   },
@@ -19320,7 +19325,7 @@
   },
   "2026_CEPWD_599438_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -19437,7 +19442,7 @@
   },
   "2026_CEPWD_599438_10": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -19554,7 +19559,7 @@
   },
   "2026_CEPWD_599438_11": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -19671,7 +19676,7 @@
   },
   "2026_CEPWD_599438_12": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -19788,7 +19793,7 @@
   },
   "2026_CEPWD_599438_13": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -19905,7 +19910,7 @@
   },
   "2026_CEPWD_599438_14": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -20022,7 +20027,7 @@
   },
   "2026_CEPWD_599438_15": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -20139,7 +20144,7 @@
   },
   "2026_CEPWD_599438_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)",
@@ -20258,7 +20263,7 @@
   },
   "2026_CEPWD_599438_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -20375,7 +20380,7 @@
   },
   "2026_CEPWD_599438_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -20492,7 +20497,7 @@
   },
   "2026_CEPWD_599438_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -20609,7 +20614,7 @@
   },
   "2026_CEPWD_599438_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -20726,7 +20731,7 @@
   },
   "2026_CEPWD_599438_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -20843,7 +20848,7 @@
   },
   "2026_CEPWD_599438_8": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -20960,7 +20965,7 @@
   },
   "2026_CEPWD_599438_9": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -28127,7 +28132,7 @@
   },
   "2026_CEPWD_600884_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -34991,7 +34996,7 @@
   },
   "2026_CEPWD_602756_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -35097,7 +35102,7 @@
   },
   "2026_CEPWD_602756_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -35203,7 +35208,7 @@
   },
   "2026_CEPWD_602756_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -35309,7 +35314,7 @@
   },
   "2026_CEPWD_602756_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -35415,7 +35420,7 @@
   },
   "2026_CEPWD_602756_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -35521,7 +35526,7 @@
   },
   "2026_CEPWD_602756_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -35627,7 +35632,7 @@
   },
   "2026_CEPWD_602756_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -35735,7 +35740,7 @@
   },
   "2026_CEPWD_602756_8": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -41325,7 +41330,7 @@
   },
   "2026_CEPWD_603043_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -41431,7 +41436,7 @@
   },
   "2026_CEPWD_603043_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -50434,7 +50439,7 @@
   },
   "2026_CEPWD_603354_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -50540,7 +50545,7 @@
   },
   "2026_CEPWD_603354_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -50646,7 +50651,7 @@
   },
   "2026_CEPWD_603354_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -50752,7 +50757,7 @@
   },
   "2026_CEPWD_603354_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -50858,7 +50863,7 @@
   },
   "2026_CEPWD_603354_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -50964,7 +50969,7 @@
   },
   "2026_CEPWD_603354_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -51070,7 +51075,7 @@
   },
   "2026_CEPWD_603354_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -67777,7 +67782,7 @@
   },
   "2026_CEPWD_603744_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -67894,7 +67899,7 @@
   },
   "2026_CEPWD_603744_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -68011,7 +68016,7 @@
   },
   "2026_CEPWD_603744_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -68128,7 +68133,7 @@
   },
   "2026_CEPWD_603744_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -68245,7 +68250,7 @@
   },
   "2026_CEPWD_603744_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -68362,7 +68367,7 @@
   },
   "2026_CEPWD_603744_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -68479,7 +68484,7 @@
   },
   "2026_CEPWD_603744_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -68596,7 +68601,7 @@
   },
   "2026_CEPWD_603745_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -68703,7 +68708,7 @@
   },
   "2026_CEPWD_603745_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -68810,7 +68815,7 @@
   },
   "2026_CEPWD_603745_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -68917,7 +68922,7 @@
   },
   "2026_CEPWD_603745_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)"
@@ -69026,7 +69031,7 @@
   },
   "2026_CEPWD_603745_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)"
@@ -69135,7 +69140,7 @@
   },
   "2026_CEPWD_603745_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)"
@@ -69244,7 +69249,7 @@
   },
   "2026_CEPWD_603745_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)"
@@ -69353,7 +69358,7 @@
   },
   "2026_CEPWD_603745_8": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -107734,7 +107739,7 @@
   },
   "2026_CEPWD_605546_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -107840,7 +107845,7 @@
   },
   "2026_CEPWD_605546_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -107946,7 +107951,7 @@
   },
   "2026_CEPWD_605546_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -145375,7 +145380,7 @@
    "last_changed": "2026-11-17T09:32",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "30e6a138f9c6f157",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T17:00",
    "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-CITY-AJMER",
    "organisation": "PWD - CE AND AS",
@@ -145383,7 +145388,8 @@
    "published": "2026-11-16T09:00",
    "ref_no": "NIT No 29 of 2026-27 of EE PWD City DN Ajmer",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_605907_1",
    "title": "Package No RJ-01-06/North/ML/2026-27"
   },
@@ -145479,7 +145485,7 @@
    "last_changed": "2026-11-17T09:32",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "9b40744074f7db88",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T17:00",
    "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-CITY-AJMER",
    "organisation": "PWD - CE AND AS",
@@ -145487,7 +145493,8 @@
    "published": "2026-11-16T09:00",
    "ref_no": "NIT No 29 of 2026-27 of EE PWD City DN Ajmer",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_605907_2",
    "title": "Package No RJ-01-07/North/ML/2026-27"
   },
@@ -145583,7 +145590,7 @@
    "last_changed": "2026-11-17T09:32",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "e8fc6742c42a6121",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T17:00",
    "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-CITY-AJMER",
    "organisation": "PWD - CE AND AS",
@@ -145591,7 +145598,8 @@
    "published": "2026-11-16T09:00",
    "ref_no": "NIT No 29 of 2026-27 of EE PWD City DN Ajmer",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_605907_3",
    "title": "Package No RJ-01-09/North/NP/2026-27"
   },
@@ -145687,7 +145695,7 @@
    "last_changed": "2026-11-17T09:32",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "a19303235f743cf8",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T17:00",
    "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-CITY-AJMER",
    "organisation": "PWD - CE AND AS",
@@ -145695,7 +145703,8 @@
    "published": "2026-11-16T09:00",
    "ref_no": "NIT No 29 of 2026-27 of EE PWD City DN Ajmer",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_605907_4",
    "title": "Package No RJ-01-14/ South/NP/2026-27"
   },
@@ -145791,7 +145800,7 @@
    "last_changed": "2026-11-17T09:32",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "536e4d8bcba682d5",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T17:00",
    "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-CITY-AJMER",
    "organisation": "PWD - CE AND AS",
@@ -145799,7 +145808,8 @@
    "published": "2026-11-16T09:00",
    "ref_no": "NIT No 29 of 2026-27 of EE PWD City DN Ajmer",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_605907_5",
    "title": "Remaining Work for Renewal and Rehabilitation work on various Nagar Parishad Roads Nagar Nigam Ajmer Package No RJ-01-09/ LSG/2022-23"
   },
@@ -145895,7 +145905,7 @@
    "last_changed": "2026-11-17T09:32",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "06235b8ecc5254b8",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T17:00",
    "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-CITY-AJMER",
    "organisation": "PWD - CE AND AS",
@@ -145903,7 +145913,8 @@
    "published": "2026-11-16T09:00",
    "ref_no": "NIT No 29 of 2026-27 of EE PWD City DN Ajmer",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_605907_6",
    "title": "Remaining Work for Renewal of Road with Construction of Divider (1) Sant Kanwar School to Ajay Nagar Modh (2)Nehru Nagar to Ramganj High School"
   },
@@ -146432,7 +146443,7 @@
   },
   "2026_CEPWD_605916_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -146638,19 +146649,21 @@
   },
   "2026_CEPWD_605930_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "above Rs 1 crore (no startup relaxation)"
+     "above Rs 1 crore (no startup relaxation)",
+     "only 5 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)"
+     "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); above Rs 1 crore (no startup relaxation)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); above Rs 1 crore (no startup relaxation); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -150420,7 +150433,7 @@
   },
   "2026_CEPWD_605986_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -150523,7 +150536,7 @@
   },
   "2026_CEPWD_605986_10": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -150624,7 +150637,7 @@
   },
   "2026_CEPWD_605986_11": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -150725,7 +150738,7 @@
   },
   "2026_CEPWD_605986_12": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -150826,7 +150839,7 @@
   },
   "2026_CEPWD_605986_13": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -150927,7 +150940,7 @@
   },
   "2026_CEPWD_605986_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -151028,7 +151041,7 @@
   },
   "2026_CEPWD_605986_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -151129,7 +151142,7 @@
   },
   "2026_CEPWD_605986_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -151230,7 +151243,7 @@
   },
   "2026_CEPWD_605986_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -151331,7 +151344,7 @@
   },
   "2026_CEPWD_605986_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -151432,7 +151445,7 @@
   },
   "2026_CEPWD_605986_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -151533,7 +151546,7 @@
   },
   "2026_CEPWD_605986_8": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -151634,7 +151647,7 @@
   },
   "2026_CEPWD_605986_9": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -152455,7 +152468,7 @@
   },
   "2026_CEPWD_606094_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -152557,7 +152570,7 @@
   },
   "2026_CEPWD_606094_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -158922,7 +158935,7 @@
    "last_changed": "2026-11-20T07:58",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "f02dbfb47fad3ae4",
-   "lots_in_group": 1,
+   "lots_in_group": null,
    "opening": "2026-12-04T16:00",
    "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-KISHANGARH",
    "organisation": "PWD - CE AND AS",
@@ -158930,7 +158943,8 @@
    "published": "2026-11-19T17:55",
    "ref_no": "NIT NO 16/2026-27 EE PWD DIV KISHANGARH",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_606188_1",
    "title": "Construction of Atal Path in Village Bandar Sindari (Risk and Cost)"
   },
@@ -159027,7 +159041,7 @@
    "last_changed": "2026-11-20T07:58",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "f4b4694ce545755a",
-   "lots_in_group": 1,
+   "lots_in_group": null,
    "opening": "2026-12-04T16:00",
    "org_chain": "PWD - CE AND AS||ACE - AJMER||SE-AJMER||EE-KISHANGARH",
    "organisation": "PWD - CE AND AS",
@@ -159035,7 +159049,8 @@
    "published": "2026-11-19T17:55",
    "ref_no": "NIT NO 16/2026-27 EE PWD DIV KISHANGARH",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_606188_2",
    "title": "Construction of Atal Path at Karkeri Village (Risk and Cost)"
   },
@@ -161127,7 +161142,7 @@
    "last_changed": "2026-11-24T10:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "d812bce130d0312f",
-   "lots_in_group": 3,
+   "lots_in_group": null,
    "opening": "2026-12-04T11:00",
    "org_chain": "PWD - CE AND AS||ACE - BIKANER||SE-SGNR||EE-SGNR",
    "organisation": "PWD - CE AND AS",
@@ -161135,7 +161150,8 @@
    "published": "2026-11-23T09:30",
    "ref_no": "NIT14_EE_SGNR",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_606340_1",
    "title": "Repair and Maintenance work in District Legal Services Sri Ganganagar"
   },
@@ -161228,7 +161244,7 @@
    "last_changed": "2026-11-24T10:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "a401c9ca8840a94e",
-   "lots_in_group": 3,
+   "lots_in_group": null,
    "opening": "2026-12-04T11:00",
    "org_chain": "PWD - CE AND AS||ACE - BIKANER||SE-SGNR||EE-SGNR",
    "organisation": "PWD - CE AND AS",
@@ -161236,7 +161252,8 @@
    "published": "2026-11-23T09:30",
    "ref_no": "NIT14_EE_SGNR",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_606340_2",
    "title": "Construction of 2 Rooms with verenda at Govt. Sr. Sec. School, Sardarsinghpur (Naggi) Sri Karanpur (Thar Yojna)"
   },
@@ -161329,7 +161346,7 @@
    "last_changed": "2026-11-24T10:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "a3544aec930891d3",
-   "lots_in_group": 3,
+   "lots_in_group": null,
    "opening": "2026-12-04T11:00",
    "org_chain": "PWD - CE AND AS||ACE - BIKANER||SE-SGNR||EE-SGNR",
    "organisation": "PWD - CE AND AS",
@@ -161337,7 +161354,8 @@
    "published": "2026-11-23T09:30",
    "ref_no": "NIT14_EE_SGNR",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_606340_3",
    "title": "Construction of Toilet blocks at Government Upper Primary School at Sardarsinghpur (Naggi) (Thar Yojna)"
   },
@@ -161430,7 +161448,7 @@
    "last_changed": "2026-11-24T10:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "6043c12b53c5fb10",
-   "lots_in_group": 3,
+   "lots_in_group": null,
    "opening": "2026-12-04T11:00",
    "org_chain": "PWD - CE AND AS||ACE - BIKANER||SE-SGNR||EE-SGNR",
    "organisation": "PWD - CE AND AS",
@@ -161438,7 +161456,8 @@
    "published": "2026-11-23T09:30",
    "ref_no": "NIT14_EE_SGNR",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_CEPWD_606340_4",
    "title": "Construction of Shelter Home at 36H (Naggi) Sri Karanpur (Thar Yojna)"
   },
@@ -162043,7 +162062,7 @@
   },
   "2026_CEPWD_606390_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -165596,7 +165615,7 @@
   },
   "2026_CEPWD_606459_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -165697,7 +165716,7 @@
   },
   "2026_CEPWD_606459_10": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -165798,7 +165817,7 @@
   },
   "2026_CEPWD_606459_11": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -165899,7 +165918,7 @@
   },
   "2026_CEPWD_606459_12": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166000,7 +166019,7 @@
   },
   "2026_CEPWD_606459_13": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166101,7 +166120,7 @@
   },
   "2026_CEPWD_606459_14": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166202,7 +166221,7 @@
   },
   "2026_CEPWD_606459_15": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166303,7 +166322,7 @@
   },
   "2026_CEPWD_606459_16": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166404,7 +166423,7 @@
   },
   "2026_CEPWD_606459_17": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166505,7 +166524,7 @@
   },
   "2026_CEPWD_606459_18": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166606,7 +166625,7 @@
   },
   "2026_CEPWD_606459_19": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166707,7 +166726,7 @@
   },
   "2026_CEPWD_606459_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166808,7 +166827,7 @@
   },
   "2026_CEPWD_606459_20": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -166909,7 +166928,7 @@
   },
   "2026_CEPWD_606459_21": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167010,7 +167029,7 @@
   },
   "2026_CEPWD_606459_22": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167111,7 +167130,7 @@
   },
   "2026_CEPWD_606459_27": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167212,7 +167231,7 @@
   },
   "2026_CEPWD_606459_28": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167313,7 +167332,7 @@
   },
   "2026_CEPWD_606459_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167414,7 +167433,7 @@
   },
   "2026_CEPWD_606459_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167515,7 +167534,7 @@
   },
   "2026_CEPWD_606459_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167616,7 +167635,7 @@
   },
   "2026_CEPWD_606459_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167717,7 +167736,7 @@
   },
   "2026_CEPWD_606459_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167818,7 +167837,7 @@
   },
   "2026_CEPWD_606459_8": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -167919,7 +167938,7 @@
   },
   "2026_CEPWD_606459_9": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -169524,19 +169543,19 @@
   },
   "2026_DAMJP_606164_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -171219,7 +171238,7 @@
   },
   "2026_DLB_584181_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -171846,7 +171865,8 @@
    "published": "2026-10-07T17:00",
    "ref_no": "E-NIT 29 ISWM",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_603361_1",
    "title": "Comprehensive Integrated Solid Waste Management facilities including Doorstep Secondary Collection Mechanical and Manual Road Sweeping Drain Cleaning Transportation to designated processing centers further Processing Disposal of the same for 5 Years"
   },
@@ -252732,7 +252752,7 @@
   },
   "2026_DLB_605397_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -253942,7 +253962,7 @@
   },
   "2026_DLB_605400_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -255451,7 +255471,7 @@
   },
   "2026_DLB_605410_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -255550,7 +255570,7 @@
   },
   "2026_DLB_605412_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -255649,7 +255669,7 @@
   },
   "2026_DLB_605417_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -255748,7 +255768,7 @@
   },
   "2026_DLB_605421_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -255847,7 +255867,7 @@
   },
   "2026_DLB_605423_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -255946,7 +255966,7 @@
   },
   "2026_DLB_605424_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -256144,7 +256164,7 @@
   },
   "2026_DLB_605427_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -256243,7 +256263,7 @@
   },
   "2026_DLB_605429_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -256771,7 +256791,7 @@
   },
   "2026_DLB_605433_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -266540,7 +266560,7 @@
   },
   "2026_DLB_605605_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -266553,8 +266573,8 @@
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs A class and above registration; above Rs 1 crore (no startup relaxation); only 5 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); A class and above पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); केवल 5 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs A class and above registration; above Rs 1 crore (no startup relaxation); only 4 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); A class and above पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); केवल 4 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -269106,7 +269126,7 @@
   },
   "2026_DLB_605658_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "only 4 days left"
@@ -269203,7 +269223,7 @@
   },
   "2026_DLB_605660_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -269303,7 +269323,7 @@
   },
   "2026_DLB_605660_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -269403,7 +269423,7 @@
   },
   "2026_DLB_605660_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -269503,7 +269523,7 @@
   },
   "2026_DLB_605666_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "only 4 days left"
@@ -269601,7 +269621,7 @@
   },
   "2026_DLB_605666_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "only 4 days left"
@@ -281489,7 +281509,7 @@
    "last_changed": "2026-11-17T09:32",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "6a371f6caafa104b",
-   "lots_in_group": 2,
+   "lots_in_group": null,
    "opening": "2026-12-04T16:00",
    "org_chain": "DLB||Dy.DR-Kota||Commissioner-Bundi",
    "organisation": "DLB",
@@ -281497,7 +281517,8 @@
    "published": "2026-11-17T09:15",
    "ref_no": "NPB/Nirman/2026-27/9266 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605955_1",
    "title": "Various development works (boundary wall, interlocking, drains, ticket counter, guard room, toilets, water cooler) at Naval Sagar, undertaken by the Bundi Municipal Council."
   },
@@ -281588,7 +281609,7 @@
    "last_changed": "2026-11-17T09:32",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "effbd4fbe6851441",
-   "lots_in_group": 2,
+   "lots_in_group": null,
    "opening": "2026-12-04T16:00",
    "org_chain": "DLB||Dy.DR-Kota||Commissioner-Bundi",
    "organisation": "DLB",
@@ -281596,7 +281617,8 @@
    "published": "2026-11-17T09:15",
    "ref_no": "NPB/Nirman/2026-27/9266 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605955_2",
    "title": "Repairing and Maintenance of Boundary wall of Nawal Sagar Bundi"
   },
@@ -281689,7 +281711,7 @@
    "last_changed": "2026-11-17T09:32",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "5c7ac92a2bbf09fc",
-   "lots_in_group": 2,
+   "lots_in_group": null,
    "opening": "2026-12-04T16:00",
    "org_chain": "DLB||Dy.DR-Kota||Commissioner-Bundi",
    "organisation": "DLB",
@@ -281697,7 +281719,8 @@
    "published": "2026-11-17T09:15",
    "ref_no": "NPB/Nirman/2026-27/9266 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605955_3",
    "title": "CCTV Camera Equipment Installation at Area of Nawal Sagar Bundi."
   },
@@ -281795,7 +281818,8 @@
    "published": "2026-11-17T09:40",
    "ref_no": "NPB/Nirman/2026-27/9267 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605956_1",
    "title": "Construction of ECO Cooling Centre at Old Municipal Council Bundi"
   },
@@ -281893,7 +281917,8 @@
    "published": "2026-11-17T09:45",
    "ref_no": "NPB/Nirman/2026-27/9268 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605957_1",
    "title": "Construction of Closed Combution Cremation furnance at Rotary Club and Red Cross Cremation at M.C. Bundi"
   },
@@ -281989,7 +282014,8 @@
    "published": "2026-11-17T10:45",
    "ref_no": "NPB/Nirman/2026-27/9272 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605958_1",
    "title": "Supply and Fixing of Single Phase Motor at Various Places at M.C. Bundi"
   },
@@ -282087,7 +282113,8 @@
    "published": "2026-11-17T11:50",
    "ref_no": "NPB/Nirman/2026-27/9269 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605960_1",
    "title": "Construction of the remaining drain on Chittorgarh Road, Ward No. 05."
   },
@@ -282484,7 +282511,8 @@
    "published": "2026-11-17T12:05",
    "ref_no": "NPB/Nirman/2026-27/9263 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605966_1",
    "title": "Operation and Maintenance of E and M services for Bundi Auditorium at Kumbha Stadium, Bundi for 24 month. (SH Operation of Audio and Video, Stage Lighting, Stage drapery System)"
   },
@@ -282672,7 +282700,7 @@
    "last_changed": "2026-11-19T08:11",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "92eaf3a11540008d",
-   "lots_in_group": 2,
+   "lots_in_group": null,
    "opening": "2026-12-04T14:00",
    "org_chain": "DLB||Dy.DR-Jodhpur||EO-Ranikhurd",
    "organisation": "DLB",
@@ -282680,7 +282708,8 @@
    "published": "2026-11-18T10:00",
    "ref_no": "Rani/V/2026-27",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605970_1",
    "title": "Work 1"
   },
@@ -282769,7 +282798,7 @@
    "last_changed": "2026-11-19T08:11",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "d0a89c33bb690b6a",
-   "lots_in_group": 2,
+   "lots_in_group": null,
    "opening": "2026-12-04T14:00",
    "org_chain": "DLB||Dy.DR-Jodhpur||EO-Ranikhurd",
    "organisation": "DLB",
@@ -282777,7 +282806,8 @@
    "published": "2026-11-18T10:00",
    "ref_no": "Rani/V/2026-27",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605970_2",
    "title": "Work 2"
   },
@@ -282866,7 +282896,7 @@
    "last_changed": "2026-11-19T08:11",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "7e56961266028ae4",
-   "lots_in_group": 2,
+   "lots_in_group": null,
    "opening": "2026-12-04T14:00",
    "org_chain": "DLB||Dy.DR-Jodhpur||EO-Ranikhurd",
    "organisation": "DLB",
@@ -282874,7 +282904,8 @@
    "published": "2026-11-18T10:00",
    "ref_no": "Rani/V/2026-27",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_605970_3",
    "title": "Work 3"
   },
@@ -285471,7 +285502,7 @@
    "last_changed": "2026-11-18T08:29",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "8db451924457e7a6",
-   "lots_in_group": 3,
+   "lots_in_group": null,
    "opening": "2026-12-04T16:00",
    "org_chain": "DLB||Dy.DR-Kota||Commissioner-Bundi",
    "organisation": "DLB",
@@ -285479,7 +285510,8 @@
    "published": "2026-11-17T17:45",
    "ref_no": "NPB/Nirman/2026-27/9278 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606009_1",
    "title": "Construction of a mens toilet in the Municipal Council area, near the cremation ground on Matunda Road, in the Gadariya Lohar settlement."
   },
@@ -285570,7 +285602,7 @@
    "last_changed": "2026-11-18T08:29",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "c8c8d2a5938e9c77",
-   "lots_in_group": 3,
+   "lots_in_group": null,
    "opening": "2026-12-04T16:00",
    "org_chain": "DLB||Dy.DR-Kota||Commissioner-Bundi",
    "organisation": "DLB",
@@ -285578,7 +285610,8 @@
    "published": "2026-11-17T17:45",
    "ref_no": "NPB/Nirman/2026-27/9278 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606009_2",
    "title": "Construction of a Womens toilet in the Municipal Council area, near the cremation ground on Matunda Road, in the Gadariya Lohar settlement."
   },
@@ -285669,7 +285702,7 @@
    "last_changed": "2026-11-18T08:29",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "e46025060773ee95",
-   "lots_in_group": 3,
+   "lots_in_group": null,
    "opening": "2026-12-04T16:00",
    "org_chain": "DLB||Dy.DR-Kota||Commissioner-Bundi",
    "organisation": "DLB",
@@ -285677,7 +285710,8 @@
    "published": "2026-11-17T17:45",
    "ref_no": "NPB/Nirman/2026-27/9278 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606009_3",
    "title": "Construction of a bathing facility near the cremation ground on Matunda Road, in the Gadariya Lohar settlement within the Municipal Council area."
   },
@@ -285768,7 +285802,7 @@
    "last_changed": "2026-11-18T08:29",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "a6d4679b7224580f",
-   "lots_in_group": 3,
+   "lots_in_group": null,
    "opening": "2026-12-04T16:00",
    "org_chain": "DLB||Dy.DR-Kota||Commissioner-Bundi",
    "organisation": "DLB",
@@ -285776,7 +285810,8 @@
    "published": "2026-11-17T17:45",
    "ref_no": "NPB/Nirman/2026-27/9278 Date 16.11.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606009_4",
    "title": "Construction of drains and CC (cement concrete) roads in the Gadharia Lohar settlement within the Municipal Council area."
   },
@@ -290519,7 +290554,7 @@
   },
   "2026_DLB_606025_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)"
     ],
@@ -293620,7 +293655,8 @@
    "published": "2026-11-19T10:00",
    "ref_no": "E16 5206",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606058_1",
    "title": "Rate contract for Maintenance of LED Street Lights and Road Light Lines in ULB area for one year"
   },
@@ -293727,7 +293763,7 @@
   },
   "2026_DLB_606061_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -293824,7 +293860,7 @@
   },
   "2026_DLB_606062_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -293921,7 +293957,7 @@
   },
   "2026_DLB_606063_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -294018,7 +294054,7 @@
   },
   "2026_DLB_606064_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -300675,7 +300711,7 @@
   },
   "2026_DLB_606125_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -300873,7 +300909,7 @@
   },
   "2026_DLB_606146_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -300971,7 +301007,7 @@
   },
   "2026_DLB_606146_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -301069,7 +301105,7 @@
   },
   "2026_DLB_606146_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -306265,7 +306301,7 @@
   },
   "2026_DLB_606234_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -310274,7 +310310,8 @@
    "published": "2026-11-20T13:30",
    "ref_no": "NIT No. 10/2026-27 (No. 1405)",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606262_1",
    "title": "Construction work of Boundary Wall for Nandi Shala on the land situated near the Cowshed of the Municipal Corporation area."
   },
@@ -311369,7 +311406,7 @@
   },
   "2026_DLB_606268_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -311665,7 +311702,7 @@
   },
   "2026_DLB_606278_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -311865,7 +311902,7 @@
   },
   "2026_DLB_606282_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -312261,7 +312298,7 @@
   },
   "2026_DLB_606286_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -312763,7 +312800,7 @@
   },
   "2026_DLB_606299_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -312956,13 +312993,14 @@
    "published": "2026-11-21T11:00",
    "ref_no": "10691-01",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606303_1",
    "title": "Construction of town hall at Sawai-Madhopur under CM budget announcement at Sawai Madhopur"
   },
   "2026_DLB_606304_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -312975,8 +313013,8 @@
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs C class and above registration; above Rs 1 crore (no startup relaxation); only 4 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); C class and above पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); केवल 4 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs C class and above registration; above Rs 1 crore (no startup relaxation); only 3 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); C class and above पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -313968,7 +314006,7 @@
   },
   "2026_DLB_606316_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -314066,7 +314104,7 @@
   },
   "2026_DLB_606317_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -314164,7 +314202,7 @@
   },
   "2026_DLB_606318_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -314262,7 +314300,7 @@
   },
   "2026_DLB_606319_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -314360,7 +314398,7 @@
   },
   "2026_DLB_606320_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -314857,7 +314895,7 @@
   },
   "2026_DLB_606372_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "needs D class and above registration",
      "only 4 days left"
@@ -314957,7 +314995,7 @@
   },
   "2026_DLB_606374_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "needs D class and above registration",
      "only 4 days left"
@@ -315057,7 +315095,7 @@
   },
   "2026_DLB_606383_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -315156,7 +315194,7 @@
   },
   "2026_DLB_606383_10": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -315255,7 +315293,7 @@
   },
   "2026_DLB_606383_11": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -315354,7 +315392,7 @@
   },
   "2026_DLB_606383_12": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -315453,7 +315491,7 @@
   },
   "2026_DLB_606383_13": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -315552,7 +315590,7 @@
   },
   "2026_DLB_606383_14": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -315651,7 +315689,7 @@
   },
   "2026_DLB_606383_15": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -315750,7 +315788,7 @@
   },
   "2026_DLB_606383_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -315849,7 +315887,7 @@
   },
   "2026_DLB_606383_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -315948,7 +315986,7 @@
   },
   "2026_DLB_606383_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -316047,7 +316085,7 @@
   },
   "2026_DLB_606383_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -316146,7 +316184,7 @@
   },
   "2026_DLB_606383_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -316245,7 +316283,7 @@
   },
   "2026_DLB_606383_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -316344,7 +316382,7 @@
   },
   "2026_DLB_606383_8": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -316443,7 +316481,7 @@
   },
   "2026_DLB_606383_9": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -316542,22 +316580,22 @@
   },
   "2026_DLB_606389_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "needs D class and above registration",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "D class and above पंजीकरण आवश्यक",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: needs D class and above registration; only 1 days left",
-    "reason_hi": "अभी संभव नहीं: D class and above पंजीकरण आवश्यक; केवल 1 दिन शेष",
+    "reason": "Not feasible yet: needs D class and above registration; only 0 days left",
+    "reason_hi": "अभी संभव नहीं: D class and above पंजीकरण आवश्यक; केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "offline payment"
     ],
     "sector": "Urban Development",
@@ -316839,7 +316877,7 @@
   },
   "2026_DLB_606395_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -316934,7 +316972,7 @@
   },
   "2026_DLB_606396_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed",
@@ -317132,7 +317170,7 @@
   },
   "2026_DLB_606401_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -317316,7 +317354,8 @@
    "published": "2026-11-23T18:00",
    "ref_no": "135 EXECUTIVE ENGINEER MURLIPURA ZONE",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606405_1",
    "title": "SEWER LINE LAYING AND ROAD CONSTRUCTION WORK IN YAGYADAT NAGAR-PRATHAM EXTENSION IN WARD NO. 13"
   },
@@ -317715,13 +317754,14 @@
    "published": "2026-11-23T18:00",
    "ref_no": "59 EXECUTIVE ENGINEER MANSAROVAR ZONE",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606415_1",
    "title": "WORK OF LAYING ROAD AND INTERLOCKING TILES NEAR MEERA MARG JAIN TEMPLE IN WARD NO. 42 OF MANSAROVAR ZONE."
   },
   "2026_DLB_606417_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -317911,7 +317951,8 @@
    "published": "2026-11-24T10:00",
    "ref_no": "52 EXECUTIVE ENGINEER ADARSH NAGAR ZONE",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606418_1",
    "title": "TILES, C.C., PAINTING AND OTHER REPAIR WORK IN VARIOUS PARKS UNDER ADARSH NAGAR ZONE JURISDICTION."
   },
@@ -318009,13 +318050,14 @@
    "published": "2026-11-23T18:00",
    "ref_no": "60 EXECUTIVE ENGINEER MANSAROVAR ZONE",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606422_1",
    "title": "DAMAR ROAD CONSTRUCTION WORK IN WARD NO. 40,41, 42, 46 AND 48 OF MANSAROVAR ZONE."
   },
   "2026_DLB_606424_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -318113,22 +318155,22 @@
   },
   "2026_DLB_606425_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "needs D class and above registration",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "D class and above पंजीकरण आवश्यक",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: needs D class and above registration; only 1 days left",
-    "reason_hi": "अभी संभव नहीं: D class and above पंजीकरण आवश्यक; केवल 1 दिन शेष",
+    "reason": "Not feasible yet: needs D class and above registration; only 0 days left",
+    "reason_hi": "अभी संभव नहीं: D class and above पंजीकरण आवश्यक; केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "offline payment"
     ],
     "sector": "Consultancy",
@@ -318211,7 +318253,7 @@
   },
   "2026_DLB_606437_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -318311,7 +318353,7 @@
   },
   "2026_DLB_606440_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed",
@@ -318411,7 +318453,7 @@
   },
   "2026_DLB_606440_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -318509,7 +318551,7 @@
   },
   "2026_DLB_606440_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -318607,7 +318649,7 @@
   },
   "2026_DLB_606440_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -318705,7 +318747,7 @@
   },
   "2026_DLB_606440_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -318803,7 +318845,7 @@
   },
   "2026_DLB_606440_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -318901,7 +318943,7 @@
   },
   "2026_DLB_606440_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -319192,25 +319234,26 @@
    "published": "2026-11-24T14:00",
    "ref_no": "onlinenit21/2026-27",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606442_1",
    "title": "work no. 01"
   },
   "2026_DLB_606446_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 4 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 4 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 3 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -319294,7 +319337,7 @@
   },
   "2026_DLB_606450_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -319775,7 +319818,7 @@
    "last_changed": "2026-11-25T09:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "fafb54b6703e907f",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T10:00",
    "org_chain": "DLB||Dy.DR-Ajmer||Commissioner-Bhilwara",
    "organisation": "DLB",
@@ -319783,7 +319826,8 @@
    "published": "2026-11-24T14:00",
    "ref_no": "1360Civil06Work",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606455_1",
    "title": "Construction of Rain Water-recharging units in Nagar Palika Area Peeplu"
   },
@@ -319873,7 +319917,7 @@
    "last_changed": "2026-11-25T09:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "310bf5dd10859ed3",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T10:00",
    "org_chain": "DLB||Dy.DR-Ajmer||Commissioner-Bhilwara",
    "organisation": "DLB",
@@ -319881,7 +319925,8 @@
    "published": "2026-11-24T14:00",
    "ref_no": "1360Civil06Work",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606455_2",
    "title": "Construction Work of drain in ward no. 13 From Ghana Chauraha to towards Dak bangla Municpality Area Nagar Palika Peeplu"
   },
@@ -319971,7 +320016,7 @@
    "last_changed": "2026-11-25T09:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "6d6582b21c1b8666",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T10:00",
    "org_chain": "DLB||Dy.DR-Ajmer||Commissioner-Bhilwara",
    "organisation": "DLB",
@@ -319979,7 +320024,8 @@
    "published": "2026-11-24T14:00",
    "ref_no": "1360Civil06Work",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606455_3",
    "title": "Construction Work of drain in Mohanabad (Ward no. 14) From House of Pradhan Jat-Suraj Jat to towards Canal Municpality Area Nagar Palika Peeplu"
   },
@@ -320069,7 +320115,7 @@
    "last_changed": "2026-11-25T09:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "330e02b97de93f26",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T10:00",
    "org_chain": "DLB||Dy.DR-Ajmer||Commissioner-Bhilwara",
    "organisation": "DLB",
@@ -320077,7 +320123,8 @@
    "published": "2026-11-24T14:00",
    "ref_no": "1360Civil06Work",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606455_4",
    "title": "Construction Work of drain in Nathri (Ward no. 06) Municpality Area Nagar Palika Peeplu"
   },
@@ -320167,7 +320214,7 @@
    "last_changed": "2026-11-25T09:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "d9d6816139d98453",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T10:00",
    "org_chain": "DLB||Dy.DR-Ajmer||Commissioner-Bhilwara",
    "organisation": "DLB",
@@ -320175,7 +320222,8 @@
    "published": "2026-11-24T14:00",
    "ref_no": "1360Civil06Work",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606455_5",
    "title": "Providing and erection direction and place identification retro-reflectorised sign board as per requirement in Municpality Area Nagar Palika Peeplu"
   },
@@ -320265,7 +320313,7 @@
    "last_changed": "2026-11-25T09:53",
    "last_seen": "2026-11-25T09:53",
    "listing_hash": "f864cba2956d5940",
-   "lots_in_group": 5,
+   "lots_in_group": null,
    "opening": "2026-12-04T10:00",
    "org_chain": "DLB||Dy.DR-Ajmer||Commissioner-Bhilwara",
    "organisation": "DLB",
@@ -320273,7 +320321,8 @@
    "published": "2026-11-24T14:00",
    "ref_no": "1360Civil06Work",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_DLB_606455_6",
    "title": "Construction Work of Toilet, Urinals and repairing work of Municpality building of Nagar Palika Peeplu"
   },
@@ -321289,7 +321338,7 @@
   },
   "2026_DoIT_577218_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -329655,22 +329704,22 @@
   },
   "2026_FORES_606443_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 1 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 1 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 0 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "offline payment"
     ],
     "sector": "Buildings & Civil",
@@ -330992,7 +331041,7 @@
   },
   "2026_HPPAR_606041_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -331089,7 +331138,7 @@
   },
   "2026_HPPAR_606047_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -331186,7 +331235,7 @@
   },
   "2026_HPPAR_606052_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -331283,7 +331332,7 @@
   },
   "2026_HPPAR_606066_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -336085,7 +336134,8 @@
    "published": "2026-11-14T11:00",
    "ref_no": "21/2026-27",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_JDAJP_605878_1",
    "title": "Event Management work for Two Year"
   },
@@ -336393,7 +336443,7 @@
   },
   "2026_JDAJP_606019_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -336406,8 +336456,8 @@
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs AA class registration; above Rs 1 crore (no startup relaxation)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); AA class पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs AA class registration; above Rs 1 crore (no startup relaxation); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); AA class पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -336492,7 +336542,7 @@
   },
   "2026_JDAJP_606266_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -336896,7 +336946,7 @@
   },
   "2026_JDAJP_606302_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -337197,7 +337247,7 @@
   },
   "2026_JDAJP_606351_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -337296,7 +337346,7 @@
   },
   "2026_JDAJP_606370_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -337395,7 +337445,7 @@
   },
   "2026_JDAJP_606373_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -337494,7 +337544,7 @@
   },
   "2026_JDAJP_606375_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -337593,7 +337643,7 @@
   },
   "2026_JDAJP_606438_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -337693,7 +337743,7 @@
   },
   "2026_JDAJP_606449_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -339033,7 +339083,7 @@
   },
   "2026_JLNMC_605599_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
@@ -340315,7 +340365,7 @@
   },
   "2026_JMRC_606045_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "about Rs 14,859 cash needed to bid",
@@ -340416,7 +340466,7 @@
   },
   "2026_JMRC_606053_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -340507,7 +340557,7 @@
   },
   "2026_JMRC_606126_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -340598,7 +340648,7 @@
   },
   "2026_JMRC_606135_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -340689,7 +340739,7 @@
   },
   "2026_JMRC_606158_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -340780,7 +340830,7 @@
   },
   "2026_JMRC_606385_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -340885,14 +340935,18 @@
   },
   "2026_JRRSU_606293_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "maybe",
+    "analysed_at": "2026-12-04T02:33",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "in Jaipur, upfront about Rs 1,000",
-    "reason_hi": "Jaipur में, शुरुआती खर्च लगभग ₹1,000",
-    "relevance": 55,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "offline payment"
     ],
@@ -340976,19 +341030,21 @@
   },
   "2026_JSCL_604881_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
      "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -341092,19 +341148,21 @@
   },
   "2026_JSCL_604888_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "too large for a first order (stock funding)",
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
      "पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी)",
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: too large for a first order (stock funding); licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: too large for a first order (stock funding); licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -342620,7 +342678,8 @@
    "published": "2026-09-29T17:30",
    "ref_no": "TN 3022",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_JVVNL_601717_1",
    "title": "16 kVA 11/0.433 KV THREE PHASE ALUMINIUM WOUND ENERGY EFFICIENTT LEVEL-2 (2-STAR) RATING COMPLETELY SELFPROTECTED (CSP) DISTRIBUTION TRANSFORMERS WITH HAVING PROVISION OF LT BUSHING BOX"
   },
@@ -367453,24 +367512,24 @@
   },
   "2026_MEDIC_606346_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "too large for a first order (stock funding)",
      "licence / OEM authorisation likely needed",
-     "only 2 days left"
+     "only 1 days left"
     ],
     "blockers_hi": [
      "पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी)",
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 2 दिन शेष"
+     "केवल 1 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: too large for a first order (stock funding); licence / OEM authorisation likely needed; only 2 days left",
-    "reason_hi": "अभी संभव नहीं: पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 2 दिन शेष",
+    "reason": "Not feasible yet: too large for a first order (stock funding); licence / OEM authorisation likely needed; only 1 days left",
+    "reason_hi": "अभी संभव नहीं: पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 1 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 2 days",
+     "closes in 1 days",
      "offline payment"
     ],
     "sector": "Healthcare & Medical",
@@ -367552,20 +367611,20 @@
   },
   "2026_MEDIC_606347_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "only 2 days left"
+     "only 1 days left"
     ],
     "blockers_hi": [
-     "केवल 2 दिन शेष"
+     "केवल 1 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 2 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 2 दिन शेष",
+    "reason": "Not feasible yet: only 1 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 1 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 2 days",
+     "closes in 1 days",
      "offline payment"
     ],
     "sector": "Healthcare & Medical",
@@ -367647,24 +367706,24 @@
   },
   "2026_MEDIC_606348_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "too large for a first order (stock funding)",
      "licence / OEM authorisation likely needed",
-     "only 2 days left"
+     "only 1 days left"
     ],
     "blockers_hi": [
      "पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी)",
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 2 दिन शेष"
+     "केवल 1 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: too large for a first order (stock funding); licence / OEM authorisation likely needed; only 2 days left",
-    "reason_hi": "अभी संभव नहीं: पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 2 दिन शेष",
+    "reason": "Not feasible yet: too large for a first order (stock funding); licence / OEM authorisation likely needed; only 1 days left",
+    "reason_hi": "अभी संभव नहीं: पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 1 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 2 days",
+     "closes in 1 days",
      "offline payment"
     ],
     "sector": "Healthcare & Medical",
@@ -367746,7 +367805,7 @@
   },
   "2026_MEDIC_606355_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -367853,7 +367912,7 @@
   },
   "2026_MEDIC_606355_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -367960,7 +368019,7 @@
   },
   "2026_MEDIC_606355_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -368368,20 +368427,20 @@
   },
   "2026_MEDIC_606394_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "only 2 days left"
+     "only 1 days left"
     ],
     "blockers_hi": [
-     "केवल 2 दिन शेष"
+     "केवल 1 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 2 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 2 दिन शेष",
+    "reason": "Not feasible yet: only 1 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 1 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 2 days",
+     "closes in 1 days",
      "value not disclosed",
      "offline payment"
     ],
@@ -372949,7 +373008,7 @@
   },
   "2026_NATB_606341_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -373052,7 +373111,7 @@
   },
   "2026_NATB_606341_10": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs E2 class and above registration",
@@ -373152,7 +373211,7 @@
   },
   "2026_NATB_606341_11": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -373252,7 +373311,7 @@
   },
   "2026_NATB_606341_12": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -373352,7 +373411,7 @@
   },
   "2026_NATB_606341_13": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -373452,7 +373511,7 @@
   },
   "2026_NATB_606341_14": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -373552,7 +373611,7 @@
   },
   "2026_NATB_606341_15": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -373652,7 +373711,7 @@
   },
   "2026_NATB_606341_16": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -373752,7 +373811,7 @@
   },
   "2026_NATB_606341_17": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -373852,7 +373911,7 @@
   },
   "2026_NATB_606341_18": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -373952,7 +374011,7 @@
   },
   "2026_NATB_606341_19": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -374052,7 +374111,7 @@
   },
   "2026_NATB_606341_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -374153,7 +374212,7 @@
   },
   "2026_NATB_606341_20": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration",
@@ -374253,7 +374312,7 @@
   },
   "2026_NATB_606341_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -374354,7 +374413,7 @@
   },
   "2026_NATB_606341_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -374454,7 +374513,7 @@
   },
   "2026_NATB_606341_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -374554,7 +374613,7 @@
   },
   "2026_NATB_606341_6": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs E1 class registration",
@@ -374654,7 +374713,7 @@
   },
   "2026_NATB_606341_7": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -374754,7 +374813,7 @@
   },
   "2026_NATB_606341_8": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -374854,7 +374913,7 @@
   },
   "2026_NATB_606341_9": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -374954,7 +375013,7 @@
   },
   "2026_PHCJA_598863_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -392617,7 +392676,7 @@
   },
   "2026_PHCJA_605849_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -394832,7 +394891,7 @@
   },
   "2026_PHCJA_606065_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -394932,7 +394991,7 @@
   },
   "2026_PHCJA_606065_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -395032,7 +395091,7 @@
   },
   "2026_PHCJA_606065_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -395132,7 +395191,7 @@
   },
   "2026_PHCJA_606065_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -395232,7 +395291,7 @@
   },
   "2026_PHCJA_606065_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -396041,7 +396100,7 @@
   },
   "2026_PHCJA_606099_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -396140,7 +396199,7 @@
   },
   "2026_PHCJA_606100_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -396340,7 +396399,7 @@
   },
   "2026_PHCJA_606128_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -396439,7 +396498,7 @@
   },
   "2026_PHCJA_606131_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -396538,7 +396597,7 @@
   },
   "2026_PHCJA_606132_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -396636,7 +396695,7 @@
   },
   "2026_PHCJA_606134_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -396735,7 +396794,7 @@
   },
   "2026_PHCJA_606138_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -396834,7 +396893,7 @@
   },
   "2026_PHCJA_606139_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -396933,7 +396992,7 @@
   },
   "2026_PHCJA_606142_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -397032,7 +397091,7 @@
   },
   "2026_PHCJA_606143_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -398040,7 +398099,7 @@
   },
   "2026_PHCJA_606221_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -398233,13 +398292,14 @@
    "published": "2026-11-20T13:00",
    "ref_no": "NIT 26/2026-27",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_PHCJA_606244_1",
    "title": "Repair and Preventive Maintenance of pipelines (leakages and Pollution control) Valve operation in City Sub Division VI (North) Banipark Jaipur"
   },
   "2026_PHCJA_606271_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -398339,7 +398399,7 @@
   },
   "2026_PHCJA_606271_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -398439,7 +398499,7 @@
   },
   "2026_PHCJA_606271_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -398539,7 +398599,7 @@
   },
   "2026_PHCJA_606271_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -398740,7 +398800,7 @@
   },
   "2026_PHCJA_606273_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -398840,7 +398900,7 @@
   },
   "2026_PHCJA_606273_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -398940,7 +399000,7 @@
   },
   "2026_PHCJA_606273_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -399040,7 +399100,7 @@
   },
   "2026_PHCJA_606273_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -399140,7 +399200,7 @@
   },
   "2026_PHCJA_606276_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -399239,7 +399299,7 @@
   },
   "2026_PHCJA_606326_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -399339,7 +399399,7 @@
   },
   "2026_PHCJA_606326_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -399439,7 +399499,7 @@
   },
   "2026_PHCJA_606326_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -399539,7 +399599,7 @@
   },
   "2026_PHCJA_606326_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -399740,7 +399800,7 @@
   },
   "2026_PHCJA_606402_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -399839,7 +399899,7 @@
   },
   "2026_PHCJO_594733_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -409202,7 +409262,7 @@
   },
   "2026_PHCJO_606141_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -409215,11 +409275,11 @@
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs C class and above registration; too large for a first order (stock funding); licence / OEM authorisation likely needed; only 1 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); C class and above पंजीकरण आवश्यक; पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 1 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs C class and above registration; too large for a first order (stock funding); licence / OEM authorisation likely needed; only 0 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); C class and above पंजीकरण आवश्यक; पहले ऑर्डर के लिए बहुत बड़ा (माल हेतु पूंजी); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "offline payment"
     ],
     "sector": "Buildings & Civil",
@@ -409503,7 +409563,7 @@
   },
   "2026_PHCJO_606337_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -409703,7 +409763,7 @@
   },
   "2026_PHCJO_606428_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration"
@@ -409799,7 +409859,7 @@
   },
   "2026_PHCJO_606429_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs D class and above registration"
@@ -409895,7 +409955,7 @@
   },
   "2026_PHCJO_606430_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -409993,7 +410053,7 @@
   },
   "2026_PHCJO_606431_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -410091,7 +410151,7 @@
   },
   "2026_PHCJO_606432_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -410189,7 +410249,7 @@
   },
   "2026_PHCJO_606433_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration"
@@ -410285,7 +410345,7 @@
   },
   "2026_PHCJO_606435_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs C class and above registration",
@@ -410383,7 +410443,7 @@
   },
   "2026_PHCJ_538133_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -411686,7 +411746,7 @@
   },
   "2026_PRD_606447_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -412687,7 +412747,7 @@
   },
   "2026_RAJHC_606329_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -412985,7 +413045,7 @@
   },
   "2026_RCDF_582570_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)"
     ],
@@ -421132,7 +421192,8 @@
    "published": "2026-11-23T09:00",
    "ref_no": "NIT NO 41334_41 DATED 20/11/2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_RCDF_606328_1",
    "title": "Supply of Conversion of surplus milk into ag-mark ghee (grade special) and ISI mark SMP (Standard grade)"
   },
@@ -421240,7 +421301,7 @@
   },
   "2026_RCDF_606334_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "needs C class and above registration",
      "only 1 days left"
@@ -435038,7 +435099,7 @@
   },
   "2026_RIICO_606140_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -435949,17 +436010,19 @@
   },
   "2026_RISL_605117_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "above Rs 1 crore (no startup relaxation)"
+     "above Rs 1 crore (no startup relaxation)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)"
+     "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation)",
-    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
+    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -436143,7 +436206,7 @@
   },
   "2026_RISL_605582_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -436438,7 +436501,7 @@
   },
   "2026_RISL_605983_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -436537,7 +436600,7 @@
   },
   "2026_RISL_605988_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -436636,7 +436699,7 @@
   },
   "2026_RISL_606026_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -440603,7 +440666,8 @@
    "published": "2026-10-08T18:00",
    "ref_no": "F.8() RMSCL EPM M5 NIB961 2026 27 893 Date 08.10.2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_RMSCL_603550_1",
    "title": "DENTAL CHAIR AND DENTAL X RAY"
   },
@@ -441120,7 +441184,7 @@
   },
   "2026_RMSCL_605554_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
@@ -441219,7 +441283,7 @@
   },
   "2026_RMSCL_605620_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
@@ -442521,20 +442585,20 @@
   },
   "2026_RNTMC_606343_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 1 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 1 दिन शेष",
+    "reason": "Not feasible yet: only 0 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -442618,20 +442682,20 @@
   },
   "2026_RNTMC_606343_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 1 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 1 दिन शेष",
+    "reason": "Not feasible yet: only 0 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -442717,20 +442781,20 @@
   },
   "2026_RNTMC_606343_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 1 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 1 दिन शेष",
+    "reason": "Not feasible yet: only 0 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -442814,20 +442878,20 @@
   },
   "2026_RNTMC_606343_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 1 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 1 दिन शेष",
+    "reason": "Not feasible yet: only 0 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -443423,7 +443487,7 @@
   },
   "2026_RPHCC_606381_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -443525,7 +443589,7 @@
   },
   "2026_RPHCC_606381_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -443626,7 +443690,7 @@
   },
   "2026_RPHCC_606381_3": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -443727,7 +443791,7 @@
   },
   "2026_RPHCC_606381_4": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -443828,7 +443892,7 @@
   },
   "2026_RPHCC_606381_5": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -445735,7 +445799,7 @@
   },
   "2026_RRVPN_590148_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -446633,7 +446697,7 @@
   },
   "2026_RRVPN_601725_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -446993,7 +447057,7 @@
   },
   "2026_RRVPN_601916_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -448211,7 +448275,7 @@
   },
   "2026_RRVUN_558763_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -448551,7 +448615,7 @@
   },
   "2026_RRVUN_570616_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -455978,17 +456042,19 @@
   },
   "2026_RRVUN_605225_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "value not disclosed",
@@ -456971,7 +457037,7 @@
   },
   "2026_RRVUN_605909_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -457166,7 +457232,7 @@
   },
   "2026_RRVUN_605915_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -457462,7 +457528,7 @@
   },
   "2026_RRVUN_606130_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -457557,7 +457623,7 @@
   },
   "2026_RRVUN_606145_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -466430,7 +466496,8 @@
    "published": "2026-11-14T10:00",
    "ref_no": "22/2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_RSBCL_605829_1",
    "title": "BID Invitation for hiring of godown on lease at Ajmer Makhupura district headquater."
   },
@@ -466528,7 +466595,8 @@
    "published": "2026-11-14T10:00",
    "ref_no": "23/2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_RSBCL_605832_1",
    "title": "BID Invitation for hiring of godown on lease at Sujangarh district headquater."
   },
@@ -466626,7 +466694,8 @@
    "published": "2026-11-14T10:00",
    "ref_no": "24/2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_RSBCL_605835_1",
    "title": "BID Invitation for hiring of godown on lease at Udaipur Balicha district headquater."
   },
@@ -466724,7 +466793,8 @@
    "published": "2026-11-14T10:00",
    "ref_no": "25/2026",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_RSBCL_605840_1",
    "title": "BID Invitation for hiring of godown on lease at Bikaner district headquater."
   },
@@ -467356,7 +467426,7 @@
   },
   "2026_RSGSM_606129_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)"
     ],
@@ -468582,7 +468652,7 @@
   },
   "2026_RSMML_606067_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -476416,7 +476486,7 @@
   },
   "2026_RSRDC_605927_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -478099,7 +478169,7 @@
   },
   "2026_RSRTC_604640_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
@@ -478112,8 +478182,8 @@
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; about Rs 153,408,400 cash needed to bid",
-    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; बोली के लिए लगभग ₹153,408,400 नकद चाहिए",
+    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; about Rs 153,408,400 cash needed to bid; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; बोली के लिए लगभग ₹153,408,400 नकद चाहिए; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -483561,7 +483631,7 @@
   },
   "2026_RTDC_604805_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
@@ -485729,7 +485799,7 @@
   },
   "2026_RUHS_602682_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -485836,7 +485906,7 @@
   },
   "2026_RUHS_602682_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -486042,7 +486112,7 @@
   },
   "2026_RUHS_602866_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -486149,7 +486219,7 @@
   },
   "2026_RUHS_602866_2": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -486256,7 +486326,7 @@
   },
   "2026_RUHS_602905_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed"
@@ -487245,23 +487315,24 @@
    "published": "2026-11-16T12:00",
    "ref_no": "Cleaning/2026/2756",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_RUHS_605908_1",
    "title": "Cleaning work with Machine and Material at Govt RDBP Jaipuria Hospital Jaipur"
   },
   "2026_RUHS_606174_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 4 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 4 दिन शेष",
+    "reason": "Not feasible yet: only 3 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -490883,7 +490954,7 @@
   },
   "2026_SMSMC_604571_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -490987,7 +491058,7 @@
   },
   "2026_SMSMC_605099_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)"
     ],
@@ -493231,7 +493302,7 @@
   },
   "2026_TECET_601412_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -493338,7 +493409,7 @@
   },
   "2026_TECET_601421_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -493445,7 +493516,7 @@
   },
   "2026_TECET_601427_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)"
     ],
@@ -493550,7 +493621,7 @@
   },
   "2026_TECET_601437_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -493657,7 +493728,7 @@
   },
   "2026_TECET_601439_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -493764,7 +493835,7 @@
   },
   "2026_TECET_601440_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -493871,7 +493942,7 @@
   },
   "2026_TECET_601442_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -493978,7 +494049,7 @@
   },
   "2026_TECET_601444_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -494085,7 +494156,7 @@
   },
   "2026_TECET_601445_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -494192,7 +494263,7 @@
   },
   "2026_TECET_602832_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -494299,7 +494370,7 @@
   },
   "2026_TECET_602839_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -496661,7 +496732,7 @@
   },
   "2026_UITBH_605555_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -501358,7 +501429,7 @@
   },
   "2026_UITBR_606269_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -501553,7 +501624,8 @@
    "published": "2026-11-24T10:00",
    "ref_no": "online nit 58(2026-2027)01bharatpur Development Authorit",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_UITBR_606436_1",
    "title": "Construction of Drain from Krishi Upaj Mandi to Sector 03 GSS Park via RNFCD Area, Kumer Road."
   },
@@ -501856,13 +501928,14 @@
    "published": "2026-11-18T09:30",
    "ref_no": "Nit No EE/14/2026-27",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "2026_UITDB_605980_1",
    "title": "Drain work Near Lalsot road khadi Bhandar to N.H. Lalsot Byepass Pulleya Gatlav Road, Dausa. EE/14/2026-27"
   },
   "2026_UITDB_606013_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -513452,7 +513525,7 @@
   },
   "2026_UITUD_605989_1": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs B class and above registration",
@@ -614324,7 +614397,7 @@
   },
   "Goods/2026-27/0001/004": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -614361,7 +614434,7 @@
    "family": "Goods/2026-27/0001/004",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "306a626b9c2736a7",
    "lots_in_group": null,
    "opening": null,
@@ -614377,7 +614450,7 @@
   },
   "Goods/2026-27/0003/188": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 1 days left"
     ],
@@ -614416,7 +614489,7 @@
    "family": "Goods/2026-27/0003/188",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "95d397ab06956e43",
    "lots_in_group": null,
    "opening": null,
@@ -614432,7 +614505,7 @@
   },
   "Goods/2026-27/0006/188": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 1 days left"
     ],
@@ -614473,7 +614546,7 @@
    "family": "Goods/2026-27/0006/188",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "093d90a57ef85252",
    "lots_in_group": null,
    "opening": null,
@@ -614489,7 +614562,7 @@
   },
   "Goods/2026-27/0007/4052": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 4 days left"
     ],
@@ -614529,7 +614602,7 @@
    "family": "Goods/2026-27/0007/4052",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "f4e7c54331bba256",
    "lots_in_group": null,
    "opening": null,
@@ -614545,7 +614618,7 @@
   },
   "Goods/2026-27/0012/045": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -614580,7 +614653,7 @@
    "family": "Goods/2026-27/0012/045",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "cb744f99c9c596d7",
    "lots_in_group": null,
    "opening": null,
@@ -614598,7 +614671,7 @@
   },
   "Goods/2026-27/0012/103": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -614633,7 +614706,7 @@
    "family": "Goods/2026-27/0012/103",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "d7bb54688eae1899",
    "lots_in_group": null,
    "opening": null,
@@ -614692,7 +614765,7 @@
    "family": "Goods/2026-27/0013/004",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "b174d84081bad015",
    "lots_in_group": null,
    "opening": null,
@@ -614702,13 +614775,14 @@
    "published": "2026-12-03T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "Goods/2026-27/0013/004",
    "title": "Procurement of Colour Doppler Ultrasound Machine for animal disease diagnosis"
   },
   "Goods/2026-27/0014/007": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 1 days left"
     ],
@@ -614747,7 +614821,7 @@
    "family": "Goods/2026-27/0014/007",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "14e46dbc18e940eb",
    "lots_in_group": null,
    "opening": null,
@@ -614763,7 +614837,7 @@
   },
   "Goods/2026-27/0024/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -614802,7 +614876,7 @@
    "family": "Goods/2026-27/0024/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "0aad47c0bba1ae8e",
    "lots_in_group": null,
    "opening": null,
@@ -614857,7 +614931,7 @@
    "family": "Goods/2026-27/0034/202",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "1abb179b17cb4e89",
    "lots_in_group": null,
    "opening": null,
@@ -614867,13 +614941,14 @@
    "published": "2026-11-23T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-04T02:33",
    "tender_id": "Goods/2026-27/0034/202",
    "title": "Procurement of Ambulance-01 Nos for Psychiatric Centre, Jaipur"
   },
   "Goods/2026-27/0039/035": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -614906,7 +614981,7 @@
    "family": "Goods/2026-27/0039/035",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "5d1faf1daf925af4",
    "lots_in_group": null,
    "opening": null,
@@ -614922,7 +614997,7 @@
   },
   "Goods/2026-27/0040/035": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -614955,7 +615030,7 @@
    "family": "Goods/2026-27/0040/035",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "c8e3733fca4811cb",
    "lots_in_group": null,
    "opening": null,
@@ -614971,7 +615046,7 @@
   },
   "Goods/2026-27/0041/035": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -615008,7 +615083,7 @@
    "family": "Goods/2026-27/0041/035",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "adda9956e38daa77",
    "lots_in_group": null,
    "opening": null,
@@ -615024,14 +615099,18 @@
   },
   "Goods/2026-27/0058/043": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "worth_reading",
+    "analysed_at": "2026-12-04T02:33",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "personalised: Photocopy & printing, matches printing, upfront about Rs 0",
-    "reason_hi": "व्यक्तिगत: फोटोकॉपी व प्रिंटिंग, रुचि से मेल: printing, शुरुआती खर्च लगभग ₹0",
-    "relevance": 70,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -615059,7 +615138,7 @@
    "family": "Goods/2026-27/0058/043",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "3cc2d0d25ba9b6bf",
    "lots_in_group": null,
    "opening": null,
@@ -615077,7 +615156,7 @@
   },
   "Goods/2026-27/0079/012": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 4 days left"
     ],
@@ -615117,7 +615196,7 @@
    "family": "Goods/2026-27/0079/012",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "0c70def45b821276",
    "lots_in_group": null,
    "opening": null,
@@ -615135,7 +615214,7 @@
   },
   "Goods/2026-27/0087/012": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 1 days left"
     ],
@@ -615176,7 +615255,7 @@
    "family": "Goods/2026-27/0087/012",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "970695b705cc0f56",
    "lots_in_group": null,
    "opening": null,
@@ -615194,7 +615273,7 @@
   },
   "Goods/2026-27/0097/012": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -615229,7 +615308,7 @@
    "family": "Goods/2026-27/0097/012",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "7250dc03f9f7123d",
    "lots_in_group": null,
    "opening": null,
@@ -615247,7 +615326,7 @@
   },
   "Goods/2026-27/0109/015": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 2 days left"
     ],
@@ -615285,7 +615364,7 @@
    "family": "Goods/2026-27/0109/015",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "cd81a7e7490e4716",
    "lots_in_group": null,
    "opening": null,
@@ -615301,14 +615380,18 @@
   },
   "Goods/2026-27/0111/058": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "maybe",
+    "analysed_at": "2026-12-04T02:33",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "matches office supplies, upfront about Rs 0",
-    "reason_hi": "रुचि से मेल: office supplies, शुरुआती खर्च लगभग ₹0",
-    "relevance": 55,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -615336,7 +615419,7 @@
    "family": "Goods/2026-27/0111/058",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "49c5ad3055ebe074",
    "lots_in_group": null,
    "opening": null,
@@ -615352,7 +615435,7 @@
   },
   "Goods/2026-27/0145/002": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 1 days left"
     ],
@@ -615394,7 +615477,7 @@
    "family": "Goods/2026-27/0145/002",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "acf9c072038ab063",
    "lots_in_group": null,
    "opening": null,
@@ -615412,7 +615495,7 @@
   },
   "Services/2026-27/0003/104": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 2 days left"
     ],
@@ -615453,7 +615536,7 @@
    "family": "Services/2026-27/0003/104",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "dcc6e5f4b256050f",
    "lots_in_group": null,
    "opening": null,
@@ -615469,7 +615552,7 @@
   },
   "Services/2026-27/0004/043": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -615504,7 +615587,7 @@
    "family": "Services/2026-27/0004/043",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "45e07f1715cf243c",
    "lots_in_group": null,
    "opening": null,
@@ -615520,7 +615603,7 @@
   },
   "Services/2026-27/0006/104": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 2 days left"
     ],
@@ -615561,7 +615644,7 @@
    "family": "Services/2026-27/0006/104",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "d36be12da8684a45",
    "lots_in_group": null,
    "opening": null,
@@ -615577,7 +615660,7 @@
   },
   "Services/2026-27/0010/045": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 1 days left"
     ],
@@ -615616,7 +615699,7 @@
    "family": "Services/2026-27/0010/045",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "46553c1b5cdbf28e",
    "lots_in_group": null,
    "opening": null,
@@ -615632,7 +615715,7 @@
   },
   "Services/2026-27/0015/052": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -615665,7 +615748,7 @@
    "family": "Services/2026-27/0015/052",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "d335eb35f6685437",
    "lots_in_group": null,
    "opening": null,
@@ -615681,7 +615764,7 @@
   },
   "Services/2026-27/0015/201": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -615723,7 +615806,7 @@
    "family": "Services/2026-27/0015/201",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "30e3641dc63c65f2",
    "lots_in_group": null,
    "opening": null,
@@ -615739,7 +615822,7 @@
   },
   "Services/2026-27/0017/201": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -615772,7 +615855,7 @@
    "family": "Services/2026-27/0017/201",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "fc872d2571c7958e",
    "lots_in_group": null,
    "opening": null,
@@ -615788,7 +615871,7 @@
   },
   "Services/2026-27/0019/167": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -615825,7 +615908,7 @@
    "family": "Services/2026-27/0019/167",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "8e42a54a7ef268b7",
    "lots_in_group": null,
    "opening": null,
@@ -615841,7 +615924,7 @@
   },
   "Services/2026-27/0025/015": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 1 days left"
     ],
@@ -615880,7 +615963,7 @@
    "family": "Services/2026-27/0025/015",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "d12a8a4857956712",
    "lots_in_group": null,
    "opening": null,
@@ -615896,7 +615979,7 @@
   },
   "Services/2026-27/0026/043": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -615929,7 +616012,7 @@
    "family": "Services/2026-27/0026/043",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "b5e822d6208eb799",
    "lots_in_group": null,
    "opening": null,
@@ -615945,7 +616028,7 @@
   },
   "Services/2026-27/0033/025": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 1 days left"
     ],
@@ -615986,7 +616069,7 @@
    "family": "Services/2026-27/0033/025",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "f31a4d49ab339dbe",
    "lots_in_group": null,
    "opening": null,
@@ -616002,7 +616085,7 @@
   },
   "Services/2026-27/0080/012": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "only 4 days left"
     ],
@@ -616040,7 +616123,7 @@
    "family": "Services/2026-27/0080/012",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "2d12778019a44a1e",
    "lots_in_group": null,
    "opening": null,
@@ -616056,7 +616139,7 @@
   },
   "Services/2026-27/0143/058": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -616091,7 +616174,7 @@
    "family": "Services/2026-27/0143/058",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "6fd1585a8e7bb2ea",
    "lots_in_group": null,
    "opening": null,
@@ -616107,7 +616190,7 @@
   },
   "Services/2026-27/0172/002": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -616140,7 +616223,7 @@
    "family": "Services/2026-27/0172/002",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "cf804d1c65f92900",
    "lots_in_group": null,
    "opening": null,
@@ -616158,7 +616241,7 @@
   },
   "Services/2026-27/0173/002": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -616191,7 +616274,7 @@
    "family": "Services/2026-27/0173/002",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "8a657ba2ce49873d",
    "lots_in_group": null,
    "opening": null,
@@ -616207,7 +616290,7 @@
   },
   "Services/2026-27/0233/018": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -616240,7 +616323,7 @@
    "family": "Services/2026-27/0233/018",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "e0cfbf25cccefc5a",
    "lots_in_group": null,
    "opening": null,
@@ -616256,7 +616339,7 @@
   },
   "Works/2026-27/0025/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -616295,7 +616378,7 @@
    "family": "Works/2026-27/0025/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "6127fea775324156",
    "lots_in_group": null,
    "opening": null,
@@ -616311,7 +616394,7 @@
   },
   "Works/2026-27/0026/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -616348,7 +616431,7 @@
    "family": "Works/2026-27/0026/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "a01e5eb58787238c",
    "lots_in_group": null,
    "opening": null,
@@ -616364,7 +616447,7 @@
   },
   "Works/2026-27/0027/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -616401,7 +616484,7 @@
    "family": "Works/2026-27/0027/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "ba51bc82acc7dfb1",
    "lots_in_group": null,
    "opening": null,
@@ -616417,7 +616500,7 @@
   },
   "Works/2026-27/0028/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -616454,7 +616537,7 @@
    "family": "Works/2026-27/0028/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "9aabdcccd7428399",
    "lots_in_group": null,
    "opening": null,
@@ -616470,7 +616553,7 @@
   },
   "Works/2026-27/0029/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -616507,7 +616590,7 @@
    "family": "Works/2026-27/0029/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "d0e19cef027a0710",
    "lots_in_group": null,
    "opening": null,
@@ -616523,7 +616606,7 @@
   },
   "Works/2026-27/0030/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -616560,7 +616643,7 @@
    "family": "Works/2026-27/0030/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "d945088ff9ed3651",
    "lots_in_group": null,
    "opening": null,
@@ -616576,7 +616659,7 @@
   },
   "Works/2026-27/0031/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -616613,7 +616696,7 @@
    "family": "Works/2026-27/0031/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "a08bb5cd645f6bf0",
    "lots_in_group": null,
    "opening": null,
@@ -616629,7 +616712,7 @@
   },
   "Works/2026-27/0032/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -616666,7 +616749,7 @@
    "family": "Works/2026-27/0032/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "c4f9ef6f8f8a3a6c",
    "lots_in_group": null,
    "opening": null,
@@ -616682,7 +616765,7 @@
   },
   "Works/2026-27/0033/064": {
    "analysis": {
-    "analysed_at": "2026-12-03T15:25",
+    "analysed_at": "2026-12-04T02:33",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -616719,7 +616802,7 @@
    "family": "Works/2026-27/0033/064",
    "first_seen": "2026-12-03T14:35",
    "last_changed": "2026-12-03T14:35",
-   "last_seen": "2026-12-03T15:25",
+   "last_seen": "2026-12-04T02:33",
    "listing_hash": "f003bef933ded38d",
    "lots_in_group": null,
    "opening": null,
