@@ -1,0 +1,37 @@
+name: Probe a portal (diagnostics)
+
+# Manual, read-only: downloads a few pages of a portal from GitHub's cloud and uploads them as an
+# artifact, to check reachability and page structure when a portal changes.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: Space-separated URLs to download
+        required: true
+        default: "https://shpp.rajasthan.gov.in/ https://shpp.rajasthan.gov.in/tender-table https://shpp.rajasthan.gov.in/robots.txt"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download pages
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          mkdir -p probe
+          i=0
+          for u in $URLS; do
+            i=$((i+1))
+            curl -s -L -m 60 -A "Mozilla/5.0" -D "probe/$i.headers" -o "probe/$i.body" \
+              -w "$u -> %{http_code} %{size_download}B %{time_total}s %{url_effective}\n" "$u" | tee -a probe/summary.txt || echo "$u -> failed" | tee -a probe/summary.txt
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe
+          path: probe
+          retention-days: 3
