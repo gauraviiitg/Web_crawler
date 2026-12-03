@@ -62,18 +62,23 @@ def build_site(store, cfg: dict, run: dict, now: datetime, root: Path, briefing:
         for r in store.tenders.values()
         if r.get("status") == "active" or (r.get("status_changed") or "") >= cutoff
     ]
+    shpp = cfg.get("shpp") or {}
     payload = {
         "title": cfg["site"]["title"],
-        "portal": {"name": cfg["portal"]["name"], "url": cfg["portal"]["home_url"],
-                   "org_url": cfg["portal"]["home_url"] + "?page=FrontEndTendersByOrganisation&service=page"},
+        "portal": {"name": shpp.get("name", "Rajasthan SHPP") if shpp.get("enabled") else cfg["portal"]["name"],
+                   "url": shpp.get("home_url") if shpp.get("enabled") else cfg["portal"]["home_url"],
+                   "org_url": cfg["portal"]["home_url"] + "?page=FrontEndTendersByOrganisation&service=page",
+                   "shpp_url": shpp.get("home_url", "https://shpp.rajasthan.gov.in/")},
         "generated_at": now.strftime("%Y-%m-%dT%H:%M"),
         "run": run,
         "runs": store.data.get("runs", [])[-14:],
         "briefing": briefing,
         "personalised": [{k: s.get(k) for k in ("id", "name_en", "name_hi")} for s in cfg.get("personalised") or []],
         "districts": district_names(),
-        "sources": [{"id": "eproc", "name": cfg["portal"]["name"], "url": cfg["portal"]["home_url"]},
-                    {"id": "gem", "name": "GeM", "url": "https://bidplus.gem.gov.in/all-bids"}],
+        "sources": ([{"id": "shpp", "name": shpp.get("name", "Rajasthan SHPP"), "url": shpp.get("home_url")}]
+                    if shpp.get("enabled") else [])
+                   + [{"id": "eproc", "name": cfg["portal"]["name"], "url": cfg["portal"]["home_url"]},
+                      {"id": "gem", "name": "GeM", "url": "https://bidplus.gem.gov.in/all-bids"}],
         "llm_enabled": bool(cfg["llm"].get("enabled", True)),
         "tenders": tenders,
     }

@@ -14,11 +14,13 @@ const I18N = {
     v4: "Above ₹10 crore", v5: "Value not disclosed", sort_relevance: "Sort: relevance",
     sort_closing: "Sort: closing soonest", sort_newest: "Sort: newest", sort_value: "Sort: highest value",
     more: "Show more",
-    footer: "Tender data is read from public pages of the Rajasthan eProcurement portal and GeM BidPlus (bids delivered in Rajasthan). Tags and \"worth reading\" decisions come from keyword rules and can be wrong — always check the official tender document before bidding.",
-    all_sources: "All portals", src_eproc: "Rajasthan eProc", src_gem: "GeM",
+    footer: "Tender data is read from public pages of Rajasthan's SHPP portal (new bids from 01.10.2026), the old Rajasthan eProcurement portal and GeM BidPlus (bids delivered in Rajasthan). Tags and \"worth reading\" decisions come from keyword rules and can be wrong — always check the official tender document before bidding.",
+    all_sources: "All portals", src_eproc: "Rajasthan eProc (old)", src_gem: "GeM", src_shpp: "Rajasthan SHPP",
+    shpp_tip: "Copies the bid number {id} and opens SHPP; log in with Rajasthan SSO and search the bid number",
+    category: "Category", shpp_fetched: "SHPP bids fetched {t}", shpp_missing: "SHPP not reachable",
     kw_analysis: "Keyword analysis", open_pdf: "Open bid PDF",
     sort_value_asc: "Sort: lowest value",
-    gem_refresh: "↻ Refresh GeM", gem_fetched: "bids fetched {t}", gem_missing: "not fetched — PC offline?",
+    gem_refresh: "↻ Refresh GeM + SHPP", gem_fetched: "bids fetched {t}", gem_missing: "not fetched — PC offline?",
     b_rules: "Picked by keyword rules", quantity: "Quantity", ministry: "Ministry", department: "Department", limited_tender: "Limited tender",
     lang_toggle: "हिंदी", st_active: "Active tenders", st_new: "New today", st_worth: "Worth reading",
     st_closing: "Closing in 3 days", st_value: "Total disclosed value", not_disclosed: "Not disclosed",
@@ -56,11 +58,13 @@ const I18N = {
     v1: "₹10 लाख से कम", v2: "₹10 लाख – ₹1 करोड़", v3: "₹1 – ₹10 करोड़", v4: "₹10 करोड़ से अधिक", v5: "मूल्य घोषित नहीं",
     sort_relevance: "क्रम: प्रासंगिकता", sort_closing: "क्रम: जल्द बंद होने वाले", sort_newest: "क्रम: नवीनतम",
     sort_value: "क्रम: अधिकतम मूल्य", more: "और दिखाएँ",
-    footer: "टेंडर डेटा राजस्थान ई-प्रोक्योरमेंट पोर्टल और GeM BidPlus (राजस्थान में डिलीवरी वाली बोलियाँ) के सार्वजनिक पृष्ठों से लिया गया है। टैग और \"पढ़ने योग्य\" निर्णय कीवर्ड नियमों से बने हैं और गलत हो सकते हैं — बोली लगाने से पहले आधिकारिक टेंडर दस्तावेज़ अवश्य जाँचें।",
-    all_sources: "सभी पोर्टल", src_eproc: "राजस्थान ई-प्रोक", src_gem: "GeM",
+    footer: "टेंडर डेटा राजस्थान के SHPP पोर्टल (01.10.2026 से नई बोलियाँ), पुराने राजस्थान ई-प्रोक्योरमेंट पोर्टल और GeM BidPlus (राजस्थान में डिलीवरी वाली बोलियाँ) के सार्वजनिक पृष्ठों से लिया गया है। टैग और \"पढ़ने योग्य\" निर्णय कीवर्ड नियमों से बने हैं और गलत हो सकते हैं — बोली लगाने से पहले आधिकारिक टेंडर दस्तावेज़ अवश्य जाँचें।",
+    all_sources: "सभी पोर्टल", src_eproc: "राजस्थान ई-प्रोक (पुराना)", src_gem: "GeM", src_shpp: "राजस्थान SHPP",
+    shpp_tip: "बोली संख्या {id} कॉपी होगी और SHPP खुलेगा; राजस्थान SSO से लॉगिन कर बोली संख्या खोजें",
+    category: "श्रेणी", shpp_fetched: "SHPP बोलियाँ {t} को ली गईं", shpp_missing: "SHPP उपलब्ध नहीं",
     kw_analysis: "कीवर्ड विश्लेषण", open_pdf: "बोली PDF खोलें",
     sort_value_asc: "क्रम: न्यूनतम मूल्य",
-    gem_refresh: "↻ GeM रीफ़्रेश करें", gem_fetched: "बोलियाँ {t} को ली गईं", gem_missing: "नहीं ली गईं — पीसी बंद?",
+    gem_refresh: "↻ GeM + SHPP रीफ़्रेश करें", gem_fetched: "बोलियाँ {t} को ली गईं", gem_missing: "नहीं ली गईं — पीसी बंद?",
     b_rules: "कीवर्ड नियमों से चयनित", quantity: "मात्रा", ministry: "मंत्रालय", department: "विभाग", limited_tender: "सीमित निविदा",
     lang_toggle: "English", st_active: "सक्रिय टेंडर", st_new: "आज नए", st_worth: "पढ़ने योग्य", st_closing: "3 दिन में बंद",
     st_value: "कुल घोषित मूल्य", not_disclosed: "घोषित नहीं", badge_new: "नया", badge_upd: "संशोधित",
@@ -251,12 +255,14 @@ function card(t) {
   if (a.work_type) badges.push(`<span class="badge">${esc(a.work_type)}</span>`);
   if (a.source === "rules" && state.data.llm_enabled) badges.push(`<span class="badge rules" title="${T("rule_based_tip")}">${T("rule_based")}</span>`);
   if (t.source === "gem") badges.unshift(`<span class="badge gem">GeM</span>`);
+  if (t.source === "shpp") badges.unshift(`<span class="badge shpp">SHPP</span>`);
   return `<article class="card" data-id="${esc(t.id)}">
     <div class="badges">${badges.join("")}</div>
     <h3>${esc(t.title)}</h3>
     <div class="meta">
       <span>${esc(t.org)}</span><span>${esc(t.id)}</span>
       ${t.source === "gem" ? `<span>${T("quantity")}: <b>${esc(t.detail?.quantity ?? "-")}</b></span>`
+        : t.source === "shpp" ? `<span>${T("category")}: <b>${esc(t.category || "-")}</b></span>`
         : hasDetail(t) ? `<span>${T("value")}: <span class="money">${inr(t.value)}</span></span><span>${T("emd")}: ${inr(t.emd)}</span>` : `<span>${T("details_pending")}</span>`}
       <span>${T("closes")}: <b>${fmtDate(t.closing)}</b></span>
       ${t.location ? `<span>📍 ${esc(t.location)}</span>` : ""}
@@ -272,6 +278,10 @@ const ORG_URL = "https://eproc.rajasthan.gov.in/nicgep/app?page=FrontEndTendersB
 function portalButton(t, cls = "") {
   if (t.source === "gem" && t.pdf) {
     return `<a class="portal pdf ${cls}" href="${esc(t.pdf)}" target="_blank" rel="noopener">📄 ${T("open_pdf")} ↗</a>`;
+  }
+  if (t.source === "shpp") {
+    return `<a class="portal ${cls}" href="${esc(state.data.portal.shpp_url || "https://shpp.rajasthan.gov.in/")}" target="_blank" rel="noopener"
+      data-copy="${esc(t.id)}" title="${esc(T("shpp_tip", { id: t.id }))}">${T("open_tender")} ↗</a>`;
   }
   const url = state.data.portal.org_url || ORG_URL;
   return `<a class="portal ${cls}" href="${esc(url)}" target="_blank" rel="noopener" data-copy="${esc(t.id)}"
@@ -456,6 +466,9 @@ function renderHeader() {
   $("runinfo").textContent = d.llm_enabled && an.llm_pending ? T("llm_pending", { n: an.llm_pending }) : "";
   const gem = run.gem || {};
   $("geminfo").textContent = gem.fetched_at ? T("gem_fetched", { t: fmtDate(gem.fetched_at) }) : gem.error ? T("gem_missing") : "";
+  const shpp = run.shpp || {};
+  $("shppinfo").textContent = !run.shpp ? "" : shpp.error ? T("shpp_missing")
+    : T("shpp_fetched", { t: fmtDate(shpp.fetched_at || run.started) });
   const active = d.tenders.filter((t) => t.status === "active");
   const stat = (n, label) => `<div class="stat"><b>${n}</b><span>${label}</span></div>`;
   $("stats").innerHTML = [

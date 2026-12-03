@@ -1,6 +1,7 @@
-name: GeM bids (this PC)
+name: GeM + SHPP bids (this PC)
 
-# GeM (bidplus.gem.gov.in) refuses connections from GitHub's cloud runners, so this job runs on
+# GeM (bidplus.gem.gov.in) refuses connections from GitHub's cloud runners, and SHPP
+# (shpp.rajasthan.gov.in) may too, so this job runs on
 # the owner's PC (self-hosted runner with the "gem" label). If the PC is off, the run waits in
 # the queue and starts when the runner comes online (GitHub drops it after 24 hours).
 # Steps use cmd and the PC's own Python: PowerShell scripts are blocked by the execution policy.
@@ -48,18 +49,32 @@ jobs:
         if: github.event_name == 'schedule'
         run: .venv\Scripts\python -m crawler.main --done-today gem
 
+      - name: Has today's SHPP fetch already succeeded?
+        id: done_shpp
+        if: github.event_name == 'schedule'
+        run: .venv\Scripts\python -m crawler.main --done-today shpp
+
+      - name: Fetch SHPP bids (3 attempts, 5 minutes apart)
+        id: shpp
+        if: steps.done_shpp.outputs.done != 'true'
+        continue-on-error: true
+        run: .venv\Scripts\python -m crawler.main --shpp-snapshot data/shpp_bids.json
+
       - name: Fetch GeM bids for Rajasthan (3 attempts, 5 minutes apart)
+        id: gem
         if: steps.done.outputs.done != 'true'
+        continue-on-error: true
         run: .venv\Scripts\python -m crawler.main --gem-snapshot data/gem_bids.json
 
-      - name: Commit GeM snapshot
-        if: steps.done.outputs.done != 'true'
+      - name: Commit snapshots
+        if: steps.done.outputs.done != 'true' || steps.done_shpp.outputs.done != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/gem_bids.json
-          git diff --cached --quiet && (echo No GeM changes& exit /b 0)
-          git commit -m "GeM bids (fetched on the owner's PC)" || exit /b 1
+          if exist data\shpp_bids.json git add data/shpp_bids.json
+          git diff --cached --quiet && (echo No changes& exit /b 0)
+          git commit -m "GeM and SHPP bids (fetched on the owner's PC)" || exit /b 1
           for /L %%i in (1,1,3) do (
             git pull --rebase && git push && exit /b 0
             ping -n 16 127.0.0.1 >nul
@@ -67,7 +82,13 @@ jobs:
           exit /b 1
 
       - name: Rebuild the site with the new bids
-        if: steps.done.outputs.done != 'true'
+        if: steps.done.outputs.done != 'true' || steps.done_shpp.outputs.done != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run daily.yml -R ${{ github.repository }}
+
+      - name: Fail the run if a fetch failed
+        if: steps.shpp.outcome == 'failure' || steps.gem.outcome == 'failure'
+        run: |
+          echo SHPP fetch: ${{ steps.shpp.outcome }}, GeM fetch: ${{ steps.gem.outcome }}
+          exit /b 1

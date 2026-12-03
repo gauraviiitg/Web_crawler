@@ -82,6 +82,7 @@ details.info[open] > summary { color: var(--brand); margin-bottom: 6px; }
 .psec li details.info { display: inline-block; margin-left: 6px; }
 a.run { font-weight: 600; white-space: nowrap; }
 .badge.gem { background: #ecfdf3; color: #067647; border-color: #abefc6; font-weight: 700; }
+.badge.shpp { background: #fef6ee; color: #b93815; border-color: #f9dbaf; font-weight: 700; }
 .badge.personal { background: #ecfdf3; color: #05603a; font-weight: 600; }
 .sections { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 10px; }
 .sections button { border: 1px solid #a6f4c5; background: #f6fef9; color: #05603a; padding: 6px 12px; border-radius: 999px; cursor: pointer; font: inherit; }

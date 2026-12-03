@@ -241,6 +241,65 @@ def test_done_today(tmp_path):
     assert done_today("gem", data, snap, now)
 
 
+def test_shpp_tables_corrigenda_and_cancellations(tmp_path):
+    from crawler.main import merge_shpp
+    from crawler.shpp import ShppClient, pager_links, parse_date as shpp_date, parse_tables
+
+    home = read("shpp_home.html")
+    rows = parse_tables(home)
+    assert len(rows) == 5 and rows[0]["ubn"] == "Services/2026-27/0143/058"
+    assert rows[1]["location"] == "Dy. Director, Women & Child Development Deptt., Dholpur"
+    base = "https://shpp.rajasthan.gov.in/"
+    assert pager_links(home, base) == ["https://shpp.rajasthan.gov.in/bids/latest?page=1"]
+    assert shpp_date("16-12-2026", end_of_day=True) == "2026-12-16T23:59" and shpp_date("-") is None
+
+    client = ShppClient(base_url="https://shpp.rajasthan.gov.in", delay=0)
+    pages = {base: home, base + "bids/latest?page=1": read("shpp_more.html")}
+    client._get = lambda url: pages[url] if url in pages else (_ for _ in ()).throw(RuntimeError("404"))
+    rows, stats = client.rows()
+    assert stats["pages"] == 2 and stats["page_errors"] == 1 and len(rows) == 6
+
+    store = Store(tmp_path / "t.json")
+    store.upsert(ListingRow("Works/2026-27/0022/064", "Leakage", "", "PHED", None, "2026-12-14T23:59", None,
+                            "", source="shpp"), {"title": "Leakage"}, NOW)
+    stats = merge_shpp(rows, stats, store, "2026-12-03T03:00", base)
+    assert stats["listed"] == 4 and stats["cancelled"] == 1 and stats["new"] == 3
+    bags = store.tenders["Goods/2026-27/0095/012"]
+    assert bags["source"] == "shpp" and bags["closing"] == "2026-12-20T23:59"
+    assert bags["detail"]["corrigendum"] == "Goods/2026-27/0095/012-Cor-0279"
+    assert bags["detail"]["tender_category"] == "Goods" and bags["organisation"] == "Women Empowerment Department, Jaipur"
+    assert districts_for(bags) == ["Dholpur"]
+    assert store.tenders["Works/2026-27/0022/064"]["status"] == "removed"
+    assert store.tenders["Goods/2026-27/0017/007"]["closing"] is None
+    assert family_key("Goods/2026-27/0095/012") == "Goods/2026-27/0095/012"
+    analysis = rule_analysis(bags, NEWCO, datetime(2026, 12, 3, 3))
+    assert any("SHPP" in f for f in analysis["risk_flags"])
+
+
+def test_shpp_snapshot_and_done_today(tmp_path):
+    import json
+
+    from crawler.main import done_today
+    from crawler.shpp import load_snapshot, parse_tables, save_snapshot
+
+    path = tmp_path / "shpp.json"
+    save_snapshot(path, parse_tables(read("shpp_home.html")), {"pages": 1}, "2026-12-03T03:05")
+    rows, stats = load_snapshot(path, datetime(2026, 12, 3, 9), 36)
+    assert len(rows) == 5 and stats["from_snapshot"] and stats["fetched_at"] == "2026-12-03T03:05"
+    assert load_snapshot(path, datetime(2026, 12, 5, 9), 36) is None
+
+    data, now = tmp_path / "t.json", datetime(2026, 12, 3, 4)
+    runs = [{"started": "2026-12-03T03:00", "status": "crawl_failed", "shpp": {"error": "timeout"}}]
+    data.write_text(json.dumps({"runs": runs}), encoding="utf-8")
+    assert not done_today("shpp", data, path, now)
+    runs.append({"started": "2026-12-03T03:40", "status": "ok", "shpp": {"listed": 4, "fetched_at": "2026-12-02T03:05"}})
+    data.write_text(json.dumps({"runs": runs}), encoding="utf-8")
+    assert not done_today("shpp", data, path, now)
+    runs.append({"started": "2026-12-03T03:50", "status": "ok", "shpp": {"listed": 4}})
+    data.write_text(json.dumps({"runs": runs}), encoding="utf-8")
+    assert done_today("shpp", data, path, now)
+
+
 def test_districts():
     assert districts_for({"location": "ADA, Ajmer"}) == ["Ajmer"]
     assert districts_for({"location": "Dholpur and Bharatpur"}) == ["Bharatpur", "Dholpur"]

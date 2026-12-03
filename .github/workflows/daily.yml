@@ -40,7 +40,7 @@ jobs:
         if: github.event_name == 'schedule'
         run: |
           pip install -q -r requirements.txt
-          python -m crawler.main --done-today eproc
+          python -m crawler.main --done-today shpp
 
   crawl:
     needs: check

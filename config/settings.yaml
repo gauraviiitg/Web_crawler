@@ -1,12 +1,32 @@
-# Portal to crawl (NIC GePNIC software). Other NIC state portals use the same layout.
+# SHPP (Single Holistic Procurement Portal): mandatory for Rajasthan state procurement from
+# 01.10.2026. Bids are read from its public bid tables. SHPP may refuse connections from GitHub's
+# cloud, so the owner's PC also fetches it into `snapshot` (.github/workflows/gem.yml), which the
+# daily cloud run uses when its own live fetch fails.
+shpp:
+  enabled: true
+  name: Rajasthan SHPP
+  base_url: https://shpp.rajasthan.gov.in
+  home_url: https://shpp.rajasthan.gov.in/
+  list_paths: ["/"]          # pages with bid tables; their "More..." and page links are followed
+  max_pages: 60
+  live: true
+  snapshot: data/shpp_bids.json
+  max_age_hours: 36
+  request_delay_seconds: 0.5
+  timeout_seconds: 60
+  crawl_attempts: 2
+  retry_wait_seconds: 120
+
+# Old portal (NIC GePNIC software): keeps tenders published up to 30.09.2026 (until 31.03.2027).
 portal:
-  name: Rajasthan eProcurement
+  enabled: true
+  name: Rajasthan eProc (old)
   base_url: https://eproc.rajasthan.gov.in
   home_url: https://eproc.rajasthan.gov.in/nicgep/app
   request_delay_seconds: 0.5
   timeout_seconds: 60
   verify_tls: false
-  crawl_attempts: 3          # retries inside one run; the workflow also re-runs later in the morning
+  crawl_attempts: 2          # retries inside one run; skipped while the portal shows its maintenance page
   retry_wait_seconds: 300
 
 # The LLM uses this profile to decide which tenders are worth reading.

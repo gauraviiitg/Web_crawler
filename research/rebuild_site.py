@@ -39,6 +39,12 @@ elif cfg.get("gem", {}).get("enabled"):
     snap = load_snapshot(ROOT / cfg["gem"]["snapshot"], now, cfg["gem"].get("max_age_hours", 36))
     if snap:
         run["gem"] = merge_gem(*snap, store, now.strftime("%Y-%m-%dT%H:%M"), cfg["gem"]["state"])
+if cfg.get("shpp", {}).get("enabled"):
+    from crawler.main import merge_shpp
+    from crawler.shpp import load_snapshot as load_shpp
+    snap = load_shpp(ROOT / cfg["shpp"]["snapshot"], now, cfg["shpp"].get("max_age_hours", 36))
+    if snap:
+        run["shpp"] = merge_shpp(*snap, store, now.strftime("%Y-%m-%dT%H:%M"), cfg["shpp"]["home_url"])
 run["analysis"] = analyse_tenders(store.tenders, cfg, now)
 briefing = build_briefing(store.tenders, cfg, now)
 build_site(store, cfg, run, now, ROOT, briefing)

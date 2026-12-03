@@ -283,6 +283,8 @@ def rule_analysis(record: dict, profile: dict, now: datetime, personal: list[tup
         flags.append("details not fetched yet")
     elif record.get("source") == "gem":
         flags.append("GeM: value, EMD and eligibility are in the bid PDF")
+    elif record.get("source") == "shpp":
+        flags.append("SHPP: value, EMD and eligibility are in the bid document (SSO login)")
     elif not d.get("tender_value"):
         flags.append("value not disclosed")
     if record.get("lots_in_group"):
