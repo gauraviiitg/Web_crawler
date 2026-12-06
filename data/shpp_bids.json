@@ -1,11 +1,11 @@
 {
-"fetched_at": "2026-12-06T23:14",
+"fetched_at": "2026-12-07T00:06",
 "stats": {
 "pages": 10,
 "tabs": {
 "Latest Bids": {
-"rows": 218,
-"total": 218
+"rows": 217,
+"total": 217
 },
 "Latest Corrigendum": {
 "rows": 170,
@@ -17,7 +17,7 @@
 }
 },
 "complete": true,
-"rows": 789,
+"rows": 788,
 "requests": 0
 },
 "rows": [
@@ -3369,16 +3369,6 @@
 "category": "Goods",
 "published": "26-11-2026",
 "closing": "26-11-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Electrical Items",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0119/058",
-"location": "Principal Medical Officer,Ratangarh (Churu)",
-"category": "Goods",
-"published": "29-11-2026",
-"closing": "06-12-2026",
 "published_at": "SHPP"
 },
 {
