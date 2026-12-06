@@ -39,6 +39,14 @@ jobs:
 
       - uses: actions/checkout@v5
 
+      # A run interrupted during "git pull --rebase" leaves rebase state in this reused checkout,
+      # which makes every later pull fail. --quit drops that state without touching files or commits.
+      - name: Clear leftover rebase state
+        run: |
+          if exist .git\rebase-merge\ git rebase --quit
+          if exist .git\rebase-apply\ git rebase --quit
+          exit /b 0
+
       - name: Python environment
         run: |
           py -3 -m venv .venv || exit /b 1
