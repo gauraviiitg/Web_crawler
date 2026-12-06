@@ -3,8 +3,11 @@
 Mandatory for state procurement from 01.10.2026 (Finance Dept order P.3(2)Finance/SPFC/SHPP/2026);
 the old eProc portal keeps only tenders published up to 30.09.2026.
 
-Bids are read from the public bid tables (home page "Latest Bids", corrigenda, cancelled bids and
-the "More..." pages they link to). Tables are recognised by their column headings, not by layout:
+SHPP is an Angular app whose bid lists come from an encrypted API, so the public list page
+(/advance-search: tabs "Latest Bids", "Latest Corrigendum", "Cancelled Bids") is rendered in
+headless Chromium (Playwright) and the visible tables are read, 100 rows per page. Without
+Playwright the plain HTML pages are tried instead (`render: false`).
+Tables are recognised by their column headings, not by layout:
   S.No. | Title | Department | UBN | Location | Category | Publish Date | Submission End Date | Published At
 A bid has no public URL of its own; it is found on the portal by its UBN (Unique Bid Number), e.g.
 Goods/2026-27/0095/012. Corrigenda carry the UBN plus "-Cor-0279" or "-C3418V2"; cancellations
@@ -43,6 +46,8 @@ CORRIGENDUM_TITLE_RE = re.compile(r"^Corrigendum for Requisition\s+(\d+)\s*-\s*"
 CANCELLED_TITLE_RE = re.compile(r"^Cancell?ation of\s+", re.I)
 PAGER_RE = re.compile(r"^(?:more\.*|next|›|»|>|\d{1,3})$", re.I)
 CATEGORIES = {"goods": "Goods", "services": "Services", "works": "Works"}
+LIST_TABS = ("Latest Bids", "Latest Corrigendum", "Cancelled Bids")
+SHOWING_RE = re.compile(r"Showing\s+([\d,]+)\s+to\s+([\d,]+)\s+of\s+([\d,]+)", re.I)
 
 
 def _key(text: str) -> str:
@@ -127,11 +132,67 @@ def merge_rows(rows: list[dict]) -> tuple[dict[str, dict], set[str]]:
     return bids, cancelled
 
 
+def render_rows(base_url: str = BASE, tabs: tuple[str, ...] = LIST_TABS, max_pages: int = 30,
+                timeout: int = 60) -> tuple[list[dict], dict]:
+    """Read the /advance-search list tabs in headless Chromium, following the Next button."""
+    from playwright.sync_api import sync_playwright
+
+    ms = timeout * 1000
+    rows: dict[tuple, dict] = {}
+    stats = {"pages": 0, "tabs": {}}
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        try:
+            page = browser.new_page()
+            page.goto(f"{base_url.rstrip('/')}/advance-search?tab=bids", wait_until="networkidle", timeout=ms)
+            page.wait_for_selector("table tbody tr td", timeout=ms)
+            page.evaluate("document.querySelectorAll('app-welcome-popup').forEach((e) => e.remove())")
+            for tab in tabs:
+                page.locator(".tab-item", has_text=tab).first.click()
+                page.wait_for_load_state("networkidle", timeout=ms)
+                page.wait_for_timeout(1500)
+                if page.locator("#recordsPerPageSelect").count():
+                    page.select_option("#recordsPerPageSelect", label="100")
+                    page.wait_for_timeout(1500)
+                got, total = 0, None
+                for _ in range(max_pages):
+                    found = parse_tables(page.content())
+                    stats["pages"] += 1
+                    for row in found:
+                        if (row["ubn"], row["title"]) not in rows:
+                            got += 1
+                        rows.setdefault((row["ubn"], row["title"]), row)
+                    info = page.locator(".pagination-info")
+                    m = SHOWING_RE.search(info.first.inner_text()) if info.count() else None
+                    if not m:
+                        break
+                    shown_to, total = int(m.group(2).replace(",", "")), int(m.group(3).replace(",", ""))
+                    nxt = page.locator(".pagination button:has(img[alt='Next'])")
+                    if shown_to >= total or not nxt.count() or nxt.first.is_disabled():
+                        break
+                    before = info.first.inner_text()
+                    nxt.first.click()
+                    page.wait_for_function("(b) => document.querySelector('.pagination-info')?.innerText !== b",
+                                           arg=before, timeout=ms)
+                    page.wait_for_timeout(500)
+                stats["tabs"][tab] = {"rows": got, "total": total}
+                log.info("SHPP %s: %d rows (portal says %s)", tab, got, total)
+        finally:
+            browser.close()
+    latest = stats["tabs"].get(LIST_TABS[0]) or {}
+    stats["complete"] = bool(latest.get("total")) and latest["rows"] >= latest["total"]
+    stats["rows"] = len(rows)
+    if not rows:
+        raise RuntimeError("SHPP list page rendered no bid rows (layout changed?)")
+    return list(rows.values()), stats
+
+
 class ShppClient:
     def __init__(self, base_url: str = BASE, delay: float = 0.5, timeout: int = 60, max_pages: int = 60,
-                 list_paths: tuple[str, ...] = ("/",)):
+                 list_paths: tuple[str, ...] = ("/",), render: bool = False):
         self.base_url = base_url.rstrip("/")
         self.delay, self.timeout, self.max_pages, self.list_paths = delay, timeout, max_pages, list_paths
+        self.render = render
         self.request_count = 0
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": USER_AGENT})
@@ -154,6 +215,8 @@ class ShppClient:
 
     def rows(self) -> tuple[list[dict], dict]:
         """Every bid-table row reachable from the list pages, following 'More...' and page links."""
+        if self.render:
+            return render_rows(self.base_url, max_pages=self.max_pages, timeout=self.timeout)
         queue = [self.base_url + p for p in self.list_paths]
         seen_urls: set[str] = set()
         rows: dict[tuple, dict] = {}

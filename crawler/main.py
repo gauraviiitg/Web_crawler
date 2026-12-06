@@ -124,7 +124,8 @@ def merge_gem(bids: list, stats: dict, store: Store, now_str: str, state: str) -
 def shpp_client(shpp_cfg: dict) -> ShppClient:
     return ShppClient(shpp_cfg.get("base_url", "https://shpp.rajasthan.gov.in"),
                       delay=shpp_cfg.get("request_delay_seconds", 0.5), timeout=shpp_cfg.get("timeout_seconds", 60),
-                      max_pages=shpp_cfg.get("max_pages", 60), list_paths=tuple(shpp_cfg.get("list_paths") or ["/"]))
+                      max_pages=shpp_cfg.get("max_pages", 60), list_paths=tuple(shpp_cfg.get("list_paths") or ["/"]),
+                      render=shpp_cfg.get("render", False))
 
 
 def merge_shpp(rows: list[dict], stats: dict, store: Store, now_str: str, portal_url: str) -> dict:

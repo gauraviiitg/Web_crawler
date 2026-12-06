@@ -42,7 +42,8 @@ jobs:
       - name: Python environment
         run: |
           py -3 -m venv .venv || exit /b 1
-          .venv\Scripts\python -m pip install -q -r requirements.txt
+          .venv\Scripts\python -m pip install -q -r requirements.txt || exit /b 1
+          .venv\Scripts\python -m playwright install chromium
 
       - name: Has today's GeM fetch already succeeded?
         id: done

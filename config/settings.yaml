@@ -1,15 +1,16 @@
 # SHPP (Single Holistic Procurement Portal): mandatory for Rajasthan state procurement from
-# 01.10.2026. Bids are read from its public bid tables. SHPP may refuse connections from GitHub's
-# cloud, so the owner's PC also fetches it into `snapshot` (.github/workflows/gem.yml), which the
-# daily cloud run uses when its own live fetch fails.
+# 01.10.2026. Bids are read from its public bid list. SHPP refuses connections from GitHub's
+# cloud, so the owner's PC fetches it into `snapshot` (.github/workflows/gem.yml) and the daily
+# cloud run merges that file. live: true fetches directly instead (local runs in India).
 shpp:
   enabled: true
   name: Rajasthan SHPP
   base_url: https://shpp.rajasthan.gov.in
   home_url: https://shpp.rajasthan.gov.in/
-  list_paths: ["/"]          # pages with bid tables; their "More..." and page links are followed
-  max_pages: 60
-  live: true
+  render: true               # read /advance-search in headless Chromium (needs Playwright)
+  list_paths: ["/"]          # render: false only: plain HTML pages with bid tables
+  max_pages: 30              # per list tab, 100 rows each
+  live: false
   snapshot: data/shpp_bids.json
   max_age_hours: 36
   request_delay_seconds: 0.5

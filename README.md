@@ -13,14 +13,15 @@ and publishes the report on GitHub Pages.
 
 ## How it works
 
-1. `crawler/shpp.py` reads SHPP's public bid tables (home page "Latest Bids", corrigenda and
-   cancelled bids, plus the "More..." and page links they lead to). Tables are found by their
-   column headings (Title, Department, UBN, Location, Category, Publish Date, Submission End
-   Date). Corrigenda update the original bid's deadline; cancelled bids are closed. A bid is
-   keyed by its UBN (e.g. `Goods/2026-27/0095/012`); SHPP has no public page per bid, so the
-   site copies the UBN and opens SHPP (log in with Rajasthan SSO and search it). SHPP may refuse
-   connections from GitHub's cloud, so the owner's PC also fetches it into
-   `data/shpp_bids.json`, which the daily job uses when its own fetch fails.
+1. `crawler/shpp.py` reads SHPP's public bid list (`/advance-search`, tabs "Latest Bids",
+   "Latest Corrigendum" and "Cancelled Bids"). SHPP is an Angular app whose data API is
+   encrypted, so the page is rendered in headless Chromium (Playwright) and the visible tables
+   are read, 100 rows per page, by their column headings (Title, Department, UBN, Location,
+   Category, Publish Date, Submission End Date). Corrigenda update the original bid's deadline;
+   cancelled bids are closed. A bid is keyed by its UBN (e.g. `Goods/2026-27/0095/012`); SHPP
+   has no public page per bid, so the site copies the UBN and opens SHPP (log in with Rajasthan
+   SSO and search it). SHPP refuses connections from GitHub's cloud, so the owner's PC fetches
+   it into `data/shpp_bids.json` (with GeM, below) and the daily job merges that file.
    `crawler/gepnic.py` reads the old eProc "Tenders by Organisation" pages (no captcha) and each
    tender's detail page in the same session. While eProc shows its maintenance page the crawl
    is skipped and its tenders close at their deadline; this no longer fails the run.
