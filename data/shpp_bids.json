@@ -1,23 +1,23 @@
 {
-"fetched_at": "2026-12-07T00:06",
+"fetched_at": "2026-12-10T00:14",
 "stats": {
 "pages": 10,
 "tabs": {
 "Latest Bids": {
-"rows": 217,
-"total": 217
+"rows": 228,
+"total": 228
 },
 "Latest Corrigendum": {
-"rows": 170,
-"total": 170
+"rows": 190,
+"total": 190
 },
 "Cancelled Bids": {
-"rows": 401,
-"total": 401
+"rows": 435,
+"total": 435
 }
 },
 "complete": true,
-"rows": 788,
+"rows": 853,
 "requests": 0
 },
 "rows": [
@@ -52,6 +52,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Supply of Seven Lakh LED Street Lights in various Urban Local Bodies of the State under Budget Announcement for the year 2026-27",
+"department": "Local Self Government Department, Jaipur",
+"ubn": "Goods/2026-27/0001/056",
+"location": "DIRECTOR DLB JPR",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "07-01-2027",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Electrical Items including Cooler and various type of Fans",
 "department": "Rajasthan Public Service Commission, Ajmer",
 "ubn": "Goods/2026-27/0001/082",
@@ -69,6 +79,16 @@
 "category": "Goods",
 "published": "31-07-2026",
 "closing": "01-08-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of IT Equipments VLTDS",
+"department": "Rajasthan State Road Transport Corporation",
+"ubn": "Goods/2026-27/0001/100120",
+"location": "Rajasthan State Road Transport Corporation",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -282,16 +302,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of others",
-"department": "University of Rajasthan",
-"ubn": "Goods/2026-27/0003/100081",
-"location": "University of Rajasthan",
-"category": "Goods",
-"published": "04-12-2026",
-"closing": "09-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Corrigendum for Requisition 20261001882444 - Procurement of Electrical Item Split AC",
 "department": "Subordinate Engineering Training Institute, Jaipur",
 "ubn": "Goods/2026-27/0003/188",
@@ -329,16 +339,6 @@
 "category": "Goods",
 "published": "02-07-2026",
 "closing": "03-07-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of craft paper stationery items.",
-"department": "Pension and Pensioners' Welfare Department, Jaipur",
-"ubn": "Goods/2026-27/0004/067",
-"location": "Director, Pension & Pensioners Welfare Department, Jaipur",
-"category": "Goods",
-"published": "26-11-2026",
-"closing": "07-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -392,6 +392,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Sanitary Napkin Incinerator",
+"department": "Rajasthan Public Service Commission, Ajmer",
+"ubn": "Goods/2026-27/0005/082",
+"location": "Secretary, Rajasthan Public Service Commission, Rajasthan, Ajmer",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "10-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Stationery",
 "department": "Technical Education Department, Jodhpur",
 "ubn": "Goods/2026-27/0005/102",
@@ -409,6 +419,16 @@
 "category": "Goods",
 "published": "14-08-2026",
 "closing": "14-08-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Cancellation of 11/2026-27",
+"department": "Minorities Affairs Department, Jaipur",
+"ubn": "Goods/2026-27/0005/174",
+"location": "District Minority Welfare Officer, Alwar",
+"category": "Goods",
+"published": "27-11-2026",
+"closing": "27-11-2026",
 "published_at": "SHPP"
 },
 {
@@ -482,16 +502,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "12/2026-27 goods for residential school",
-"department": "Minorities Affairs Department, Jaipur",
-"ubn": "Goods/2026-27/0006/174",
-"location": "District Minority Welfare Officer, Alwar",
-"category": "Goods",
-"published": "03-12-2026",
-"closing": "09-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Corrigendum for Requisition 20261001882505 - Procurement of Furniture and Fixtures",
 "department": "Subordinate Engineering Training Institute, Jaipur",
 "ubn": "Goods/2026-27/0006/188",
@@ -562,13 +572,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of OTHERS",
+"title": "Cancellation of Procurement of OTHERS",
 "department": "Transport Department, Jaipur",
 "ubn": "Goods/2026-27/0007/104",
 "location": "Regional Transport Office Jodhpur",
 "category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "30-11-2026",
+"closing": "01-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -582,22 +592,22 @@
 "published_at": "SHPP"
 },
 {
+"title": "14/2026-27 furniture for residential schools",
+"department": "Minorities Affairs Department, Jaipur",
+"ubn": "Goods/2026-27/0007/174",
+"location": "District Minority Welfare Officer, Alwar",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261040522841 - Procurement of Furniture and Fixtures",
 "department": "Department of Personnel [Government Secretariat, including State Plan Machinery, Rajasthan Planning Board], Jaipur",
 "ubn": "Goods/2026-27/0007/4052",
 "location": "DOP [Government Secretariat, including-State Plan Machinery, Raj. Planning Board]",
 "category": "Goods",
 "published": "02-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Furniture and Fixtures",
-"department": "Department of Personnel [Government Secretariat, including State Plan Machinery, Rajasthan Planning Board], Jaipur",
-"ubn": "Goods/2026-27/0007/4052",
-"location": "DOP [Government Secretariat, including-State Plan Machinery, Raj. Planning Board]",
-"category": "Goods",
-"published": "13-11-2026",
 "closing": "07-12-2026",
 "published_at": "SHPP"
 },
@@ -632,6 +642,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Furniture and Fixtures",
+"department": "Local Fund Audit Department, Jaipur",
+"ubn": "Goods/2026-27/0008/057",
+"location": "ADDITIONAL DIRECTOR, LOCAL FUND AUDIT DEPARTMENT, KOTA.",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of 30 NEW RACKS FOR ACJM SAMBHAR LAKE",
 "department": "Rajasthan High Court, Jodhpur",
 "ubn": "Goods/2026-27/0008/073",
@@ -652,13 +672,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of OTHERS",
+"title": "Cancellation of Procurement of OTHERS",
 "department": "Transport Department, Jaipur",
 "ubn": "Goods/2026-27/0008/104",
 "location": "Regional Transport Office Jodhpur",
 "category": "Goods",
 "published": "01-12-2026",
-"closing": "08-12-2026",
+"closing": "01-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -692,13 +712,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of others",
+"title": "Cancellation of Procurement of others",
 "department": "Transport Department, Jaipur",
 "ubn": "Goods/2026-27/0009/104",
 "location": "Regional Transport Office Jodhpur",
 "category": "Goods",
 "published": "01-12-2026",
-"closing": "08-12-2026",
+"closing": "01-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -752,16 +772,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "ROAD SAFETY FLEX AND BANNER",
-"department": "Transport Department, Jaipur",
-"ubn": "Goods/2026-27/0010/104",
-"location": "Regional Transport Office Chittorgarh",
-"category": "Goods",
-"published": "03-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Procurement of Oct With High Resolution Ir Fundus Imaging Anterior Segment Oct And Oct Base Angiography For Ophthalmology",
 "department": "S.P. Medical College and Associated Group of Hospitals, Bikaner",
 "ubn": "Goods/2026-27/0010/198",
@@ -789,6 +799,16 @@
 "category": "Goods",
 "published": "03-12-2026",
 "closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement oF MEDAL MOMENTO AND TROPHY",
+"department": "Women's Engineering College, Ajmer",
+"ubn": "Goods/2026-27/0010/4164",
+"location": "MAHILA ENGG. COLLEGE AJMER",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "16-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -849,6 +869,16 @@
 "category": "Goods",
 "published": "12-06-2026",
 "closing": "15-06-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Road Safety Items",
+"department": "Transport Department, Jaipur",
+"ubn": "Goods/2026-27/0011/104",
+"location": "Regional Transport Office Jaipur-II",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "11-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -922,6 +952,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Corrigendum for Requisition 20260701031118 - Designing and Printing of brochures, booklets, maps, Vinyls posters for publicity and promotion of Punch Gaurav selected Chambal River front Kota",
+"department": "Tourism Department, Jaipur",
+"ubn": "Goods/2026-27/0012/103",
+"location": "Tourism Department",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Designing and Printing of brochures, booklets, maps, Vinyls posters for publicity and promotion of Punch Gaurav selected Chambal River front Kota",
 "department": "Tourism Department, Jaipur",
 "ubn": "Goods/2026-27/0012/103",
@@ -929,6 +969,16 @@
 "category": "Goods",
 "published": "03-12-2026",
 "closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of others",
+"department": "Transport Department, Jaipur",
+"ubn": "Goods/2026-27/0012/104",
+"location": "Regional Transport Office Jodhpur",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "12-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1002,6 +1052,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of others",
+"department": "Transport Department, Jaipur",
+"ubn": "Goods/2026-27/0013/104",
+"location": "Regional Transport Office Jodhpur",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "12-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Computer Parts for the year 2026-2027 up to 31-03-2027",
 "department": "Water Resource Department (CE, Hanumangarh)",
 "ubn": "Goods/2026-27/0013/214",
@@ -1012,23 +1072,33 @@
 "published_at": "SHPP"
 },
 {
-"title": "Corrigendum for Requisition 20261200073971 - Procurement of Electronic Items",
-"department": "Ayurved Department, Ajmer",
-"ubn": "Goods/2026-27/0014/007",
-"location": "Government Ayurveda Yoga and Naturopathy Integrated College Jaipur",
-"category": "Goods",
-"published": "04-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Electronic Items",
+"title": "Cancellation of Procurement of Electronic Items",
 "department": "Ayurved Department, Ajmer",
 "ubn": "Goods/2026-27/0014/007",
 "location": "Government Ayurveda Yoga and Naturopathy Integrated College Jaipur",
 "category": "Goods",
 "published": "01-12-2026",
-"closing": "07-12-2026",
+"closing": "01-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Corrigendum for Requisition 20261200073971 - Procurement of Electronic Items",
+"department": "Ayurved Department, Ajmer",
+"ubn": "Goods/2026-27/0014/007",
+"location": "Government Ayurveda Yoga and Naturopathy Integrated College Jaipur",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "08-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of others",
+"department": "Transport Department, Jaipur",
+"ubn": "Goods/2026-27/0014/104",
+"location": "Regional Transport Office Jodhpur",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "12-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1192,13 +1262,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Stationery and other items",
+"title": "Cancellation of Procurement of Stationery and other items",
 "department": "Ayurved Department, Ajmer",
 "ubn": "Goods/2026-27/0018/007",
 "location": "Government Ayurveda Yoga and Naturopathy Integrated College Bharatpur",
 "category": "Goods",
-"published": "03-12-2026",
-"closing": "10-12-2026",
+"published": "02-12-2026",
+"closing": "03-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1232,13 +1302,23 @@
 "published_at": "SHPP"
 },
 {
+"title": "Corrigendum for Requisition 20261100283617 - Procurement of IT Equipments- All In One Desktop Computer intel i5 with 13 generation 7 pcs, Laptop 1 pcs and MFP laser Printer 2 pcs.",
+"department": "Employment Department, Jaipur",
+"ubn": "Goods/2026-27/0019/028",
+"location": "Sub Regional Employment Office, Pali",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "10-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Procurement of IT Equipments- All In One Desktop Computer intel i5 with 13 generation 7 pcs, Laptop 1 pcs and MFP laser Printer 2 pcs.",
 "department": "Employment Department, Jaipur",
 "ubn": "Goods/2026-27/0019/028",
 "location": "Sub Regional Employment Office, Pali",
 "category": "Goods",
 "published": "26-11-2026",
-"closing": "07-12-2026",
+"closing": "10-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1312,13 +1392,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Drugs And Medicine",
+"title": "Cancellation of Procurement of Drugs And Medicine",
 "department": "Ayurved Department, Ajmer",
 "ubn": "Goods/2026-27/0021/007",
 "location": "Dy. Director Ayurved Deptt.District Hanumangarh",
 "category": "Goods",
 "published": "04-12-2026",
-"closing": "07-12-2026",
+"closing": "04-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1382,13 +1462,23 @@
 "published_at": "SHPP"
 },
 {
+"title": "Corrigendum for Requisition 20261200283981 - Procurement of Printing",
+"department": "Employment Department, Jaipur",
+"ubn": "Goods/2026-27/0022/028",
+"location": "District Employment Office, Tonk",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Procurement of Printing",
 "department": "Employment Department, Jaipur",
 "ubn": "Goods/2026-27/0022/028",
 "location": "District Employment Office, Tonk",
 "category": "Goods",
 "published": "01-12-2026",
-"closing": "07-12-2026",
+"closing": "11-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1399,16 +1489,6 @@
 "category": "Goods",
 "published": "06-08-2026",
 "closing": "07-08-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Food and Beverage Products",
-"department": "Employment Department, Jaipur",
-"ubn": "Goods/2026-27/0023/028",
-"location": "District Employment Office, Tonk",
-"category": "Goods",
-"published": "01-12-2026",
-"closing": "07-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1482,6 +1562,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Electronic Items, General Stores, Medical Equipment And Devices",
+"department": "Ayurved Department, Ajmer",
+"ubn": "Goods/2026-27/0024/007",
+"location": "Government Ayurveda Yoga and Naturopathy Integrated College Jaipur",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Diesel pump set and Diggi LHPE Sheet supply",
 "department": "Forest Department, Jaipur",
 "ubn": "Goods/2026-27/0024/035",
@@ -1532,6 +1622,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Sports Kit For Pujya Rami Devi Ramnarayan Rathi Government Girls Sainik Schools Jaimalsar",
+"department": "Secondary Education Department, Bikaner",
+"ubn": "Goods/2026-27/0025/070",
+"location": "D.E.O. (H.Q.) SEC. EDU., BIKANER",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "21-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261000152332 - Commissioning of Smart Class Room",
 "department": "College Education Department, Jaipur",
 "ubn": "Goods/2026-27/0026/015",
@@ -1552,13 +1652,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Printer Cartridge Purchase",
-"department": "Rajasthan High Court, Jodhpur",
-"ubn": "Goods/2026-27/0026/073",
-"location": "District and Sessions Judge, Jaipur Metropolitan-I",
+"title": "Procurement of Stationery items etc",
+"department": "Secondary Education Department, Bikaner",
+"ubn": "Goods/2026-27/0026/070",
+"location": "D.E.O. (H.Q.) SEC. EDU., JODHPUR",
 "category": "Goods",
-"published": "28-11-2026",
-"closing": "07-12-2026",
+"published": "09-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1602,13 +1702,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Supply and Installation of Single Function Laser Printer",
-"department": "Rajasthan High Court, Jodhpur",
-"ubn": "Goods/2026-27/0027/073",
-"location": "Appellant Rent Tribunal, Jodhpur Metro",
+"title": "Procurement of Sports Track Suit, T-Shirt, Sports Kit, Running Shoes, Shoes According to Sport, Socks, Sweater, Kit Bag, School Uniform, Sports Accessories",
+"department": "Secondary Education Department, Bikaner",
+"ubn": "Goods/2026-27/0027/070",
+"location": "SARDUL SPORTS SCHOOL",
 "category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "09-12-2026",
+"closing": "24-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1662,13 +1762,33 @@
 "published_at": "SHPP"
 },
 {
+"title": "Corrigendum for Requisition 20261201054125 - Procurement of Stationery And Other Items",
+"department": "Treasuries and Accounts Department, Jaipur",
+"ubn": "Goods/2026-27/0029/105",
+"location": "Directorate Treasury and Accounts",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Procurement of Stationery And Other Items",
 "department": "Treasuries and Accounts Department, Jaipur",
 "ubn": "Goods/2026-27/0029/105",
 "location": "Directorate Treasury and Accounts",
 "category": "Goods",
 "published": "02-12-2026",
-"closing": "08-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Stationery",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Goods/2026-27/0029/167",
+"location": "C.D.P.O. Kuchaman City",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1702,13 +1822,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Furniture and Fixtures",
+"title": "Cancellation of Procurement of Furniture and Fixtures",
 "department": "Treasuries and Accounts Department, Jaipur",
 "ubn": "Goods/2026-27/0030/105",
 "location": "Treasury Office, Hanumangarh",
 "category": "Goods",
 "published": "03-12-2026",
-"closing": "10-12-2026",
+"closing": "03-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1772,6 +1892,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Annual Rate Contract for Procurement of Stationery",
+"department": "Rajasthan High Court, Jodhpur",
+"ubn": "Goods/2026-27/0033/073",
+"location": "District and Sessions Judge, Jodhpur District",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20260800121753 - Procurement of Printing Flex, banner and other items",
 "department": "Women Empowerment Department, Jaipur",
 "ubn": "Goods/2026-27/0034/012",
@@ -1789,6 +1919,26 @@
 "category": "Goods",
 "published": "18-11-2026",
 "closing": "19-11-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Annual Rate Contract for Procurement of Toner Cartridge Refilling and Parts Replacement",
+"department": "Rajasthan High Court, Jodhpur",
+"ubn": "Goods/2026-27/0034/073",
+"location": "District and Sessions Judge, Jodhpur District",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Cancellation of Procurement of Ambulance-01 Nos for Psychiatric Centre, Jaipur",
+"department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
+"ubn": "Goods/2026-27/0034/202",
+"location": "Medical College, Jaipur",
+"category": "Goods",
+"published": "26-09-2026",
+"closing": "31-10-2026",
 "published_at": "SHPP"
 },
 {
@@ -1822,16 +1972,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement OF RO AND WATER COOLER",
-"department": "Police Department, Jaipur",
-"ubn": "Goods/2026-27/0035/069",
-"location": "PTS Morwaniya, Udaipur",
-"category": "Goods",
-"published": "04-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of General Stores",
 "department": "College Education Department, Jaipur",
 "ubn": "Goods/2026-27/0036/015",
@@ -1849,6 +1989,16 @@
 "category": "Goods",
 "published": "03-12-2026",
 "closing": "05-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Plant And Machinery",
+"department": "Rajasthan High Court, Jodhpur",
+"ubn": "Goods/2026-27/0036/073",
+"location": "District and Sessions Judge, Kota",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1879,6 +2029,16 @@
 "category": "Goods",
 "published": "21-10-2026",
 "closing": "25-10-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Split Air conditioner",
+"department": "Rajasthan High Court, Jodhpur",
+"ubn": "Goods/2026-27/0037/073",
+"location": "District and Sessions Judge, Jaipur Metropolitan-I",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "19-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -1922,6 +2082,26 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Zerocom Telescope 527 with Mount for Sniper Rifles",
+"department": "Police Department, Jaipur",
+"ubn": "Goods/2026-27/0038/069",
+"location": "COMMANDANT COMMANDO POLICE TRAINING SCHOOL,JODHPUR",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "18-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Computer with UPS Printer and Photocopiers Machine",
+"department": "Rajasthan High Court, Jodhpur",
+"ubn": "Goods/2026-27/0038/073",
+"location": "District and Sessions Judge, Jaipur Metropolitan-I",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "19-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Setting Up Tinkering Labs in School Launchpads and District Incubators college Launchpads",
 "department": "Information Technology and Communication Department, Jaipur",
 "ubn": "Goods/2026-27/0038/195",
@@ -1948,16 +2128,6 @@
 "location": "Joint Director Economics & Statistics Office, Jodhpur",
 "category": "Goods",
 "published": "04-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Stationery",
-"department": "Economics and Statistics Department, Jaipur",
-"ubn": "Goods/2026-27/0039/025",
-"location": "Joint Director Economics & Statistics Office, Jodhpur",
-"category": "Goods",
-"published": "01-12-2026",
 "closing": "07-12-2026",
 "published_at": "SHPP"
 },
@@ -2012,16 +2182,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Stationery",
-"department": "Economics and Statistics Department, Jaipur",
-"ubn": "Goods/2026-27/0040/025",
-"location": "Joint Director Economics & Statistics Office, Jodhpur",
-"category": "Goods",
-"published": "01-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Procurement of IT Equipments",
 "department": "Forest Department, Jaipur",
 "ubn": "Goods/2026-27/0040/035",
@@ -2062,6 +2222,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Food and Tea Arrangement for 2 days ECT Training Programme",
+"department": "Rajasthan High Court, Jodhpur",
+"ubn": "Goods/2026-27/0040/073",
+"location": "Appellant Rent Tribunal, Jodhpur Metro",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "16-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Electronic Items",
 "department": "Information Technology and Communication Department, Jaipur",
 "ubn": "Goods/2026-27/0040/195",
@@ -2072,13 +2242,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Vehicle",
+"title": "Cancellation of Procurement of Vehicle",
 "department": "Panchayati Raj Department, Jaipur",
 "ubn": "Goods/2026-27/0040/206",
 "location": "Panchyat Samiti Hindauli",
 "category": "Goods",
-"published": "03-12-2026",
-"closing": "08-12-2026",
+"published": "01-12-2026",
+"closing": "03-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -2142,13 +2312,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Spare Parts for rotary rig",
+"title": "Corrigendum for Requisition 20261100403936 - Procurement of Spare Parts for rotary rig",
 "department": "Ground Water Department, Jodhpur",
 "ubn": "Goods/2026-27/0043/040",
 "location": "Executive Engineer G.W.D Jaipur",
 "category": "Goods",
-"published": "30-11-2026",
-"closing": "07-12-2026",
+"published": "07-12-2026",
+"closing": "09-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -2162,13 +2332,23 @@
 "published_at": "SHPP"
 },
 {
-"title": "Rate Contract of Spare Parts of RO 1000 LPH",
-"department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
-"ubn": "Goods/2026-27/0043/202",
-"location": "Medical College, Jaipur",
+"title": "Procurement of Vehicle",
+"department": "Panchayati Raj Department, Jaipur",
+"ubn": "Goods/2026-27/0043/206",
+"location": "Panchyat Samiti Hindauli",
 "category": "Goods",
-"published": "28-11-2026",
-"closing": "07-12-2026",
+"published": "08-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Winch Hydraulic Motor for Departmental Imported Heavy Duty Rig",
+"department": "Ground Water Department, Jodhpur",
+"ubn": "Goods/2026-27/0044/040",
+"location": "Executive Engineer G.W.D Jodhpur",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "18-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -2249,6 +2429,16 @@
 "category": "Goods",
 "published": "21-10-2026",
 "closing": "02-11-2026",
+"published_at": "SHPP"
+},
+{
+"title": "FOOD AND REFRESHMENT SUPPLY CENSUS",
+"department": "Economics and Statistics Department, Jaipur",
+"ubn": "Goods/2026-27/0047/025",
+"location": "Deputy Director Economics & Statistics Office, Dausa",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -2492,16 +2682,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Printing",
-"department": "Horticulture Department, Jaipur",
-"ubn": "Goods/2026-27/0058/043",
-"location": "deputy director horticulture,Hanumangarh",
-"category": "Goods",
-"published": "03-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of Stationery And Other Items",
 "department": "Women Empowerment Department, Jaipur",
 "ubn": "Goods/2026-27/0059/012",
@@ -2672,13 +2852,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Electronic Items",
+"title": "Corrigendum for Requisition 20261100153245 - Procurement of Electronic Items",
 "department": "College Education Department, Jaipur",
 "ubn": "Goods/2026-27/0067/015",
 "location": "Govt.Commerce College, Kota",
 "category": "Goods",
-"published": "05-12-2026",
-"closing": "07-12-2026",
+"published": "07-12-2026",
+"closing": "09-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -2742,13 +2922,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Others",
+"title": "Cancellation of SEVA FIRST INNOVATION CHALLANGE 2026",
 "department": "Information Technology and Communication Department, Jaipur",
-"ubn": "Goods/2026-27/0072/195",
+"ubn": "Goods/2026-27/0071/195",
 "location": "District Office Department of Information Technology and Communication, Jalore",
 "category": "Goods",
-"published": "05-12-2026",
-"closing": "07-12-2026",
+"published": "04-12-2026",
+"closing": "04-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -2782,6 +2962,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Cancellation of Procurement of Disposable Laboratory Items",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Goods/2026-27/0076/058",
+"location": "Principal Medical Officer,Kisangarh (Ajmer)",
+"category": "Goods",
+"published": "26-10-2026",
+"closing": "26-10-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261100123657 - Procurement of IT Equipments",
 "department": "Women Empowerment Department, Jaipur",
 "ubn": "Goods/2026-27/0077/012",
@@ -2789,16 +2979,6 @@
 "category": "Goods",
 "published": "26-11-2026",
 "closing": "29-11-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Electronic Items, IT Equipments",
-"department": "Board of Revenue, Ajmer",
-"ubn": "Goods/2026-27/0077/088",
-"location": "Ajmer Registrar, Board of Revenue For Rajasthan, Ajmer",
-"category": "Goods",
-"published": "26-11-2026",
-"closing": "08-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -2812,22 +2992,22 @@
 "published_at": "SHPP"
 },
 {
+"title": "Cancellation of Procurement of Banner and flex printing",
+"department": "Women Empowerment Department, Jaipur",
+"ubn": "Goods/2026-27/0079/012",
+"location": "Dy. Director, Women & Child Development Deptt., Udaipur",
+"category": "Goods",
+"published": "25-11-2026",
+"closing": "26-11-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261100123714 - Procurement of Banner and flex printing",
 "department": "Women Empowerment Department, Jaipur",
 "ubn": "Goods/2026-27/0079/012",
 "location": "Dy. Director, Women & Child Development Deptt., Udaipur",
 "category": "Goods",
 "published": "03-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Banner and flex printing",
-"department": "Women Empowerment Department, Jaipur",
-"ubn": "Goods/2026-27/0079/012",
-"location": "Dy. Director, Women & Child Development Deptt., Udaipur",
-"category": "Goods",
-"published": "26-11-2026",
 "closing": "07-12-2026",
 "published_at": "SHPP"
 },
@@ -2942,6 +3122,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Cancellation of Procurement of X-RAY FILMS for radiography department at DH Ratangarh",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Goods/2026-27/0087/058",
+"location": "Principal Medical Officer,Ratangarh (Churu)",
+"category": "Goods",
+"published": "02-11-2026",
+"closing": "02-11-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261100583271 - Procurement of Reagent/consumables/kits",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Goods/2026-27/0089/058",
@@ -3012,16 +3202,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Gift Items",
-"department": "Women Empowerment Department, Jaipur",
-"ubn": "Goods/2026-27/0093/012",
-"location": "Dy. Director, Women & Child Development Deptt., Bhilwara",
-"category": "Goods",
-"published": "01-12-2026",
-"closing": "09-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of General Stores",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Goods/2026-27/0094/058",
@@ -3029,6 +3209,16 @@
 "category": "Goods",
 "published": "12-11-2026",
 "closing": "12-11-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Furniture and Fixtures",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Goods/2026-27/0094/088",
+"location": "Board of Revenue For Rajasthan, Ajmer",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3048,7 +3238,17 @@
 "location": "Government College Baap(Jodhpur)",
 "category": "Goods",
 "published": "25-11-2026",
-"closing": "09-12-2026",
+"closing": "19-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Corrigendum for Requisition 20261100153310 - COMMISSIONING OF SMART CLASSROOMA AT GOVT. COLLEGE, BAAP",
+"department": "College Education Department, Jaipur",
+"ubn": "Goods/2026-27/0095/015",
+"location": "Government College Baap(Jodhpur)",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "19-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3132,6 +3332,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Tonner Refilling and Printer Accessories Service and Purchase of Original Tonner Etc.",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Goods/2026-27/0099/088",
+"location": "Jodhpur Collector Jodhpur",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Stationery",
 "department": "Agriculture Department, Jaipur",
 "ubn": "Goods/2026-27/0100/002",
@@ -3172,6 +3382,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Food arrangements for Cenus 2027 training of Enumerators second phase Tehsil Arain",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Goods/2026-27/0102/088",
+"location": "Ajmer Collector Ajmer",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20260800021787 - Procurement of Gift items and General Stores",
 "department": "Agriculture Department, Jaipur",
 "ubn": "Goods/2026-27/0103/002",
@@ -3179,6 +3399,16 @@
 "category": "Goods",
 "published": "25-08-2026",
 "closing": "25-08-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Lantern for AICS 2026-27 and other purposes",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Goods/2026-27/0103/088",
+"location": "Jaipur Collector Jaipur",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "10-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3232,6 +3462,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Flex, Banner and Flex With frame",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Goods/2026-27/0104/088",
+"location": "Jaipur Collector Jaipur",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "10-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "ARRANGMENT OF TENT",
 "department": "Women Empowerment Department, Jaipur",
 "ubn": "Goods/2026-27/0105/012",
@@ -3239,6 +3479,16 @@
 "category": "Goods",
 "published": "03-12-2026",
 "closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Tennis Ball For AICS 2026-27 and other purposes",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Goods/2026-27/0105/088",
+"location": "Jaipur Collector Jaipur",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "10-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3282,6 +3532,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Cancellation of Procurement of Printing",
+"department": "Women Empowerment Department, Jaipur",
+"ubn": "Goods/2026-27/0110/012",
+"location": "Dy. Director, Women & Child Development Deptt., Rajsmand",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "07-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Commissioning of Smart Class Room",
 "department": "College Education Department, Jaipur",
 "ubn": "Goods/2026-27/0110/015",
@@ -3302,13 +3562,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Ophthalmic Equipment And Devices",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0111/058",
-"location": "Principal Medical Officer,Nathdwara (Rajsamand)",
+"title": "Procurement of pagdi - shawl-uparna",
+"department": "Women Empowerment Department, Jaipur",
+"ubn": "Goods/2026-27/0112/012",
+"location": "Dy. Director, Women & Child Development Deptt., Udaipur",
 "category": "Goods",
-"published": "03-12-2026",
-"closing": "08-12-2026",
+"published": "09-12-2026",
+"closing": "16-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3362,6 +3622,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Printing ID Card",
+"department": "College Education Department, Jaipur",
+"ubn": "Goods/2026-27/0118/015",
+"location": "PRN. GOVT. COLLEGE, BHOPALGARH",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "12-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Printing FOR MISSION MADHUHARI",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Goods/2026-27/0118/058",
@@ -3369,6 +3639,16 @@
 "category": "Goods",
 "published": "26-11-2026",
 "closing": "26-11-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of General Stores",
+"department": "College Education Department, Jaipur",
+"ubn": "Goods/2026-27/0119/015",
+"location": "COLLEGE EDUCATION department JAIPUR",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "10-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3382,13 +3662,33 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Food For Work shope and Training",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0120/058",
-"location": "Chief Medical & Health Officer, Rajsamand",
+"title": "Procurement of Smart Classroom at Govt College Bijoliya, Bhilwara",
+"department": "College Education Department, Jaipur",
+"ubn": "Goods/2026-27/0120/015",
+"location": "Govt College Bijolia, Bhilwara",
 "category": "Goods",
-"published": "26-11-2026",
-"closing": "08-12-2026",
+"published": "08-12-2026",
+"closing": "19-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Others",
+"department": "College Education Department, Jaipur",
+"ubn": "Goods/2026-27/0121/015",
+"location": "COLLEGE EDUCATION department JAIPUR",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Others",
+"department": "College Education Department, Jaipur",
+"ubn": "Goods/2026-27/0123/015",
+"location": "Govt.College, Nasirawad",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3402,13 +3702,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of installation, testing, commissioning and purchase of Battery and Mains Contactor for Greaves 160 KVA D G Set",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0125/058",
-"location": "Principal Medical Officer,Ratangarh (Churu)",
+"title": "COMMISSIONING OF SMART CLASS ROOM",
+"department": "College Education Department, Jaipur",
+"ubn": "Goods/2026-27/0126/015",
+"location": "Govt college Sangod, kota",
 "category": "Goods",
-"published": "30-11-2026",
-"closing": "09-12-2026",
+"published": "09-12-2026",
+"closing": "29-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3422,6 +3722,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "COMMISSIONING OF SMART CLASSROOM",
+"department": "College Education Department, Jaipur",
+"ubn": "Goods/2026-27/0129/015",
+"location": "Govt. College Nadoti",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "21-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Others",
 "department": "Agriculture Department, Jaipur",
 "ubn": "Goods/2026-27/0130/002",
@@ -3429,16 +3739,6 @@
 "category": "Goods",
 "published": "14-10-2026",
 "closing": "15-10-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement for Photo copy",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0130/058",
-"location": "Chief Medical & Health Officer, Rajsamand",
-"category": "Goods",
-"published": "30-11-2026",
-"closing": "08-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3472,23 +3772,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Ragister piniting work",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0138/058",
-"location": "Chief Medical & Health Officer, Rajsamand",
+"title": "Procurement of Electrical Items",
+"department": "Agriculture Department, Jaipur",
+"ubn": "Goods/2026-27/0139/002",
+"location": "A.R.O. (Botnay) , Seed Testing Lab., Alwar",
 "category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Stationery And Other Items",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0141/058",
-"location": "Chief Medical & Health Officer, Rajsamand",
-"category": "Goods",
-"published": "02-12-2026",
-"closing": "09-12-2026",
+"published": "08-12-2026",
+"closing": "21-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3499,16 +3789,6 @@
 "category": "Goods",
 "published": "01-12-2026",
 "closing": "04-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Medical Equipment And Devices",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0146/058",
-"location": "Directorate of Medical & Health Services, Rajasthan, Jaipur (HOD)",
-"category": "Goods",
-"published": "03-12-2026",
-"closing": "08-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3552,16 +3832,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Stationery",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Goods/2026-27/0153/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
-"category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Procurement of Medical Equipment And Devices",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Goods/2026-27/0153/058",
@@ -3572,13 +3842,33 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Stationery",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Goods/2026-27/0154/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
+"title": "Procurement of Hospital Curtains and Hospital Curtain Track System with Installation",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Goods/2026-27/0154/058",
+"location": "Principal Medical Officer,Ratangarh (Churu)",
 "category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "07-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of IT Equipments",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Goods/2026-27/0155/058",
+"location": "Directorate of Medical & Health Services, Rajasthan, Jaipur (HOD)",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Corrigendum for Requisition 20261200023988 - KISAN DIWAS FOOD PACKETS",
+"department": "Agriculture Department, Jaipur",
+"ubn": "Goods/2026-27/0156/002",
+"location": "Asstt.Dir.Agri.(Ext.). BAYANA",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "16-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3588,67 +3878,37 @@
 "location": "Asstt.Dir.Agri.(Ext.). BAYANA",
 "category": "Goods",
 "published": "02-12-2026",
-"closing": "10-12-2026",
+"closing": "16-12-2026",
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of General Stores",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Goods/2026-27/0157/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
+"title": "Procurement of Electrical Items",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Goods/2026-27/0160/058",
+"location": "Chief Medical & Health Officer, Bharatpur",
 "category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "09-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of General Stores",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Goods/2026-27/0158/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
+"title": "Procurement of Printing and Stationery and IEC Item",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Goods/2026-27/0161/058",
+"location": "Principal Medical Officer,DH Sanganer (Jaipur)",
 "category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "08-12-2026",
+"closing": "23-12-2026",
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Stationery",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Goods/2026-27/0161/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
+"title": "Procurement of Hemodialysis Disposable Consumable regents and cleaning Items",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Goods/2026-27/0162/058",
+"location": "Principal Medical Officer SDH, Deogarh (Rajsamand)",
 "category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Stationery",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Goods/2026-27/0166/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
-"category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Stationery",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Goods/2026-27/0167/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
-"category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Stationery",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Goods/2026-27/0168/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
-"category": "Goods",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "08-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3682,6 +3942,36 @@
 "published_at": "SHPP"
 },
 {
+"title": "FOR RATE CONTRACT WITH BIDDERS FOR THE SUPPLY OF SOIL TESTING KITS FOR SCHOOLS SELECTED UNDER THE SOIL HEALTH PROGRAM IN THE RKVY - SOIL HEALTH AND FERTILITY SCHEME",
+"department": "Agriculture Department, Jaipur",
+"ubn": "Goods/2026-27/0183/002",
+"location": "Joint. Director Agri.(Ext.) Z.P. ,Hanumangarh",
+"category": "Goods",
+"published": "07-12-2026",
+"closing": "22-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Others",
+"department": "Agriculture Department, Jaipur",
+"ubn": "Goods/2026-27/0186/002",
+"location": "Joint. Director Agri.(Ext.)Z.P., Bhilwara",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "18-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of DIGITAL SOIL TESTING AND FERTILISER RECOMMENDATION KIT ICAR APPROVED ,PUSA STFR METER KIT AND ACCESSORIES",
+"department": "Agriculture Department, Jaipur",
+"ubn": "Goods/2026-27/0187/002",
+"location": "Joint. Director Agri.(Ext.) Z.P., KARAULI",
+"category": "Goods",
+"published": "09-12-2026",
+"closing": "21-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Furniture and Fixtures",
 "department": "Commercial Taxes Department, Jaipur",
 "ubn": "Goods/2026-27/0211/018",
@@ -3689,6 +3979,16 @@
 "category": "Goods",
 "published": "11-08-2026",
 "closing": "12-08-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of IT Equipments",
+"department": "Commercial Taxes Department, Jaipur",
+"ubn": "Goods/2026-27/0227/018",
+"location": "Commissioner Commercial Taxes Department ,Jaipur",
+"category": "Goods",
+"published": "08-12-2026",
+"closing": "11-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3872,16 +4172,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Hiring of Manpower for Child Helpline Services under Mission Vatsayla at District Child Protection Unit Khairthal Tijara for the current financial year 2026-27 upto 28 Feb 2027.",
-"department": "Child Empowerment Department",
-"ubn": "Services/2026-27/0001/220",
-"location": "Directorate, Department For Child Rights, Jaipur",
-"category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of Office support services",
 "department": "Consumer Affairs Rajasthan Jaipur",
 "ubn": "Services/2026-27/0001/224",
@@ -3899,6 +4189,16 @@
 "category": "Services",
 "published": "20-11-2026",
 "closing": "21-11-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Corrigendum for Requisition 20261241804054 - Procurement of Services of Logistics Partner for Bureau of Investment Promotion",
+"department": "Bureau of Investment Promotion (B. I. P.), Jaipur",
+"ubn": "Services/2026-27/0001/4180",
+"location": "BIP, Rajasthan",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "11-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3929,16 +4229,6 @@
 "category": "Services",
 "published": "21-10-2026",
 "closing": "23-10-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Food Arrangments",
-"department": "M.B.M University, Jodhpur",
-"ubn": "Services/2026-27/0001/4299",
-"location": "M.B.M University, Jodhpur",
-"category": "Services",
-"published": "28-11-2026",
-"closing": "07-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -4022,6 +4312,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Information Technology And Telecommunication Services",
+"department": "Rajasthan State Road Transport Corporation",
+"ubn": "Services/2026-27/0002/100120",
+"location": "RSRTC Head Office",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "17-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Office support services",
 "department": "Treasuries and Accounts Department, Jaipur",
 "ubn": "Services/2026-27/0002/105",
@@ -4062,13 +4362,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Office support services",
-"department": "Consumer Affairs Rajasthan Jaipur",
-"ubn": "Services/2026-27/0002/224",
-"location": "Consumer Affairs , Rajasthan Jaipur",
+"title": "Hiring of manpower for the District Child Protection Office at Khairthal Tijara under Mission Vatsayla",
+"department": "Child Empowerment Department",
+"ubn": "Services/2026-27/0002/220",
+"location": "Directorate, Department For Child Rights, Jaipur",
 "category": "Services",
-"published": "02-12-2026",
-"closing": "07-12-2026",
+"published": "08-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -4079,6 +4379,16 @@
 "category": "Services",
 "published": "27-11-2026",
 "closing": "28-11-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Supply of Varous Manpower at SPUP Campus Jodhpur",
+"department": "Sardar Patel University of Police, Security and Criminal Justice Jodhpur",
+"ubn": "Services/2026-27/0002/4255",
+"location": "Sardar Patel University of Police, Security and Criminal Justice, Jodhpur",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "17-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -4132,6 +4442,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Cancellation of Refreshment for Road Safety Compaigns at Chittorgarh",
+"department": "Transport Department, Jaipur",
+"ubn": "Services/2026-27/0003/104",
+"location": "Regional Transport Office Chittorgarh",
+"category": "Services",
+"published": "28-11-2026",
+"closing": "29-11-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261101043884 - Refreshment for Road Safety Compaigns at Chittorgarh",
 "department": "Transport Department, Jaipur",
 "ubn": "Services/2026-27/0003/104",
@@ -4179,6 +4499,26 @@
 "category": "Services",
 "published": "03-07-2026",
 "closing": "03-07-2026",
+"published_at": "SHPP"
+},
+{
+"title": "procurement for man power at child rights deparment jhalawar",
+"department": "Child Empowerment Department",
+"ubn": "Services/2026-27/0003/220",
+"location": "Directorate, Department For Child Rights, Jaipur",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Food Arrangments and other Services for State Level VBYLD 2026-27",
+"department": "Sports Department (including Sports Council), Jaipur",
+"ubn": "Services/2026-27/0003/4130",
+"location": "RAJASTHAN YOUTH BOARD, JAIPUR",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -4269,6 +4609,16 @@
 "category": "Services",
 "published": "18-08-2026",
 "closing": "19-08-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Cancellation of Tents with lighting and other items",
+"department": "Transport Department, Jaipur",
+"ubn": "Services/2026-27/0004/104",
+"location": "Regional Transport Office Chittorgarh",
+"category": "Services",
+"published": "28-11-2026",
+"closing": "02-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -4402,6 +4752,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Cancellation of Procurement of Vehicle for Road Safety Campaign",
+"department": "Transport Department, Jaipur",
+"ubn": "Services/2026-27/0005/104",
+"location": "Regional Transport Office Chittorgarh",
+"category": "Services",
+"published": "28-11-2026",
+"closing": "29-11-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Office support services",
 "department": "Inspection Department, Jaipur",
 "ubn": "Services/2026-27/0005/166",
@@ -4509,6 +4869,16 @@
 "category": "Services",
 "published": "03-11-2026",
 "closing": "05-11-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Maintenance and Repair Services",
+"department": "J.L.N. Medical College and Associated Group of Hospitals, Ajmer",
+"ubn": "Services/2026-27/0006/059",
+"location": "Principal, J.L.N. Medical College, Ajmer",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "16-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -4752,26 +5122,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Providing Laundry Services on Rate-Contract Basis for the period of One Year",
-"department": "General Administrative Department, Jaipur",
-"ubn": "Services/2026-27/0008/4039",
-"location": "Manager C.H. Jaipur",
-"category": "Services",
-"published": "27-11-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Rate Contract for AMC of Computer, Printer and other IT equipments",
-"department": "Department of Personnel [Government Secretariat, including State Plan Machinery, Rajasthan Planning Board], Jaipur",
-"ubn": "Services/2026-27/0008/4052",
-"location": "DOP [Government Secretariat, including-State Plan Machinery, Raj. Planning Board]",
-"category": "Services",
-"published": "25-11-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of Logistics and Transportation Services",
 "department": "Employment Department, Jaipur",
 "ubn": "Services/2026-27/0009/028",
@@ -4799,16 +5149,6 @@
 "category": "Services",
 "published": "20-11-2026",
 "closing": "26-11-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Training and Capacity Building Services",
-"department": "Industries Department, Jaipur",
-"ubn": "Services/2026-27/0009/045",
-"location": "Commissioner, Industries Rajasthan, Jaipur",
-"category": "Services",
-"published": "18-11-2026",
-"closing": "09-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -4922,13 +5262,23 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Cleaning and Housekeeping Services",
+"title": "Cancellation of Procurement of Cleaning and Housekeeping Services",
 "department": "Harish Chandra Mathur Rajasthan Institute of Public Administration, Jaipur",
 "ubn": "Services/2026-27/0011/041",
 "location": "Regional Training Center, H.C.M. RIPA, Bikaner",
 "category": "Services",
 "published": "01-12-2026",
-"closing": "10-12-2026",
+"closing": "01-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Cancellation of TENT DECORATION OF FAIR",
+"department": "Industries Department, Jaipur",
+"ubn": "Services/2026-27/0011/045",
+"location": "Distt. Industries Centre SIKAR",
+"category": "Services",
+"published": "01-12-2026",
+"closing": "02-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -4942,13 +5292,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "TENT DECORATION OF FAIR",
-"department": "Industries Department, Jaipur",
-"ubn": "Services/2026-27/0011/045",
-"location": "Distt. Industries Centre SIKAR",
+"title": "Corrigendum for Requisition 20261101033460 - Hiring of security guards for tourist assistance force on job basis",
+"department": "Tourism Department, Jaipur",
+"ubn": "Services/2026-27/0011/103",
+"location": "DEPARTMENT OF TOURISM, HEAD OFFICE, JAIPUR",
 "category": "Services",
-"published": "02-12-2026",
-"closing": "09-12-2026",
+"published": "07-12-2026",
+"closing": "17-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5152,6 +5502,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement for hiring of chartered accountant",
+"department": "Inspection Department, Jaipur",
+"ubn": "Services/2026-27/0014/166",
+"location": "Inspection Deptt. Raj. Jaipur",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Office support services",
 "department": "College Education Department, Jaipur",
 "ubn": "Services/2026-27/0015/015",
@@ -5212,16 +5572,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Office support services MAN POWER",
-"department": "Dr. S.N. Medical College and Associated Group of Hospitals, Jodhpur",
-"ubn": "Services/2026-27/0015/201",
-"location": "Chopasani Satellite Hospital Jodhpur",
-"category": "Services",
-"published": "27-11-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Cleaning and Sanitization Work at Paramedical Girls Hostel",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0015/202",
@@ -5229,16 +5579,6 @@
 "category": "Services",
 "published": "08-07-2026",
 "closing": "17-08-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Pashu Chapar Mela Event 2026 Arrangement tant, light and sound arrangement etc",
-"department": "Animal Husbandry Department, Jaipur",
-"ubn": "Services/2026-27/0016/004",
-"location": "Joint Director Animal Husbandry Churu",
-"category": "Services",
-"published": "03-12-2026",
-"closing": "09-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5272,23 +5612,33 @@
 "published_at": "SHPP"
 },
 {
+"title": "Corrigendum for Requisition 20261001672364 - SAKSHAM AWC",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0016/167",
+"location": "Deputy Director, Women and child Development, Balotra",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "SAKSHAM AWC",
 "department": "Integrated Child Development Services, Jaipur",
 "ubn": "Services/2026-27/0016/167",
 "location": "Deputy Director, Women and child Development, Balotra",
 "category": "Services",
 "published": "28-11-2026",
-"closing": "07-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
-"title": "Hiring of Agency to Install, operate and Maintenance of Minimum 128 slice minimum 64 physical rows detector CT Scan Machine on Revenue Sharing Basis At Government Hospital Paota, Jodhpur On PPP Mode",
+"title": "Cancellation of Hiring of Agency to Install, operate and Maintenance of Minimum 128 slice minimum 64 physical rows detector CT Scan Machine on Revenue Sharing Basis At Government Hospital Paota, Jodhpur On PPP Mode",
 "department": "Dr. S.N. Medical College and Associated Group of Hospitals, Jodhpur",
 "ubn": "Services/2026-27/0016/201",
-"location": "Dr. S.N. Medical College, Jodhpur",
+"location": "GOVERNMENT DENTAL COLLEGE AND HOSPITAL",
 "category": "Services",
-"published": "30-11-2026",
-"closing": "21-12-2026",
+"published": "23-11-2026",
+"closing": "30-11-2026",
 "published_at": "SHPP"
 },
 {
@@ -5372,16 +5722,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of APJ School Tour Programm",
-"department": "Secondary Education Department, Bikaner",
-"ubn": "Services/2026-27/0018/070",
-"location": "JOINT DIRECTOR, SCHOOL EDUCATION (REGIONAL OFFICE), CHURU",
-"category": "Services",
-"published": "02-12-2026",
-"closing": "09-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of Logistics and Transportation Services",
 "department": "Board of Revenue, Ajmer",
 "ubn": "Services/2026-27/0018/088",
@@ -5392,33 +5732,23 @@
 "published_at": "SHPP"
 },
 {
-"title": "Conversion of AWC to Aadarsh AWC",
-"department": "Integrated Child Development Services, Jaipur",
-"ubn": "Services/2026-27/0018/167",
-"location": "C.D.P.O. Kumbhalgarh",
+"title": "Procurement of Hiring Of Manpower (Unskill)",
+"department": "Dr. S.N. Medical College and Associated Group of Hospitals, Jodhpur",
+"ubn": "Services/2026-27/0018/201",
+"location": "Umaid Hospital, Jodhpur",
 "category": "Services",
-"published": "29-11-2026",
-"closing": "07-12-2026",
+"published": "07-12-2026",
+"closing": "18-12-2026",
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Consultancy and Professional Services",
+"title": "Cancellation of Procurement of Consultancy and Professional Services",
 "department": "Ayurved Department, Ajmer",
 "ubn": "Services/2026-27/0019/007",
 "location": "Dy. Director Ayurved Deptt.District Hanumangarh",
 "category": "Services",
 "published": "03-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "PROCURMENT OF SELECTION OF TOUR AND TRAVEL AGENCY FOR PROVIDING COMPLETE TRAVEL AND TOUR PACKAGE FOR APJ ABDUL KALAM PERSONALITY DEVELOPMENT EDUCTIONAL TOUR 2026-27",
-"department": "Secondary Education Department, Bikaner",
-"ubn": "Services/2026-27/0019/070",
-"location": "JOINT DIRECTOR, SCHOOL EDUCATION (REGIONAL OFFICE), KOTA",
-"category": "Services",
-"published": "02-12-2026",
-"closing": "07-12-2026",
+"closing": "03-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5462,6 +5792,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "FOR MECHANISED CLEANING AND SENITATION SERVICES JOB BASIS AT MATHURADAS MATHUR HOSPITAL, REGIONAL CANCER INSTITUTE AND DENTAL COLLEGE JODHPUR FOR TWO YEARS",
+"department": "Dr. S.N. Medical College and Associated Group of Hospitals, Jodhpur",
+"ubn": "Services/2026-27/0019/201",
+"location": "Mathura Das Mathur Hospital",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "29-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement for Hiring of DHEW manpower",
 "department": "Women Empowerment Department, Jaipur",
 "ubn": "Services/2026-27/0020/012",
@@ -5469,16 +5809,6 @@
 "category": "Services",
 "published": "23-07-2026",
 "closing": "24-07-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Logistics and Transportation Services",
-"department": "Employment Department, Jaipur",
-"ubn": "Services/2026-27/0020/028",
-"location": "Directorate of Employment Service, Jaipur",
-"category": "Services",
-"published": "30-11-2026",
-"closing": "07-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5522,32 +5852,22 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Outsourcing Services",
+"title": "CAMC and support service with spare part of Active and Passive Components of Computer, Tablet, Printer, UPS and Computer-Networking-Hardware other equipments installed under different projectes",
+"department": "Dr. S.N. Medical College and Associated Group of Hospitals, Jodhpur",
+"ubn": "Services/2026-27/0020/201",
+"location": "Dr. S.N. Medical College, Jodhpur",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "19-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Corrigendum for Requisition 20261100283789 - Procurement of Outsourcing Services",
 "department": "Employment Department, Jaipur",
 "ubn": "Services/2026-27/0021/028",
 "location": "Sub Regional Employment Office, Nagaur",
 "category": "Services",
-"published": "30-11-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Hiring of Manpower DLC office Bhilwara",
-"department": "Labour Department, Jaipur",
-"ubn": "Services/2026-27/0021/052",
-"location": "DEPUTY LABOUR COMMISSIONER, BHILWARA",
-"category": "Services",
-"published": "26-11-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Travel Arrangements For Inter State Educational Tour Under Abdul Kalam Personality Development Scheme Bus Arrangements Food Arrangements Local Accommodation Arrangements Local Transport Arrangements And Local Sightseeing Tickets Work.",
-"department": "Secondary Education Department, Bikaner",
-"ubn": "Services/2026-27/0021/070",
-"location": "JOINT DIRECTOR, SCHOOL EDUCATION (REGIONAL OFFICE), AJMER",
-"category": "Services",
-"published": "04-12-2026",
+"published": "07-12-2026",
 "closing": "09-12-2026",
 "published_at": "SHPP"
 },
@@ -5592,23 +5912,33 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Clinical and Health Services",
+"title": "Cancellation of Procurement of Clinical and Health Services",
 "department": "Ayurved Department, Ajmer",
 "ubn": "Services/2026-27/0022/007",
 "location": "Dy. Director Ayurved Deptt.District Hanumangarh",
 "category": "Services",
 "published": "04-12-2026",
-"closing": "07-12-2026",
+"closing": "04-12-2026",
 "published_at": "SHPP"
 },
 {
-"title": "10 Days ABDUL KALAM Personality Development Educational Tour (270 Students) (Date 15-12-2026 To 24-12-2026)",
+"title": "Corrigendum for Requisition 20261200704247 - 10 Days ABDUL KALAM Personality Development Educational Tour (270 Students) (Date 15-12-2026 To 24-12-2026)",
 "department": "Secondary Education Department, Bikaner",
 "ubn": "Services/2026-27/0022/070",
 "location": "JOINT DIRECTOR, SCHOOL EDUCATION (REGIONAL OFFICE), JAIPUR",
 "category": "Services",
-"published": "04-12-2026",
+"published": "09-12-2026",
 "closing": "09-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of doveloping saksham awc",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0022/167",
+"location": "Deputy Director,Women and Child Development,Tonk",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "17-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5652,13 +5982,23 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Leasing and Equipment Services",
+"title": "Cancellation of Procurement of Leasing and Equipment Services",
 "department": "Ayurved Department, Ajmer",
 "ubn": "Services/2026-27/0023/007",
 "location": "Dy. Director Ayurved Deptt.District Hanumangarh",
 "category": "Services",
 "published": "04-12-2026",
-"closing": "07-12-2026",
+"closing": "04-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Corrigendum for Requisition 20261200704293 - TRAVEL ARRANGEMENTS FOR INTER STATE EDUCATIONAL TOUR UNDER ABDUL KALAM PERSONALITY DEVELOPMENT SCHEME BUS ARRANGEMENTS FOOD ARRANGEMENTS LOCAL ACCOMMODATION ARRANGEMENTS LOCAL TRANSPORT ARRANGEMENTS AND LOCAL SIGHTSEEING TICKETS",
+"department": "Secondary Education Department, Bikaner",
+"ubn": "Services/2026-27/0023/070",
+"location": "JOINT DIRECTOR, SCHOOL EDUCATION (REGIONAL OFFICE), JODHPUR",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5669,6 +6009,26 @@
 "category": "Services",
 "published": "04-12-2026",
 "closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Corrigendum for Requisition 20261201673976 - Procurement of Repair And Maintenance",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0023/167",
+"location": "C.D.P.O. Rajsamand",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Repair And Maintenance",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0023/167",
+"location": "C.D.P.O. Rajsamand",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5702,13 +6062,23 @@
 "published_at": "SHPP"
 },
 {
+"title": "Corrigendum for Requisition 20261100283686 - Procurement of Tent Decoration",
+"department": "Employment Department, Jaipur",
+"ubn": "Services/2026-27/0024/028",
+"location": "District Employment Office, Tonk",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Procurement of Tent Decoration",
 "department": "Employment Department, Jaipur",
 "ubn": "Services/2026-27/0024/028",
 "location": "District Employment Office, Tonk",
 "category": "Services",
 "published": "01-12-2026",
-"closing": "07-12-2026",
+"closing": "11-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5719,6 +6089,16 @@
 "category": "Services",
 "published": "09-07-2026",
 "closing": "10-07-2026",
+"published_at": "SHPP"
+},
+{
+"title": "travel arrangements for inter state educational tour under abdul kalam personality development scheme bus arrangements food arrangements local accommodation arrangements local transport arrangements and local sightseeing tickets work.",
+"department": "Secondary Education Department, Bikaner",
+"ubn": "Services/2026-27/0024/070",
+"location": "JOINT DIRECTOR, SCHOOL EDUCATION (REGIONAL OFFICE), BIKANER",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "11-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5762,16 +6142,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Food and Tent arrangement",
-"department": "Employment Department, Jaipur",
-"ubn": "Services/2026-27/0025/028",
-"location": "District Employment Office, Khairthal-Tijara",
-"category": "Services",
-"published": "03-12-2026",
-"closing": "09-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of Logistics and Transportation Services",
 "department": "Ground Water Department, Jodhpur",
 "ubn": "Services/2026-27/0025/040",
@@ -5779,6 +6149,16 @@
 "category": "Services",
 "published": "05-05-2026",
 "closing": "07-05-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Hiring of manpower with machine JLC office Jaipur",
+"department": "Labour Department, Jaipur",
+"ubn": "Services/2026-27/0025/052",
+"location": "JOINT LABOUR COMMISSIONER JAIPUR ZONE, JPR",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "17-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5799,6 +6179,16 @@
 "category": "Services",
 "published": "04-12-2026",
 "closing": "10-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Maintenance and Repair Services at Anganwari Centers",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0025/167",
+"location": "C.D.P.O. Laxmangarh",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "18-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5842,6 +6232,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of food arrangement",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0026/167",
+"location": "C.D.P.O. Kuchaman City",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Consultancy and Professional Services",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0026/202",
@@ -5852,16 +6252,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Maintenance and Repair Services",
-"department": "Treasuries and Accounts Department, Jaipur",
-"ubn": "Services/2026-27/0027/105",
-"location": "Directorate Treasury and Accounts",
-"category": "Services",
-"published": "01-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of Logistics and Transportation Services",
 "department": "Elementary Education Department, Bikaner",
 "ubn": "Services/2026-27/0027/160",
@@ -5869,6 +6259,16 @@
 "category": "Services",
 "published": "31-08-2026",
 "closing": "31-08-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Repair And Maintenance of aadarsh aanganwadi center",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0027/167",
+"location": "C.D.P.O. Piprali",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5912,13 +6312,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Request for Quotation for Catering and other Arrangements for a Three Day Judicial Training Programme",
-"department": "Rajasthan High Court, Jodhpur",
-"ubn": "Services/2026-27/0028/073",
-"location": "Rajasthan High Court",
+"title": "Corrigendum for Requisition 20261201054077 - Procurement of Maintenance and Repair Services",
+"department": "Treasuries and Accounts Department, Jaipur",
+"ubn": "Services/2026-27/0028/105",
+"location": "Directorate Treasury and Accounts",
 "category": "Services",
-"published": "02-12-2026",
-"closing": "08-12-2026",
+"published": "08-12-2026",
+"closing": "11-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -5928,7 +6328,17 @@
 "location": "Directorate Treasury and Accounts",
 "category": "Services",
 "published": "02-12-2026",
-"closing": "08-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of AWC Repair And Maintenance AND POSHAN VATIKA",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0028/167",
+"location": "Deputy Director,Women and Child Development,Banswara",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6022,6 +6432,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Scanning work of Finance Dept. files and record",
+"department": "Treasuries and Accounts Department, Jaipur",
+"ubn": "Services/2026-27/0031/105",
+"location": "Directorate Treasury and Accounts",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "16-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Rate contract for Operation, Maintenance And Management Of Swimming Pool with manpower and material",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0031/202",
@@ -6099,6 +6519,16 @@
 "category": "Services",
 "published": "02-09-2026",
 "closing": "02-09-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Cleaning and Housekeeping Services in vitt bhawan.",
+"department": "Treasuries and Accounts Department, Jaipur",
+"ubn": "Services/2026-27/0032/105",
+"location": "Directorate Treasury and Accounts",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6212,6 +6642,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of ECT Training Programme",
+"department": "Rajasthan High Court, Jodhpur",
+"ubn": "Services/2026-27/0035/073",
+"location": "District and Sessions Judge, Jaipur Metropolitan-I",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Rate Contract for Refiling and Maintenance of Fire Extinguisher",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0035/202",
@@ -6242,16 +6682,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Event management",
-"department": "Economics and Statistics Department, Jaipur",
-"ubn": "Services/2026-27/0037/025",
-"location": "Deputy Director Economics & Statistics Office, Nagour",
-"category": "Services",
-"published": "30-11-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Cleaning and Maintenance of Sewer Lines / Manholes at SMS Medical College and hostels, Jaipur",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0037/202",
@@ -6262,16 +6692,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of API Services for verification of PAN and GSTIN of applicants on sanstha aadhar portal",
-"department": "Economics and Statistics Department, Jaipur",
-"ubn": "Services/2026-27/0038/025",
-"location": "Joint Director Economics & Statistics Raj. Jaipur",
-"category": "Services",
-"published": "30-11-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of Logistics and Transportation Services",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Services/2026-27/0038/058",
@@ -6279,6 +6699,16 @@
 "category": "Services",
 "published": "24-09-2026",
 "closing": "24-09-2026",
+"published_at": "SHPP"
+},
+{
+"title": "NIT 43/2026-27 Annual rate contract for supply of labour for operations and maitanance of various water supply schemes and Hp repairing at phed sub dn lasadiya under jurisdiction of phed rural div salumber district salumber",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Services/2026-27/0038/064",
+"location": "X.En.PHED Rural Division Salumber",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "17-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6313,16 +6743,6 @@
 },
 {
 "title": "Procurement of Logistics and Transportation Services",
-"department": "Panchayati Raj Department, Jaipur",
-"ubn": "Services/2026-27/0041/206",
-"location": "Panchyat Samiti Hindauli",
-"category": "Services",
-"published": "04-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Logistics and Transportation Services",
 "department": "Forest Department, Jaipur",
 "ubn": "Services/2026-27/0042/035",
 "location": "CHITTORGARH - DCF,CHITTORGARH",
@@ -6332,13 +6752,23 @@
 "published_at": "SHPP"
 },
 {
-"title": "Repair And Maintenance of DTH RIG",
+"title": "Corrigendum for Requisition 20261100403871 - Repair And Maintenance of DTH RIG",
 "department": "Ground Water Department, Jodhpur",
 "ubn": "Services/2026-27/0042/040",
 "location": "Executive Engineer G.W.D Jaipur",
 "category": "Services",
-"published": "30-11-2026",
+"published": "07-12-2026",
 "closing": "07-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Hiring Of Motor Vehicle For PS Charbhuja",
+"department": "Panchayati Raj Department, Jaipur",
+"ubn": "Services/2026-27/0042/206",
+"location": "Panchayat Samiti kumbhalgarh",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6349,16 +6779,6 @@
 "category": "Services",
 "published": "08-07-2026",
 "closing": "08-07-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of printing and photostate services",
-"department": "Economics and Statistics Department, Jaipur",
-"ubn": "Services/2026-27/0043/025",
-"location": "Joint Director Economics & Statistics Raj. Jaipur",
-"category": "Services",
-"published": "03-12-2026",
-"closing": "08-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6402,13 +6822,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Repairing, Servicing, and Overhauling of HVAC Chiller Plant System at New Academic Block (NAB), SMS Medical College, Jaipur",
+"title": "Cancellation of Procurement of Repairing, Servicing, and Overhauling of HVAC Chiller Plant System at New Academic Block (NAB), SMS Medical College, Jaipur",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0044/202",
 "location": "Medical College, Jaipur",
 "category": "Services",
-"published": "28-11-2026",
-"closing": "07-12-2026",
+"published": "26-09-2026",
+"closing": "28-11-2026",
 "published_at": "SHPP"
 },
 {
@@ -6442,16 +6862,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Cleaning and Maintenance of Sewer Lines / Manholes at SMS Medical College and hostels, Jaipur",
-"department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
-"ubn": "Services/2026-27/0046/202",
-"location": "Medical College, Jaipur",
-"category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Procurement of Cleaning and Housekeeping Services",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Services/2026-27/0047/058",
@@ -6462,13 +6872,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "CAMC of LIFT",
+"title": "Cancellation of CAMC of LIFT",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0047/202",
 "location": "Medical College, Jaipur",
 "category": "Services",
-"published": "01-12-2026",
-"closing": "07-12-2026",
+"published": "27-11-2026",
+"closing": "01-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6482,13 +6892,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Rate Contract for CAMC of Generator set",
+"title": "Cancellation of Rate Contract for CAMC of Generator set",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0048/202",
 "location": "Medical College, Jaipur",
 "category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "27-11-2026",
+"closing": "01-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6502,13 +6912,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Rate Contract for Refiling and Maintenance of Fire Extinguisher",
+"title": "Cancellation of Rate Contract for Refiling and Maintenance of Fire Extinguisher",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0049/202",
 "location": "Medical College, Jaipur",
 "category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "27-11-2026",
+"closing": "01-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6559,6 +6969,16 @@
 "category": "Services",
 "published": "27-04-2026",
 "closing": "27-04-2026",
+"published_at": "SHPP"
+},
+{
+"title": "One year rate contract for hiring of manpower Nurse grade 2 on job basis",
+"department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
+"ubn": "Services/2026-27/0052/202",
+"location": "Medical College, Jaipur",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6672,6 +7092,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "hiring of manpower",
+"department": "Horticulture Department, Jaipur",
+"ubn": "Services/2026-27/0059/043",
+"location": "JOINT DIRECTOR HORTICULTURE, BHARATPUR DIVISION, BHARATPUR",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "11-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261000582509 - Procurement of Service Beneficiary Facilitation Agency For MAA YOJANA & RGHS in PMO Jaisalmer",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Services/2026-27/0059/058",
@@ -6679,6 +7109,16 @@
 "category": "Services",
 "published": "03-11-2026",
 "closing": "18-11-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Outsourcing Services",
+"department": "Horticulture Department, Jaipur",
+"ubn": "Services/2026-27/0060/043",
+"location": "DEPUTY DIRECTOR HORTICULTURE,SGNR",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "18-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6842,6 +7282,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Cancellation of Procurement of Customized Services",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Services/2026-27/0077/058",
+"location": "Principal Medical Officer,Kisangarh (Ajmer)",
+"category": "Services",
+"published": "28-10-2026",
+"closing": "28-10-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of PHOTO COPY WORK and scanning work",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Services/2026-27/0079/058",
@@ -6857,18 +7307,8 @@
 "ubn": "Services/2026-27/0080/012",
 "location": "Dy. Director, Women & Child Development Deptt., Udaipur",
 "category": "Services",
-"published": "02-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Food Arrangments",
-"department": "Women Empowerment Department, Jaipur",
-"ubn": "Services/2026-27/0080/012",
-"location": "Dy. Director, Women & Child Development Deptt., Udaipur",
-"category": "Services",
-"published": "26-11-2026",
-"closing": "07-12-2026",
+"published": "07-12-2026",
+"closing": "09-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6962,13 +7402,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "PROCUREMENT OF FOOD SERVICES FOR CENSUS 2ND PHASE",
+"title": "Cancellation of PROCUREMENT OF FOOD SERVICES FOR CENSUS 2ND PHASE",
 "department": "Board of Revenue, Ajmer",
 "ubn": "Services/2026-27/0089/088",
 "location": "Board of Revenue For Rajasthan, Ajmer",
 "category": "Services",
 "published": "04-12-2026",
-"closing": "07-12-2026",
+"closing": "04-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6982,12 +7422,22 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Consultancy and Professional Services for Nawalgarh Bye Pass Road at Office of Land Acquisition Officer Nawalgarh",
+"title": "Cancellation of Procurement of Consultancy and Professional Services for Nawalgarh Bye Pass Road at Office of Land Acquisition Officer Nawalgarh",
 "department": "Board of Revenue, Ajmer",
 "ubn": "Services/2026-27/0091/088",
 "location": "Board of Revenue For Rajasthan, Ajmer",
 "category": "Services",
 "published": "04-12-2026",
+"closing": "04-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Corrigendum for Requisition 20261200884263 - Procurement of Consultancy and Professional Services for Nawalgarh Bye Pass Road at Office of Land Acquisition Officer Nawalgarh",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Services/2026-27/0091/088",
+"location": "Board of Revenue For Rajasthan, Ajmer",
+"category": "Services",
+"published": "09-12-2026",
 "closing": "14-12-2026",
 "published_at": "SHPP"
 },
@@ -7042,6 +7492,26 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Consultancy and Professional Services at Sdm bharatpur for LC-38",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Services/2026-27/0095/088",
+"location": "Bharatpur S.D.M. Bharatpur",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "17-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "PROCUREMENT OF FOOD SERVICES FOR CENSUS 2ND PHASE",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Services/2026-27/0098/088",
+"location": "Board of Revenue For Rajasthan, Ajmer",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "10-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Logistics and Transportation Services",
 "department": "Commercial Taxes Department, Jaipur",
 "ubn": "Services/2026-27/0100/018",
@@ -7082,16 +7552,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "breakfast lunch high tea",
-"department": "College Education Department, Jaipur",
-"ubn": "Services/2026-27/0104/015",
-"location": "Govt.R.R. College, Alwar",
-"category": "Services",
-"published": "30-11-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "NUKKAD NATAK",
 "department": "Women Empowerment Department, Jaipur",
 "ubn": "Services/2026-27/0106/012",
@@ -7112,13 +7572,63 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of cleaning and sanitary services with commodities .",
+"title": "Cancellation of Procurement of cleaning and sanitary services with commodities .",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Services/2026-27/0106/058",
 "location": "Chief Medical & Health Officer, Pholodi",
 "category": "Services",
-"published": "20-11-2026",
+"published": "17-11-2026",
+"closing": "20-11-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Food Arrangments",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Services/2026-27/0106/088",
+"location": "Jaipur Collector Jaipur",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "10-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Consultancy and Professional Services for By Pass Road Nawalgarh At LAO office Nawalgarh",
+"department": "Board of Revenue, Ajmer",
+"ubn": "Services/2026-27/0107/088",
+"location": "Board of Revenue For Rajasthan, Ajmer",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "18-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Tent light Decoration including sound system",
+"department": "Women Empowerment Department, Jaipur",
+"ubn": "Services/2026-27/0108/012",
+"location": "Dy. Director, Women & Child Development Deptt., Udaipur",
+"category": "Services",
+"published": "07-12-2026",
 "closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "HIRING OF MANPOWER FOR OSC JAIPURIYA",
+"department": "Women Empowerment Department, Jaipur",
+"ubn": "Services/2026-27/0109/012",
+"location": "Dy. Director, Women & Child Development Deptt., JAIPUR",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "17-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Annual Maintenance contract for the air conditioners installed in Pant Krishi Bhawan Jaipur",
+"department": "Agriculture Department, Jaipur",
+"ubn": "Services/2026-27/0111/002",
+"location": "Commissioner, Agriculture Department, Raj. Jaipur",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "17-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7142,13 +7652,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Cleaning and Housekeeping Services",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Services/2026-27/0115/058",
-"location": "Directorate of Medical & Health Services, Rajasthan, Jaipur (HOD)",
+"title": "Procurement of Hiring Of Manpower for OSC AMER",
+"department": "Women Empowerment Department, Jaipur",
+"ubn": "Services/2026-27/0114/012",
+"location": "Dy. Director, Women & Child Development Deptt., JAIPUR",
 "category": "Services",
-"published": "25-11-2026",
-"closing": "07-12-2026",
+"published": "09-12-2026",
+"closing": "18-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7192,16 +7702,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Accommodation for Traning and Workshop Services",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Services/2026-27/0122/058",
-"location": "Chief Medical & Health Officer, Rajsamand",
-"category": "Services",
-"published": "27-11-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Hiring of Manpower",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Services/2026-27/0123/058",
@@ -7219,6 +7719,16 @@
 "category": "Services",
 "published": "09-06-2026",
 "closing": "09-06-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Cancellation of Procurement of Event and Travel Services",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Services/2026-27/0127/058",
+"location": "Chief Medical & Health Officer, Rajsamand",
+"category": "Services",
+"published": "30-11-2026",
+"closing": "30-11-2026",
 "published_at": "SHPP"
 },
 {
@@ -7262,23 +7772,23 @@
 "published_at": "SHPP"
 },
 {
+"title": "Corrigendum for Requisition 20261100583957 - Procurement of Comprehensive Annual Maintenance Contract (CAMC) and Repair of 160 kVA Greaves and 125 kVA Kirloskar D.G. Sets at Government District Hospital, Ratangarh (Churu).",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Services/2026-27/0137/058",
+"location": "Principal Medical Officer,Ratangarh (Churu)",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "13-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Procurement of Comprehensive Annual Maintenance Contract (CAMC) and Repair of 160 kVA Greaves and 125 kVA Kirloskar D.G. Sets at Government District Hospital, Ratangarh (Churu).",
 "department": "Medical and Health Services, Jaipur",
 "ubn": "Services/2026-27/0137/058",
 "location": "Principal Medical Officer,Ratangarh (Churu)",
 "category": "Services",
 "published": "01-12-2026",
-"closing": "09-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Cleaning and Housekeeping Services",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Services/2026-27/0139/058",
-"location": "Directorate of Medical & Health Services, Rajasthan, Jaipur (HOD)",
-"category": "Services",
-"published": "01-12-2026",
-"closing": "07-12-2026",
+"closing": "13-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7292,16 +7802,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "PHOTO COPY WORK and scanning work",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Services/2026-27/0140/058",
-"location": "Directorate of Medical & Health Services, Rajasthan, Jaipur (HOD)",
-"category": "Services",
-"published": "01-12-2026",
-"closing": "07-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Corrigendum for Requisition 20260600180622 - Procurement of Logistics and Transportation Services",
 "department": "Commercial Taxes Department, Jaipur",
 "ubn": "Services/2026-27/0141/018",
@@ -7309,6 +7809,16 @@
 "category": "Services",
 "published": "19-06-2026",
 "closing": "22-06-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Office support services",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Services/2026-27/0142/058",
+"location": "Principal Medical Officer Satelite Hospital, Digadikalan (Jodhpur)",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7342,16 +7852,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Cleaning and Sanitation Services",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Services/2026-27/0147/058",
-"location": "PMO SDH ,Bandikui, (Dausa)",
-"category": "Services",
-"published": "03-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Corrigendum for Requisition 20260600180658 - Procurement of Logistics and Transportation Services",
 "department": "Commercial Taxes Department, Jaipur",
 "ubn": "Services/2026-27/0149/018",
@@ -7359,16 +7859,6 @@
 "category": "Services",
 "published": "22-06-2026",
 "closing": "23-06-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Breakfast or Food",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Services/2026-27/0150/002",
-"location": "Asstt. Dir. Agri.(EXT.), BHINMAL",
-"category": "Services",
-"published": "29-11-2026",
-"closing": "07-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7423,62 +7913,32 @@
 },
 {
 "title": "Procurement of Event and Travel Services",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Services/2026-27/0159/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Services/2026-27/0157/058",
+"location": "Chief Medical & Health Officer, Rajsamand",
 "category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "07-12-2026",
+"closing": "10-12-2026",
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Event and Travel Services",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Services/2026-27/0160/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
+"title": "Beneficiary Facilitation Agency For Maa Yojana And RGHS",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Services/2026-27/0159/058",
+"location": "Principal Medical Officer Banswara",
 "category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "08-12-2026",
+"closing": "28-12-2026",
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Event and Travel Services",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Services/2026-27/0162/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
+"title": "Procurement of lodging and boarding food and stay services",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Services/2026-27/0163/058",
+"location": "Joint Director Ajmer",
 "category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Event and Travel Services",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Services/2026-27/0163/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
-"category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Event and Travel Services",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Services/2026-27/0164/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
-"category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Event and Travel Services",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Services/2026-27/0165/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
-"category": "Services",
-"published": "01-12-2026",
-"closing": "08-12-2026",
+"published": "09-12-2026",
+"closing": "15-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7522,16 +7982,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Refreshment services",
-"department": "Agriculture Department, Jaipur",
-"ubn": "Services/2026-27/0173/002",
-"location": "Asstt.Dir.Agri.(EXT.), Jodhpur",
-"category": "Services",
-"published": "03-12-2026",
-"closing": "09-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Security and other manpower services at Pant Krishi Bhawan, Janpath Jaipur.",
 "department": "Agriculture Department, Jaipur",
 "ubn": "Services/2026-27/0179/002",
@@ -7542,13 +7992,13 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Logistics and Transportation Services5",
+"title": "Cancellation of Procurement of Logistics and Transportation Services5",
 "department": "Agriculture Department, Jaipur",
 "ubn": "Services/2026-27/0180/002",
 "location": "Asstt. Dir. Agri.(Ext.) , GANGAPURCITY",
 "category": "Services",
 "published": "05-12-2026",
-"closing": "08-12-2026",
+"closing": "05-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7559,6 +8009,26 @@
 "category": "Services",
 "published": "25-06-2026",
 "closing": "26-06-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Repair And Maintenance",
+"department": "Agriculture Department, Jaipur",
+"ubn": "Services/2026-27/0181/002",
+"location": "Commissioner, Agriculture Department, Raj. Jaipur",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "16-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Supply of Refreshment and Food Arrangements at Gram panchayat HQ in Tonk district",
+"department": "Agriculture Department, Jaipur",
+"ubn": "Services/2026-27/0182/002",
+"location": "Joint. Director, Agri.,(Ext.) Z.P., Tonk",
+"category": "Services",
+"published": "07-12-2026",
+"closing": "25-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7579,6 +8049,16 @@
 "category": "Services",
 "published": "30-06-2026",
 "closing": "30-06-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Logistics and Transportation vehicle Services",
+"department": "Agriculture Department, Jaipur",
+"ubn": "Services/2026-27/0189/002",
+"location": "Asstt. Dir. Agri.(Ext.) , GANGAPURCITY",
+"category": "Services",
+"published": "09-12-2026",
+"closing": "10-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7702,6 +8182,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Consultancy and Professional Services",
+"department": "Commercial Taxes Department, Jaipur",
+"ubn": "Services/2026-27/0235/018",
+"location": "Commissioner Commercial Taxes Department ,Jaipur",
+"category": "Services",
+"published": "08-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20260700650834 - Repair and maintenance work at Qtr No E-22 Gandhi Nagar",
 "department": "Public Works Department, Jaipur",
 "ubn": "Works/2026-27/0005/065",
@@ -7719,6 +8209,36 @@
 "category": "Works",
 "published": "14-08-2026",
 "closing": "19-07-2026",
+"published_at": "SHPP"
+},
+{
+"title": "CD Work at Ch. 0/800 on road Bhungara Ahir to Karnikot",
+"department": "Public Works Department, Jaipur",
+"ubn": "Works/2026-27/0008/065",
+"location": "XEN PWD DIVISION KISHANGARHBAS ALWAR",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "17-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "पुलिस थाना बडीसादडी जिला चित्‍तौडगढ में स्थित 1st ब्‍लॉक के आवासीय भवनों में सिविल, सैनेट्री एवं विद्युत मरम्‍मत कार्य",
+"department": "Public Works Department, Jaipur",
+"ubn": "Works/2026-27/0009/065",
+"location": "Executive Engineer PWD Dn.Nimbahera",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Consultancy Services for Preparation, Submission Processing and Obtaining Forest Clearance/Permission for Road Project Construction of a high-level bridge at Vakli Puliya on Udaipur-Pratapgarh route BA 2026 27",
+"department": "Public Works Department, Jaipur",
+"ubn": "Works/2026-27/0010/065",
+"location": "Ex..Er. PWD Div Dhariyawad",
+"category": "Works",
+"published": "08-12-2026",
+"closing": "14-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7882,6 +8402,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "NIT42/2026-27 Construction and commissioning of new tubewell at jjy kalibheet phed sub div lasadiya phed rural division salumbar district salumbar",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0036/064",
+"location": "X.En.PHED Rural Division Salumber",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Water Supply Scheme for Augmentation of UWSS Bonli including 05 Years of Operation and Maintenance after 1 Year of Defect Liability Period under AMRUT 2.0",
 "department": "Public Health Engineering Department, Jaipur",
 "ubn": "Works/2026-27/0037/064",
@@ -7899,6 +8429,126 @@
 "category": "Works",
 "published": "05-12-2026",
 "closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Work of Operation of Completed JJM Schemes Under PHED Rural Sub Division Gangapur City",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0040/064",
+"location": "Xen PHED Gangapur City (SWM)",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Work of Operation of Completed JJM Schemes under PHED Sub Division Bamanwas",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0041/064",
+"location": "Xen PHED Gangapur City (SWM)",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Work of Operation of Valves of various sizes and Pump Houses, along with maintenance of logbooks at UWSS Gangapur City under PHED City Sub Division Gangapur City",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0042/064",
+"location": "Xen PHED Gangapur City (SWM)",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "16-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Construction of 6 feet high brick wall for CA plantation DFL 2 LKD 126.45 hactare, 6033 MTR",
+"department": "Forest Department, Jaipur",
+"ubn": "Works/2026-27/0043/035",
+"location": "CHHATARGHARH - DCF, IGNP-STAGE-I, CHHATARGARH",
+"category": "Works",
+"published": "09-12-2026",
+"closing": "29-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Work of Repairing of handpump at Jen section Piplai under PHED Sub Divsion Bamanwas",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0043/064",
+"location": "Xen PHED Gangapur City (SWM)",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "16-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Work of Repair of Damaged Platform under PHED Rural Sub Division Gangapur City",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0044/064",
+"location": "Xen PHED Gangapur City (SWM)",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Work of Repair of Damaged Platform under PHED Sub Division Bamanwas",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0045/064",
+"location": "Xen PHED Gangapur City (SWM)",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "WORK OF REPLACMENT OF LT PANEL SUB CABLE NRV's ETC. UNDER EMERGANT WORKS UNDER UWSS GGC CITY SUB DIVISION GANGAPUR CITY",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0046/064",
+"location": "Xen PHED Gangapur City (SWM)",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Construction of new forest gate Andheri",
+"department": "Forest Department, Jaipur",
+"ubn": "Works/2026-27/0047/035",
+"location": "SARISKA - DCF, DY.RD SARISKA, TP, (ALWAR)",
+"category": "Works",
+"published": "09-12-2026",
+"closing": "21-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "nit 44/2026-27 Existing Pump house repair, Open well Deepning and Strenghtning Work at Various JJYs and RWSS Under Jurisdiction Of Sub Division Sarada and openwell cage work at sub div salumber",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0047/064",
+"location": "X.En.PHED Rural Division Salumber",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "15-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Operation and mentainance of open wells, transmission pipelines, CWRs, PH, OHSRs etc. under RUIDP at UWSS Sawai Madhopur for 02 Years",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0048/064",
+"location": "XEN PHED DIV. SWM",
+"category": "Works",
+"published": "07-12-2026",
+"closing": "21-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Work of Augmentation of RWSS NANOR, Gram Panchayat NANOR Panchayat Samiti Bakani of Sub division Jhalawar to provide FHTC including one year Defect Liability period under JJM in the jurisdiction of PHED Div Jhalawar District Jhalawar on Risk and cost",
+"department": "Public Health Engineering Department, Jaipur",
+"ubn": "Works/2026-27/0049/064",
+"location": "Superintending Eggineer PHED JHALAWAR",
+"category": "Works",
+"published": "09-12-2026",
+"closing": "24-12-2026",
 "published_at": "SHPP"
 }
 ]
