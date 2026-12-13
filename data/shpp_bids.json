@@ -1,15 +1,15 @@
 {
-"fetched_at": "2026-12-12T18:10",
+"fetched_at": "2026-12-13T14:46",
 "stats": {
 "pages": 12,
 "tabs": {
 "Latest Bids": {
-"rows": 315,
-"total": 315
+"rows": 333,
+"total": 333
 },
 "Latest Corrigendum": {
-"rows": 215,
-"total": 215
+"rows": 216,
+"total": 216
 },
 "Cancelled Bids": {
 "rows": 454,
@@ -17,7 +17,7 @@
 }
 },
 "complete": true,
-"rows": 984,
+"rows": 1003,
 "requests": 0
 },
 "rows": [
@@ -1752,6 +1752,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Pratapgarh-WDC-2/2021-22",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Goods/2026-27/0026/098",
+"location": "SE, Watershed development & soil conservation Z P pratapgarh",
+"category": "Goods",
+"published": "12-12-2026",
+"closing": "23-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261101053348 - Procurement of Furniture and Fixtures",
 "department": "Treasuries and Accounts Department, Jaipur",
 "ubn": "Goods/2026-27/0026/105",
@@ -1792,6 +1802,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Pratapgarh-WDC-1/2021-22",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Goods/2026-27/0027/098",
+"location": "SE, Watershed development & soil conservation Z P pratapgarh",
+"category": "Goods",
+"published": "12-12-2026",
+"closing": "23-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Office of the principal Government college reengus sikar Procurement of Furniture",
 "department": "College Education Department, Jaipur",
 "ubn": "Goods/2026-27/0028/015",
@@ -1799,6 +1819,16 @@
 "category": "Goods",
 "published": "30-09-2026",
 "closing": "05-10-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Pratapgarh-WDC-2/2021-22",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Goods/2026-27/0028/098",
+"location": "SE, Watershed development & soil conservation Z P pratapgarh",
+"category": "Goods",
+"published": "12-12-2026",
+"closing": "23-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -2329,6 +2359,16 @@
 "category": "Goods",
 "published": "09-12-2026",
 "closing": "16-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Stationery",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Goods/2026-27/0040/167",
+"location": "C.D.P.O.Lalsot",
+"category": "Goods",
+"published": "12-12-2026",
+"closing": "18-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -3762,16 +3802,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Others",
-"department": "Board of Revenue, Ajmer",
-"ubn": "Goods/2026-27/0112/088",
-"location": "Ajmer Collector Ajmer",
-"category": "Goods",
-"published": "10-12-2026",
-"closing": "13-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "COMMSSIONING OF SMART CLASSROOM",
 "department": "College Education Department, Jaipur",
 "ubn": "Goods/2026-27/0113/015",
@@ -4102,6 +4132,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "PROCUREMENT OF FURNITURE",
+"department": "College Education Department, Jaipur",
+"ubn": "Goods/2026-27/0143/015",
+"location": "Govt college Mangrol (Baran)",
+"category": "Goods",
+"published": "13-12-2026",
+"closing": "31-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261100023507 - Procurement of Stationery And Other Items, Printing",
 "department": "Agriculture Department, Jaipur",
 "ubn": "Goods/2026-27/0145/002",
@@ -4109,26 +4149,6 @@
 "category": "Goods",
 "published": "01-12-2026",
 "closing": "04-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of OT Light and Autoclave vertical",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0148/058",
-"location": "Principal Medical Officer Dholpur",
-"category": "Goods",
-"published": "04-12-2026",
-"closing": "13-12-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Hand Pallet Truck and Plastic pallets",
-"department": "Medical and Health Services, Jaipur",
-"ubn": "Goods/2026-27/0149/058",
-"location": "Principal Medical Officer Dholpur",
-"category": "Goods",
-"published": "03-12-2026",
-"closing": "13-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -4499,6 +4519,16 @@
 "category": "Services",
 "published": "05-06-2026",
 "closing": "09-06-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Event Management of Viksit Rajasthan 2026",
+"department": "Rajasthan State Sports Council Jaipur",
+"ubn": "Services/2026-27/0001/100041",
+"location": "Rajasthan State Sports Council Jaipur",
+"category": "Services",
+"published": "12-12-2026",
+"closing": "16-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6362,16 +6392,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Repair And Maintenance MINOR REPAIR/DISTEMPER/WATER FITTING/ELECTRIC FITTING/ANY OTHER WORK/ WORK AS LOCAL REQUIREMENTS OF AWC AND DEVELOPING NUTRI GARDAN",
-"department": "Integrated Child Development Services, Jaipur",
-"ubn": "Services/2026-27/0019/167",
-"location": "Deputy Director,Women and Child Development,Chittorgarh",
-"category": "Services",
-"published": "03-12-2026",
-"closing": "13-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Corrigendum for Requisition 20260901692004 - Procurement of Logistics and Transportation Services",
 "department": "Literacy and Continuing Education, Jaipur",
 "ubn": "Services/2026-27/0019/169",
@@ -6409,6 +6429,16 @@
 "category": "Services",
 "published": "23-07-2026",
 "closing": "24-07-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Sound arrangement for Shekhawati Hastshilp evam paryatan Mela 2027",
+"department": "Industries Department, Jaipur",
+"ubn": "Services/2026-27/0020/045",
+"location": "Distt. Industries Centre Jhunjhunu",
+"category": "Services",
+"published": "13-12-2026",
+"closing": "19-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -6912,6 +6942,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement for Installation of 40 CCTV camera on Hire basis",
+"department": "Industries Department, Jaipur",
+"ubn": "Services/2026-27/0027/045",
+"location": "Distt. Industries Centre Jhunjhunu",
+"category": "Services",
+"published": "13-12-2026",
+"closing": "19-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Logistics and Transportation Services",
 "department": "Elementary Education Department, Bikaner",
 "ubn": "Services/2026-27/0027/160",
@@ -7382,6 +7422,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Corrigendum for Requisition 20261201674901 - DEVELOPMENT OF NUTRITIONAL GARDEN.",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0037/167",
+"location": "Deputy Director,Women and Child Development,Pratapgarh",
+"category": "Services",
+"published": "12-12-2026",
+"closing": "17-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "DEVELOPMENT OF NUTRITIONAL GARDEN.",
 "department": "Integrated Child Development Services, Jaipur",
 "ubn": "Services/2026-27/0037/167",
@@ -7432,6 +7482,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "Procurement of Training Event",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0038/167",
+"location": "C.D.P.O.Lalsot",
+"category": "Services",
+"published": "12-12-2026",
+"closing": "18-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Procurement of Consultancy and Professional Services",
 "department": "State Insurance and Provident Fund Department, Jaipur",
 "ubn": "Services/2026-27/0039/101",
@@ -7439,6 +7499,16 @@
 "category": "Services",
 "published": "14-08-2026",
 "closing": "14-08-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of AWC Minor Repair And Maintenance",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0039/167",
+"location": "Deputy Director,Women and Child Development,Pratapgarh",
+"category": "Services",
+"published": "12-12-2026",
+"closing": "22-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7479,6 +7549,16 @@
 "category": "Services",
 "published": "07-12-2026",
 "closing": "07-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "Procurement of Repair And Maintenance",
+"department": "Integrated Child Development Services, Jaipur",
+"ubn": "Services/2026-27/0042/167",
+"location": "C.D.P.O. Nadoti",
+"category": "Services",
+"published": "13-12-2026",
+"closing": "21-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -8972,6 +9052,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "LAUNDRY",
+"department": "Medical and Health Services, Jaipur",
+"ubn": "Services/2026-27/0177/058",
+"location": "Community Health Center,Bhiwadi (Alwar)",
+"category": "Services",
+"published": "13-12-2026",
+"closing": "23-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Security and other manpower services at Pant Krishi Bhawan, Janpath Jaipur.",
 "department": "Agriculture Department, Jaipur",
 "ubn": "Services/2026-27/0179/002",
@@ -9332,6 +9422,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "NIT 23/2026-27",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0020/098",
+"location": "SE, Watershed development & soil conservation Z P . Sikar",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "22-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Work of leakage removal in all pipe line size at Jen Section Piplai under Sub Division Bamanwas",
 "department": "Public Health Engineering Department, Jaipur",
 "ubn": "Works/2026-27/0021/064",
@@ -9339,6 +9439,16 @@
 "category": "Works",
 "published": "02-12-2026",
 "closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "NIT 25/2026-27",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0021/098",
+"location": "SE, Watershed development & soil conservation Z P . Sikar",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "22-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -9352,6 +9462,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "NIT 26/2026-27",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0022/098",
+"location": "SE, Watershed development & soil conservation Z P . Sikar",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "22-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Work of leakage removal in all pipe line size at Jen Section Banor under Sub Division Bamanwas",
 "department": "Public Health Engineering Department, Jaipur",
 "ubn": "Works/2026-27/0023/064",
@@ -9362,6 +9482,26 @@
 "published_at": "SHPP"
 },
 {
+"title": "NIT 27/2026-27",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0023/098",
+"location": "SE, Watershed development & soil conservation Z P . Sikar",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "22-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "NIT 28/2026-27",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0024/098",
+"location": "SE, Watershed development & soil conservation Z P . Sikar",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "22-12-2026",
+"published_at": "SHPP"
+},
+{
 "title": "Cancellation of Work of Supply and Installation of various types of pump machinery and other required accessory for various water supply schemes under Rural division Salumber District Salumber.",
 "department": "Public Health Engineering Department, Jaipur",
 "ubn": "Works/2026-27/0025/064",
@@ -9369,6 +9509,16 @@
 "category": "Works",
 "published": "02-12-2026",
 "closing": "03-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "NIT 29/2026-27",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0025/098",
+"location": "SE, Watershed development & soil conservation Z P . Sikar",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "22-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -9452,6 +9602,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "CONSTRUCTION OF CATTLE SHED NOS-43 GP POHARKA AND RAMPURA MATORIYA PROJECT-HANUMANGARH-WDC-1/2021-22 PMKSY 2.0 BLOCK-RAWATSAR",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0029/098",
+"location": "SE, Watershed development & soil conservation Z P . Hanumangarh",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "03-01-2027",
+"published_at": "SHPP"
+},
+{
 "title": "Corrigendum for Requisition 20261200644020 - Work of Leakage Removal of all Pipe line size at Jen Section Mahu Kalan under Rural Sub Division Gangapur City",
 "department": "Public Health Engineering Department, Jaipur",
 "ubn": "Works/2026-27/0030/064",
@@ -9469,6 +9629,16 @@
 "category": "Works",
 "published": "03-12-2026",
 "closing": "17-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "CONSTRUCTION OF TANKA WITH ARTIFICIAL CATCHMENT NOS- 32 GP RAMPURA MATORIYA HANUMANGARH-WDC-1/2021-22 PMKSY-2.0",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0030/098",
+"location": "SE, Watershed development & soil conservation Z P . Hanumangarh",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "03-01-2027",
 "published_at": "SHPP"
 },
 {
@@ -9492,6 +9662,16 @@
 "published_at": "SHPP"
 },
 {
+"title": "CONSTRUCTION OF TANKA WITH ARTIFICIAL CATHMENT No.-118 HANUMANGARH-WDC-1/2021-22 PMKSY 2.0 BLOCK-RAWATSAR",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0031/098",
+"location": "SE, Watershed development & soil conservation Z P . Hanumangarh",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "03-01-2027",
+"published_at": "SHPP"
+},
+{
 "title": "Work of Repairing of handpump at Jen section Banor under Sub Division Bamanwas",
 "department": "Public Health Engineering Department, Jaipur",
 "ubn": "Works/2026-27/0032/064",
@@ -9499,6 +9679,16 @@
 "category": "Works",
 "published": "03-12-2026",
 "closing": "14-12-2026",
+"published_at": "SHPP"
+},
+{
+"title": "CONSTRUCTION OF FARMPOND NOS-35 GP POHARKA and RAMPURA MATORIYA BLOCK- RAWATSAR PROJECT-HANUMANGARH-WDC-1/2021-22 PMKSY-2.0",
+"department": "Watershed Development and Soil Conservation Department, Jaipur",
+"ubn": "Works/2026-27/0032/098",
+"location": "SE, Watershed development & soil conservation Z P . Hanumangarh",
+"category": "Works",
+"published": "13-12-2026",
+"closing": "03-01-2027",
 "published_at": "SHPP"
 },
 {
