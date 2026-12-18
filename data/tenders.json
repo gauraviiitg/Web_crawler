@@ -1,50 +1,6 @@
 {
  "runs": [
   {
-   "active": 328,
-   "analysis": {
-    "llm": 0,
-    "llm_disabled": true,
-    "llm_error": null,
-    "model": null,
-    "personalised": {
-     "photocopy": 7,
-     "vehicles": 2
-    },
-    "rules": 328
-   },
-   "attempts": 2,
-   "briefing": {
-    "picks": 6,
-    "source": "template"
-   },
-   "duration_seconds": 1335,
-   "eproc_error": "RuntimeError: GET https://eproc.rajasthan.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page failed after 3 attempts: HTTPSConnectionPool(host='eproc.rajasthan.gov.in', port=443): Max retries exceeded with url: /nicgep/app?page=FrontEndTendersByOrganisation&service=page (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.rajasthan.gov.in', port=443) at 0x71fe2b9d37d0>, 'Connection to eproc.rajasthan.gov.in timed out. (connect timeout=60)'))",
-   "error": null,
-   "gem": {
-    "error": "no fresh GeM snapshot (data/gem_bids.json); run the 'GeM bids (this PC)' workflow"
-   },
-   "pruned": 0,
-   "requests": 0,
-   "shpp": {
-    "already_closed": 138,
-    "cancelled": 50,
-    "closed": 2,
-    "fetched_at": "2026-12-03T14:00",
-    "from_snapshot": true,
-    "listed": 188,
-    "new": 0,
-    "pages": 1,
-    "removed": 0,
-    "rows": 238,
-    "unchanged": 45,
-    "updated": 0,
-    "via": "web reader copy"
-   },
-   "started": "2026-12-04T21:58",
-   "status": "ok"
-  },
-  {
    "active": 320,
    "analysis": {
     "llm": 0,
@@ -2957,6 +2913,38 @@
    },
    "started": "2026-12-17T13:48",
    "status": "ok"
+  },
+  {
+   "active": 366,
+   "analysis": {
+    "llm": 0,
+    "llm_disabled": true,
+    "llm_error": null,
+    "model": null,
+    "personalised": {
+     "photocopy": 13,
+     "vehicles": 0
+    },
+    "rules": 366
+   },
+   "attempts": 2,
+   "briefing": {
+    "picks": 6,
+    "source": "template"
+   },
+   "duration_seconds": 399,
+   "eproc_error": "RuntimeError: GET https://eproc.rajasthan.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page failed after 3 attempts: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "error": "SHPP: no fresh SHPP snapshot from the owner's PC",
+   "gem": {
+    "error": "no fresh GeM snapshot (data/gem_bids.json); run the 'GeM bids (this PC)' workflow"
+   },
+   "pruned": 0,
+   "requests": 0,
+   "shpp": {
+    "error": "no fresh SHPP snapshot from the owner's PC"
+   },
+   "started": "2026-12-18T06:21",
+   "status": "crawl_failed"
   }
  ],
  "tenders": {
@@ -3063,17 +3051,19 @@
   },
   "2022_JVVNL_270741_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 4 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 4 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 4 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -9437,7 +9427,8 @@
    "published": "2026-07-31T13:00",
    "ref_no": "TN-2149",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "2026_AVVNL_580086_1",
    "title": "Hot Dip Galvanised Steel Stay Sets of Size 16x1800 mm"
   },
@@ -42371,7 +42362,7 @@
   },
   "2026_CEPWD_603043_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -42477,7 +42468,7 @@
   },
   "2026_CEPWD_603043_2": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -51480,22 +51471,22 @@
   },
   "2026_CEPWD_603354_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 1 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 1 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 0 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -51589,22 +51580,22 @@
   },
   "2026_CEPWD_603354_2": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 1 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 1 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 0 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -51698,22 +51689,22 @@
   },
   "2026_CEPWD_603354_3": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 1 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 1 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 0 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -51807,22 +51798,22 @@
   },
   "2026_CEPWD_603354_4": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 1 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 1 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 0 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -51916,22 +51907,22 @@
   },
   "2026_CEPWD_603354_5": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 1 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 1 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 0 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -52025,22 +52016,22 @@
   },
   "2026_CEPWD_603354_6": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 1 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 1 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 0 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -52134,22 +52125,22 @@
   },
   "2026_CEPWD_603354_7": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
      "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 1 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 1 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 0 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "one lot of many",
      "offline payment"
     ],
@@ -69670,7 +69661,7 @@
   },
   "2026_CEPWD_603745_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -69777,7 +69768,7 @@
   },
   "2026_CEPWD_603745_2": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -69884,7 +69875,7 @@
   },
   "2026_CEPWD_603745_3": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -69991,7 +69982,7 @@
   },
   "2026_CEPWD_603745_4": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)"
@@ -70100,7 +70091,7 @@
   },
   "2026_CEPWD_603745_5": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)"
@@ -70209,7 +70200,7 @@
   },
   "2026_CEPWD_603745_6": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)"
@@ -70318,7 +70309,7 @@
   },
   "2026_CEPWD_603745_7": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)"
@@ -70427,7 +70418,7 @@
   },
   "2026_CEPWD_603745_8": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -108808,7 +108799,7 @@
   },
   "2026_CEPWD_605546_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -108914,7 +108905,7 @@
   },
   "2026_CEPWD_605546_2": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -109020,7 +109011,7 @@
   },
   "2026_CEPWD_605546_3": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -338710,7 +338701,8 @@
    "published": "2026-11-23T09:00",
    "ref_no": "JDA/EE-12/08/2026-27",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "2026_JDAJP_606351_2",
    "title": "Strengthening and Construction of various sector roads in Zone-12 area, JDA, Jaipur. (RC)"
   },
@@ -341937,26 +341929,27 @@
    "published": "2026-11-21T17:00",
    "ref_no": "JMRC/OANDS/RS/2026-27/NIB/001",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "2026_JMRC_606053_1",
    "title": "Procurement of Crimping tools and removal/ insertion tools for Metro Rail systems"
   },
   "2026_JMRC_606126_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 1 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 1 दिन शेष",
+    "reason": "Not feasible yet: only 0 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "offline payment"
     ],
     "sector": "Other",
@@ -342129,26 +342122,27 @@
    "published": "2026-11-21T17:00",
    "ref_no": "JMRC/OandS/RS/202627/NIB/008R1",
    "source": "eproc",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "2026_JMRC_606135_1",
    "title": "Procurement of clamp for Auto wash plant without nozzle and Nozzle for auto wash plant"
   },
   "2026_JMRC_606158_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "only 1 days left"
+     "only 0 days left"
     ],
     "blockers_hi": [
-     "केवल 1 दिन शेष"
+     "केवल 0 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: only 1 days left",
-    "reason_hi": "अभी संभव नहीं: केवल 1 दिन शेष",
+    "reason": "Not feasible yet: only 0 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 0 दिन शेष",
     "relevance": 0,
     "risk_flags": [
-     "closes in 1 days",
+     "closes in 0 days",
      "offline payment"
     ],
     "sector": "Other",
@@ -342231,7 +342225,7 @@
   },
   "2026_JMRC_606385_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -401420,7 +401414,7 @@
   },
   "2026_PHCJO_594733_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -411987,7 +411981,7 @@
   },
   "2026_PHCJ_538133_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -447397,7 +447391,7 @@
   },
   "2026_RRVPN_590148_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -448295,7 +448289,7 @@
   },
   "2026_RRVPN_601725_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -448308,8 +448302,8 @@
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs A class and above registration; above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); A class and above पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); needs A class and above registration; above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); A class and above पंजीकरण आवश्यक; ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -449875,7 +449869,7 @@
   },
   "2026_RRVUN_558763_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -458643,21 +458637,21 @@
   },
   "2026_RRVUN_605909_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -487433,21 +487427,21 @@
   },
   "2026_RUHS_602682_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "one lot of many",
@@ -487542,21 +487536,21 @@
   },
   "2026_RUHS_602682_2": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "one lot of many",
@@ -487750,21 +487744,21 @@
   },
   "2026_RUHS_602866_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "one lot of many",
@@ -487859,21 +487853,21 @@
   },
   "2026_RUHS_602866_2": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "one lot of many",
@@ -487968,21 +487962,21 @@
   },
   "2026_RUHS_602905_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "licence / OEM authorisation likely needed",
-     "only 4 days left"
+     "only 3 days left"
     ],
     "blockers_hi": [
      "₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं)",
      "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
-     "केवल 4 दिन शेष"
+     "केवल 3 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 4 days left",
-    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 4 दिन शेष",
+    "reason": "Not feasible yet: above Rs 1 crore (no startup relaxation); licence / OEM authorisation likely needed; only 3 days left",
+    "reason_hi": "अभी संभव नहीं: ₹1 करोड़ से अधिक (स्टार्टअप छूट नहीं); लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "offline payment"
@@ -494956,7 +494950,7 @@
   },
   "2026_TECET_601412_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495063,7 +495057,7 @@
   },
   "2026_TECET_601421_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495170,7 +495164,7 @@
   },
   "2026_TECET_601427_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)"
     ],
@@ -495275,7 +495269,7 @@
   },
   "2026_TECET_601437_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495382,7 +495376,7 @@
   },
   "2026_TECET_601439_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495489,7 +495483,7 @@
   },
   "2026_TECET_601440_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495596,7 +495590,7 @@
   },
   "2026_TECET_601442_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495703,7 +495697,7 @@
   },
   "2026_TECET_601444_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495810,7 +495804,7 @@
   },
   "2026_TECET_601445_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495917,7 +495911,7 @@
   },
   "2026_TECET_602832_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -496024,7 +496018,7 @@
   },
   "2026_TECET_602839_1": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -616113,7 +616107,7 @@
   },
   "Goods/2026-27/0001/056": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -616218,7 +616212,7 @@
   },
   "Goods/2026-27/0001/100190": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -616271,7 +616265,7 @@
   },
   "Goods/2026-27/0001/114": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -616384,7 +616378,7 @@
   },
   "Goods/2026-27/0002/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -616433,7 +616427,7 @@
   },
   "Goods/2026-27/0002/208": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -616486,7 +616480,7 @@
   },
   "Goods/2026-27/0002/4299": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 2 days left"
     ],
@@ -616701,13 +616695,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0003/200",
    "title": "Procurement of Medical Equipment And Devices"
   },
   "Goods/2026-27/0003/208": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -616806,7 +616801,8 @@
    "published": "2026-12-15T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0003/4242",
    "title": "Procurement of Plant And Machinery"
   },
@@ -616926,7 +616922,7 @@
   },
   "Goods/2026-27/0004/208": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -617085,7 +617081,7 @@
   },
   "Goods/2026-27/0006/100081": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -617303,7 +617299,8 @@
    "published": "2026-11-27T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0006/198",
    "title": "Procurement of Surgical Operating Microscope for Ophthalmology"
   },
@@ -617705,7 +617702,8 @@
    "published": "2026-11-27T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0008/198",
    "title": "Advanced Phaco-vitrectomy Machine for Ophthalmology"
   },
@@ -617882,14 +617880,18 @@
   },
   "Goods/2026-27/0010/198": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "upfront about Rs 0",
-    "reason_hi": "शुरुआती खर्च लगभग ₹0",
-    "relevance": 40,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -618098,14 +618100,18 @@
   },
   "Goods/2026-27/0011/198": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "upfront about Rs 0",
-    "reason_hi": "शुरुआती खर्च लगभग ₹0",
-    "relevance": 40,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -618147,7 +618153,7 @@
   },
   "Goods/2026-27/0011/4052": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -618317,7 +618323,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0012/103",
    "title": "Designing and Printing of brochures, booklets, maps, Vinyls posters for publicity and promotion of Punch Gaurav selected Chambal River front Kota"
   },
@@ -618380,7 +618387,7 @@
   },
   "Goods/2026-27/0012/4052": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -618489,7 +618496,7 @@
   },
   "Goods/2026-27/0013/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -618777,7 +618784,7 @@
   },
   "Goods/2026-27/0016/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -618945,7 +618952,7 @@
   },
   "Goods/2026-27/0017/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -619188,7 +619195,8 @@
    "published": "2026-12-15T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0019/104",
    "title": "Procurement of Printing"
   },
@@ -619251,7 +619259,7 @@
   },
   "Goods/2026-27/0021/045": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -619361,13 +619369,14 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0021/104",
    "title": "Procurement of Printing"
   },
   "Goods/2026-27/0021/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -619847,7 +619856,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0025/007",
    "title": "Procurement of Printing of Stationary and Other Items"
   },
@@ -620023,7 +620033,7 @@
   },
   "Goods/2026-27/0026/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -620072,7 +620082,7 @@
   },
   "Goods/2026-27/0026/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -620125,7 +620135,7 @@
   },
   "Goods/2026-27/0027/070": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -620239,7 +620249,7 @@
   },
   "Goods/2026-27/0027/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -620288,7 +620298,7 @@
   },
   "Goods/2026-27/0028/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -620641,7 +620651,7 @@
   },
   "Goods/2026-27/0031/070": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -620754,14 +620764,14 @@
    "published": "2026-12-15T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
-   "status_changed": "2026-12-16T03:01",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0031/073",
    "title": "Procurement of Supply and Installation of Drinking Water Cooler with R.O."
   },
   "Goods/2026-27/0031/160": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -620810,7 +620820,7 @@
   },
   "Goods/2026-27/0033/069": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 3 days left"
     ],
@@ -620823,6 +620833,7 @@
     "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Power & Electrical",
@@ -620913,7 +620924,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0033/070",
    "title": "Procurement of Track Suit for Ministrial Employees Games"
   },
@@ -620976,7 +620988,7 @@
   },
   "Goods/2026-27/0033/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -621025,7 +621037,7 @@
   },
   "Goods/2026-27/0033/105": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 3 days left"
     ],
@@ -621038,6 +621050,7 @@
     "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Other",
@@ -621081,7 +621094,7 @@
   },
   "Goods/2026-27/0034/070": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -621194,7 +621207,7 @@
   },
   "Goods/2026-27/0034/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -621355,7 +621368,7 @@
   },
   "Goods/2026-27/0035/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -621461,7 +621474,7 @@
   },
   "Goods/2026-27/0036/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -621514,7 +621527,7 @@
   },
   "Goods/2026-27/0037/073": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 2 days left"
     ],
@@ -621568,7 +621581,7 @@
   },
   "Goods/2026-27/0037/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -621617,7 +621630,7 @@
   },
   "Goods/2026-27/0038/069": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -621671,7 +621684,7 @@
   },
   "Goods/2026-27/0038/073": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -621893,13 +621906,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0039/069",
    "title": "Procurement of Gym Item"
   },
   "Goods/2026-27/0039/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -622066,7 +622080,7 @@
   },
   "Goods/2026-27/0040/069": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -622176,7 +622190,7 @@
   },
   "Goods/2026-27/0040/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -622225,7 +622239,7 @@
   },
   "Goods/2026-27/0040/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -622393,7 +622407,7 @@
   },
   "Goods/2026-27/0041/069": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -622446,14 +622460,18 @@
   },
   "Goods/2026-27/0041/073": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "worth_reading",
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "in Jaipur, matches furniture, upfront about Rs 0",
-    "reason_hi": "Jaipur में, रुचि से मेल: furniture, शुरुआती खर्च लगभग ₹0",
-    "relevance": 85,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -622497,7 +622515,7 @@
   },
   "Goods/2026-27/0041/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -622550,7 +622568,7 @@
   },
   "Goods/2026-27/0042/073": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -622610,7 +622628,7 @@
   },
   "Goods/2026-27/0042/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -622703,17 +622721,19 @@
   },
   "Goods/2026-27/0043/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -622866,7 +622886,7 @@
   },
   "Goods/2026-27/0044/040": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -622920,7 +622940,7 @@
   },
   "Goods/2026-27/0044/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -622973,7 +622993,7 @@
   },
   "Goods/2026-27/0044/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -623022,7 +623042,7 @@
   },
   "Goods/2026-27/0045/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -623132,7 +623152,7 @@
   },
   "Goods/2026-27/0048/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -623303,7 +623323,7 @@
   },
   "Goods/2026-27/0049/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -623423,7 +623443,7 @@
   },
   "Goods/2026-27/0049/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -623476,7 +623496,7 @@
   },
   "Goods/2026-27/0050/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -623529,14 +623549,18 @@
   },
   "Goods/2026-27/0051/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "maybe",
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "matches stationery, upfront about Rs 0",
-    "reason_hi": "रुचि से मेल: stationery, शुरुआती खर्च लगभग ₹0",
-    "relevance": 55,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -623630,13 +623654,14 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0052/025",
    "title": "Procurement of 16 1KVA UPS under Census 2026"
   },
   "Goods/2026-27/0052/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -623691,7 +623716,7 @@
   },
   "Goods/2026-27/0052/101": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -623747,14 +623772,18 @@
   },
   "Goods/2026-27/0052/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "maybe",
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "matches general items for offices, upfront about Rs 0",
-    "reason_hi": "रुचि से मेल: general items for offices, शुरुआती खर्च लगभग ₹0",
-    "relevance": 55,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -623798,7 +623827,7 @@
   },
   "Goods/2026-27/0053/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -623851,7 +623880,7 @@
   },
   "Goods/2026-27/0054/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -623904,7 +623933,7 @@
   },
   "Goods/2026-27/0055/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -623957,7 +623986,7 @@
   },
   "Goods/2026-27/0055/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -624071,7 +624100,7 @@
   },
   "Goods/2026-27/0059/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -624124,17 +624153,19 @@
   },
   "Goods/2026-27/0060/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -624177,14 +624208,18 @@
   },
   "Goods/2026-27/0061/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "upfront about Rs 0",
-    "reason_hi": "शुरुआती खर्च लगभग ₹0",
-    "relevance": 40,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -624276,13 +624311,14 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0062/043",
    "title": "Procurement of General Stationary For Farmers Trainning"
   },
   "Goods/2026-27/0064/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -625240,7 +625276,7 @@
   },
   "Goods/2026-27/0095/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -625671,7 +625707,7 @@
   },
   "Goods/2026-27/0102/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -626123,7 +626159,7 @@
   },
   "Goods/2026-27/0110/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -626293,7 +626329,7 @@
   },
   "Goods/2026-27/0112/012": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -626580,7 +626616,7 @@
   },
   "Goods/2026-27/0114/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -626689,7 +626725,7 @@
   },
   "Goods/2026-27/0117/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -626805,7 +626841,7 @@
   },
   "Goods/2026-27/0118/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -626974,7 +627010,7 @@
   },
   "Goods/2026-27/0119/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -627027,7 +627063,7 @@
   },
   "Goods/2026-27/0120/012": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -627083,7 +627119,7 @@
   },
   "Goods/2026-27/0120/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 2 days left"
     ],
@@ -627194,7 +627230,7 @@
   },
   "Goods/2026-27/0121/012": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -627303,7 +627339,7 @@
   },
   "Goods/2026-27/0121/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -627356,7 +627392,7 @@
   },
   "Goods/2026-27/0122/012": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -627412,7 +627448,7 @@
   },
   "Goods/2026-27/0122/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -627523,7 +627559,7 @@
   },
   "Goods/2026-27/0123/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -627581,7 +627617,7 @@
   },
   "Goods/2026-27/0124/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -627695,7 +627731,7 @@
   },
   "Goods/2026-27/0125/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -627752,7 +627788,7 @@
   },
   "Goods/2026-27/0126/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -627805,7 +627841,7 @@
   },
   "Goods/2026-27/0129/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -628200,7 +628236,8 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0138/015",
    "title": "Procurement of Others"
   },
@@ -628263,7 +628300,7 @@
   },
   "Goods/2026-27/0139/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -628316,7 +628353,7 @@
   },
   "Goods/2026-27/0139/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -628427,7 +628464,7 @@
   },
   "Goods/2026-27/0142/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 3 days left"
     ],
@@ -628440,6 +628477,7 @@
     "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Education",
@@ -628482,7 +628520,7 @@
   },
   "Goods/2026-27/0142/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -628537,7 +628575,7 @@
   },
   "Goods/2026-27/0143/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -628691,7 +628729,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0144/088",
    "title": "FOOD TENDER FOR TRAINING OF CENSUS ENUMERATORS 2027"
   },
@@ -628872,7 +628911,7 @@
   },
   "Goods/2026-27/0148/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -629448,14 +629487,18 @@
   },
   "Goods/2026-27/0155/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "maybe",
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "matches general items for offices, upfront about Rs 0",
-    "reason_hi": "रुचि से मेल: general items for offices, शुरुआती खर्च लगभग ₹0",
-    "relevance": 55,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -629562,7 +629605,7 @@
   },
   "Goods/2026-27/0156/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -629841,7 +629884,7 @@
   },
   "Goods/2026-27/0161/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -629954,8 +629997,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
-   "status_changed": "2026-12-16T03:01",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0162/058",
    "title": "Procurement of Hemodialysis Disposable Consumable regents and cleaning Items"
   },
@@ -630070,7 +630113,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0166/058",
    "title": "Procurement of Medical Equipment And Devices"
   },
@@ -630242,7 +630286,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0169/058",
    "title": "Procurement of Medical Equipment And Devices"
   },
@@ -630472,7 +630517,7 @@
   },
   "Goods/2026-27/0175/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -630585,7 +630630,7 @@
   },
   "Goods/2026-27/0178/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -630696,17 +630741,19 @@
   },
   "Goods/2026-27/0183/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -630749,14 +630796,18 @@
   },
   "Goods/2026-27/0184/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "worth_reading",
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "personalised: Photocopy & printing, matches printing, upfront about Rs 0",
-    "reason_hi": "व्यक्तिगत: फोटोकॉपी व प्रिंटिंग, रुचि से मेल: printing, शुरुआती खर्च लगभग ₹0",
-    "relevance": 70,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -630802,17 +630853,19 @@
   },
   "Goods/2026-27/0184/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -630858,7 +630911,7 @@
   },
   "Goods/2026-27/0185/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -630915,7 +630968,7 @@
   },
   "Goods/2026-27/0186/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -630969,7 +631022,7 @@
   },
   "Goods/2026-27/0187/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -631024,14 +631077,18 @@
   },
   "Goods/2026-27/0188/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "worth_reading",
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "personalised: Photocopy & printing, matches printing, upfront about Rs 0",
-    "reason_hi": "व्यक्तिगत: फोटोकॉपी व प्रिंटिंग, रुचि से मेल: printing, शुरुआती खर्च लगभग ₹0",
-    "relevance": 70,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -631077,7 +631134,7 @@
   },
   "Goods/2026-27/0188/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -631134,7 +631191,7 @@
   },
   "Goods/2026-27/0189/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -631192,7 +631249,7 @@
   },
   "Goods/2026-27/0190/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -631247,7 +631304,7 @@
   },
   "Goods/2026-27/0193/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -631300,7 +631357,7 @@
   },
   "Goods/2026-27/0193/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -631405,7 +631462,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0194/002",
    "title": "Supply of Stationery Items"
   },
@@ -631521,17 +631579,19 @@
   },
   "Goods/2026-27/0196/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -631576,7 +631636,7 @@
   },
   "Goods/2026-27/0197/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -631630,14 +631690,18 @@
   },
   "Goods/2026-27/0197/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
-    "decision": "worth_reading",
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
+    "decision": "skip",
     "key_requirements": [],
-    "reason": "matches office supplies, furniture, upfront about Rs 0",
-    "reason_hi": "रुचि से मेल: office supplies, furniture, शुरुआती खर्च लगभग ₹0",
-    "relevance": 70,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -631682,17 +631746,19 @@
   },
   "Goods/2026-27/0198/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -631737,7 +631803,7 @@
   },
   "Goods/2026-27/0199/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -631788,7 +631854,7 @@
   },
   "Goods/2026-27/0200/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -631843,7 +631909,7 @@
   },
   "Goods/2026-27/0203/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -631894,7 +631960,7 @@
   },
   "Goods/2026-27/0204/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -631947,7 +632013,7 @@
   },
   "Goods/2026-27/0205/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -632000,14 +632066,18 @@
   },
   "Goods/2026-27/0206/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "upfront about Rs 0",
-    "reason_hi": "शुरुआती खर्च लगभग ₹0",
-    "relevance": 40,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -632152,7 +632222,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0229/018",
    "title": "Procurement of Technical Store"
   },
@@ -632206,7 +632277,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Goods/2026-27/0234/018",
    "title": "Procurement of IT Equipments"
   },
@@ -632376,7 +632448,7 @@
   },
   "Services/2026-27/0001/223": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -632486,7 +632558,7 @@
   },
   "Services/2026-27/0001/4191": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -632590,7 +632662,7 @@
   },
   "Services/2026-27/0002/056": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -632756,7 +632828,7 @@
   },
   "Services/2026-27/0002/121": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -632978,13 +633050,14 @@
    "published": "2026-12-08T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0002/4255",
    "title": "Procurement of Supply of Varous Manpower at SPUP Campus Jodhpur"
   },
   "Services/2026-27/0003/019": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -633035,14 +633108,18 @@
   },
   "Services/2026-27/0003/056": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "upfront about Rs 0",
-    "reason_hi": "शुरुआती खर्च लगभग ₹0",
-    "relevance": 40,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -633189,7 +633266,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0003/098",
    "title": "Hiring of 52 Seater Bus for 7 Days Inter State Exposure Tour Under PMKSY 2.0 Block- Arnod"
   },
@@ -633470,13 +633548,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0004/098",
    "title": "Hiring of 52 Seater bus for 7 days inter state exposure tour under PMKSY 2.0 Block Dalot"
   },
   "Services/2026-27/0004/200": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -633581,7 +633660,8 @@
    "published": "2026-12-15T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0004/4130",
    "title": "PROCUREMENT OF FOOD ARRANGEMENTS AND OTHER SERVICES FOR STATE LEVEL VBYLD 2026-27"
   },
@@ -633635,13 +633715,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0005/098",
    "title": "50 SEATER BUS FOR 7 DAYS INTER STATE EXPOSURE TOUR UNDER PMKSY 2.0 BLOCK- CHHOTI SADRI WDC-3"
   },
   "Services/2026-27/0005/200": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -633799,7 +633880,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0006/098",
    "title": "50 SEATER BUS FOR 7 DAYS INTER STATE EXPOSURE TOUR UNDER PMKSY 2.0 BLOCK- CHHOTI SADRI WDC-2"
   },
@@ -633911,7 +633993,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0007/098",
    "title": "50 SEATER BUS FOR 7 DAYS INTER STATE EXPOSURE TOUR UNDER PMKSY 2.0 BLOCK- Suhagpura"
   },
@@ -633967,7 +634050,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0008/098",
    "title": "HIRING OF 52 SEATER BUS FOR 7 DAYS INTER STATE EXPOSURE TOUR UNDER PMKSY-2.0 BLOCK PRATAPGARH"
   },
@@ -634194,7 +634278,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0009/098",
    "title": "Hiring of 52 Seater Bus for 7 Days Inter State Exposure Tour Under PMKSY 2.0 Block Peepalkhunt"
   },
@@ -634248,13 +634333,14 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0009/100081",
    "title": "Procurement of Event and Travel Services"
   },
   "Services/2026-27/0009/102": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -634416,13 +634502,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0010/098",
    "title": "Hiring of 52 seater Bus for 7 days inter State Exposure tour under PMKSY 2.0 Block Dhariyawad"
   },
   "Services/2026-27/0010/102": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -634478,7 +634565,7 @@
   },
   "Services/2026-27/0011/034": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -634700,13 +634787,14 @@
    "published": "2026-12-07T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0011/103",
    "title": "Hiring of security guards for tourist assistance force on job basis"
   },
   "Services/2026-27/0012/034": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -634811,7 +634899,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0013/041",
    "title": "Procurement of Repair And Maintenance"
   },
@@ -635038,7 +635127,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0015/045",
    "title": "Procurment of Photography and Videography for Shekhawati Hastshilp evam Paryatan Mela 2027"
   },
@@ -635387,7 +635477,7 @@
   },
   "Services/2026-27/0017/045": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -635441,7 +635531,7 @@
   },
   "Services/2026-27/0017/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -635616,7 +635706,7 @@
   },
   "Services/2026-27/0018/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -635727,7 +635817,7 @@
   },
   "Services/2026-27/0019/045": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -635895,7 +635985,7 @@
   },
   "Services/2026-27/0019/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -636003,7 +636093,7 @@
   },
   "Services/2026-27/0020/045": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 2 days left"
     ],
@@ -636169,7 +636259,7 @@
   },
   "Services/2026-27/0020/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 2 days left"
     ],
@@ -636496,7 +636586,7 @@
   },
   "Services/2026-27/0022/045": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -636655,7 +636745,8 @@
    "published": "2026-12-07T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0022/167",
    "title": "Procurement of doveloping saksham awc"
   },
@@ -636775,7 +636866,7 @@
   },
   "Services/2026-27/0023/045": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -636951,7 +637042,7 @@
   },
   "Services/2026-27/0023/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -637181,7 +637272,7 @@
   },
   "Services/2026-27/0024/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -637401,7 +637492,8 @@
    "published": "2026-12-08T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0025/052",
    "title": "Hiring of manpower with machine JLC office Jaipur"
   },
@@ -637465,7 +637557,7 @@
   },
   "Services/2026-27/0025/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -637521,7 +637613,7 @@
   },
   "Services/2026-27/0025/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -637574,7 +637666,7 @@
   },
   "Services/2026-27/0026/007": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -637847,7 +637939,7 @@
   },
   "Services/2026-27/0027/045": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -637903,17 +637995,19 @@
   },
   "Services/2026-27/0027/052": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -638073,7 +638167,7 @@
   },
   "Services/2026-27/0027/201": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -638174,7 +638268,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0028/045",
    "title": "Procurement for Complete Event Managemnt of Shekhawati Hastshilp Evam Parayatan Mela 2027"
   },
@@ -638357,7 +638452,7 @@
   },
   "Services/2026-27/0029/073": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -638575,13 +638670,14 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0031/167",
    "title": "Procurement of Food Arrangments FOR PBPB 2.0 TRAINING"
   },
   "Services/2026-27/0032/070": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 3 days left"
     ],
@@ -638594,6 +638690,7 @@
     "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Education",
@@ -638739,7 +638836,8 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0032/167",
    "title": "Procurement of Food Arrangments"
   },
@@ -639077,7 +639175,8 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0037/167",
    "title": "DEVELOPMENT OF NUTRITIONAL GARDEN."
   },
@@ -639188,13 +639287,14 @@
    "published": "2026-12-07T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0038/064",
    "title": "NIT 43/2026-27 Annual rate contract for supply of labour for operations and maitanance of various water supply schemes and Hp repairing at phed sub dn lasadiya under jurisdiction of phed rural div salumber district salumber"
   },
   "Services/2026-27/0038/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -639251,7 +639351,7 @@
   },
   "Services/2026-27/0038/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -639305,17 +639405,19 @@
   },
   "Services/2026-27/0039/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -639415,17 +639517,19 @@
   },
   "Services/2026-27/0041/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -639808,7 +639912,7 @@
   },
   "Services/2026-27/0043/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -640029,13 +640133,14 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0044/206",
    "title": "Procurement of Hiring Of Manpower, Security and Investigation Service"
   },
   "Services/2026-27/0045/040": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -640090,7 +640195,7 @@
   },
   "Services/2026-27/0045/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -640145,7 +640250,7 @@
   },
   "Services/2026-27/0045/202": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -640200,7 +640305,7 @@
   },
   "Services/2026-27/0046/025": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -640256,7 +640361,7 @@
   },
   "Services/2026-27/0046/040": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -640310,7 +640415,7 @@
   },
   "Services/2026-27/0046/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -640479,7 +640584,7 @@
   },
   "Services/2026-27/0047/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -640583,7 +640688,7 @@
   },
   "Services/2026-27/0047/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -640695,7 +640800,7 @@
   },
   "Services/2026-27/0048/167": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -640806,7 +640911,7 @@
   },
   "Services/2026-27/0048/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -640916,7 +641021,7 @@
   },
   "Services/2026-27/0049/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -641026,7 +641131,7 @@
   },
   "Services/2026-27/0050/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -641137,7 +641242,7 @@
   },
   "Services/2026-27/0051/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -641246,7 +641351,7 @@
   },
   "Services/2026-27/0052/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -641353,13 +641458,14 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0053/025",
    "title": "Procurement of Publicity and Hyperlocal Outreach Services Hoarding, Banners, Posters, Wall Painting. Mic Publicity Vehicle, Nukkad-Natak and Painting and Installation of Publicity Material for Census-2027 Phase II at District and Tehsil Level/Block."
   },
   "Services/2026-27/0053/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -641462,13 +641568,14 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0054/202",
    "title": "Rate contract for hiring of manpower on job basis -Nurse grade 2"
   },
   "Services/2026-27/0054/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -641521,7 +641628,7 @@
   },
   "Services/2026-27/0055/202": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -641574,7 +641681,7 @@
   },
   "Services/2026-27/0055/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -641682,7 +641789,7 @@
   },
   "Services/2026-27/0056/202": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -641731,7 +641838,7 @@
   },
   "Services/2026-27/0056/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -641849,7 +641956,7 @@
   },
   "Services/2026-27/0057/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -641902,7 +642009,7 @@
   },
   "Services/2026-27/0058/206": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -642012,7 +642119,7 @@
   },
   "Services/2026-27/0060/043": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -642066,7 +642173,7 @@
   },
   "Services/2026-27/0061/043": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -642177,7 +642284,7 @@
   },
   "Services/2026-27/0066/043": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -642282,7 +642389,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0076/195",
    "title": "Procurement of Maintenance and Repair Services"
   },
@@ -642770,7 +642878,8 @@
    "published": "2026-12-08T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0095/088",
    "title": "Procurement of Consultancy and Professional Services at Sdm bharatpur for LC-38"
   },
@@ -643103,7 +643212,7 @@
   },
   "Services/2026-27/0107/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -643264,7 +643373,8 @@
    "published": "2026-12-07T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0109/012",
    "title": "HIRING OF MANPOWER FOR OSC JAIPURIYA"
   },
@@ -643383,7 +643493,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0110/088",
    "title": "Procurement of Hiring Of Motor Vehicle for YPP Project Jalore"
   },
@@ -643437,7 +643548,8 @@
    "published": "2026-12-08T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0111/002",
    "title": "Annual Maintenance contract for the air conditioners installed in Pant Krishi Bhawan Jaipur"
   },
@@ -643498,7 +643610,7 @@
   },
   "Services/2026-27/0113/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -643552,7 +643664,7 @@
   },
   "Services/2026-27/0114/012": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -643608,7 +643720,7 @@
   },
   "Services/2026-27/0115/012": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -643771,13 +643883,14 @@
    "published": "2026-12-11T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0115/088",
    "title": "Procurement of Maintenance and Repair Services for cleaning of collectory premises"
   },
   "Services/2026-27/0116/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -643881,7 +643994,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0117/012",
    "title": "Procurement of Water Camper 20 ltr For Amrita Haat"
   },
@@ -643941,7 +644055,7 @@
   },
   "Services/2026-27/0120/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -643994,7 +644108,7 @@
   },
   "Services/2026-27/0122/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -644104,7 +644218,7 @@
   },
   "Services/2026-27/0123/012": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -644216,7 +644330,7 @@
   },
   "Services/2026-27/0126/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -644437,7 +644551,7 @@
   },
   "Services/2026-27/0130/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -644550,7 +644664,7 @@
   },
   "Services/2026-27/0131/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -644612,7 +644726,7 @@
   },
   "Services/2026-27/0132/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -644666,7 +644780,7 @@
   },
   "Services/2026-27/0134/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -644721,7 +644835,7 @@
   },
   "Services/2026-27/0135/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 2 days left"
     ],
@@ -645232,7 +645346,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0140/088",
    "title": "Procurement of Food Arrangement for Census Training Programme At TDR , Jodhpur"
   },
@@ -645295,7 +645410,7 @@
   },
   "Services/2026-27/0143/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -645415,17 +645530,19 @@
   },
   "Services/2026-27/0144/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -645470,7 +645587,7 @@
   },
   "Services/2026-27/0145/015": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -645525,14 +645642,18 @@
   },
   "Services/2026-27/0145/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "upfront about Rs 0",
-    "reason_hi": "शुरुआती खर्च लगभग ₹0",
-    "relevance": 40,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -645732,7 +645853,8 @@
    "published": "2026-12-14T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0148/088",
    "title": "Procurement of Food Arrangements for Census Training Programm 2027"
   },
@@ -645848,7 +645970,7 @@
   },
   "Services/2026-27/0150/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -645903,7 +646025,7 @@
   },
   "Services/2026-27/0150/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 3 days left"
     ],
@@ -645916,6 +646038,7 @@
     "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Other",
@@ -645956,7 +646079,7 @@
   },
   "Services/2026-27/0151/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -646011,7 +646134,7 @@
   },
   "Services/2026-27/0151/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -646064,14 +646187,18 @@
   },
   "Services/2026-27/0153/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
-    "blockers": [],
-    "blockers_hi": [],
+    "analysed_at": "2026-12-18T06:21",
+    "blockers": [
+     "only 5 days left"
+    ],
+    "blockers_hi": [
+     "केवल 5 दिन शेष"
+    ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "upfront about Rs 0",
-    "reason_hi": "शुरुआती खर्च लगभग ₹0",
-    "relevance": 40,
+    "reason": "Not feasible yet: only 5 days left",
+    "reason_hi": "अभी संभव नहीं: केवल 5 दिन शेष",
+    "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
@@ -646161,7 +646288,8 @@
    "published": "2026-12-15T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0154/088",
    "title": "Procurement of Food Arrangement for Census Training Programme 2027 at Tinwari Tehsil"
   },
@@ -646224,7 +646352,7 @@
   },
   "Services/2026-27/0157/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -646278,7 +646406,7 @@
   },
   "Services/2026-27/0158/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -646387,7 +646515,7 @@
   },
   "Services/2026-27/0159/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -646493,7 +646621,7 @@
   },
   "Services/2026-27/0160/088": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 3 days left"
     ],
@@ -646506,6 +646634,7 @@
     "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Other",
@@ -646821,7 +646950,7 @@
   },
   "Services/2026-27/0167/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -646876,7 +647005,7 @@
   },
   "Services/2026-27/0168/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -647049,7 +647178,7 @@
   },
   "Services/2026-27/0172/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -647161,7 +647290,7 @@
   },
   "Services/2026-27/0174/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -647216,17 +647345,19 @@
   },
   "Services/2026-27/0176/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "licence / OEM authorisation likely needed"
+     "licence / OEM authorisation likely needed",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक"
+     "लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: licence / OEM authorisation likely needed",
-    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक",
+    "reason": "Not feasible yet: licence / OEM authorisation likely needed; only 5 days left",
+    "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -647271,7 +647402,7 @@
   },
   "Services/2026-27/0177/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -647377,7 +647508,7 @@
   },
   "Services/2026-27/0179/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 3 days left"
     ],
@@ -647390,6 +647521,7 @@
     "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Healthcare & Medical",
@@ -647488,7 +647620,7 @@
   },
   "Services/2026-27/0180/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 3 days left"
     ],
@@ -647501,6 +647633,7 @@
     "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Healthcare & Medical",
@@ -647601,7 +647734,7 @@
   },
   "Services/2026-27/0181/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 3 days left"
@@ -647616,6 +647749,7 @@
     "reason_hi": "अभी संभव नहीं: लाइसेंस / निर्माता अधिकार-पत्र संभवतः आवश्यक; केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Healthcare & Medical",
@@ -647658,7 +647792,7 @@
   },
   "Services/2026-27/0182/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -647707,7 +647841,7 @@
   },
   "Services/2026-27/0186/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -647813,7 +647947,7 @@
   },
   "Services/2026-27/0191/058": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 1 days left"
     ],
@@ -647869,7 +648003,7 @@
   },
   "Services/2026-27/0192/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -647918,7 +648052,7 @@
   },
   "Services/2026-27/0198/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 4 days left"
     ],
@@ -647971,7 +648105,7 @@
   },
   "Services/2026-27/0199/002": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "only 3 days left"
     ],
@@ -647984,6 +648118,7 @@
     "reason_hi": "अभी संभव नहीं: केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Agriculture",
@@ -648072,7 +648207,8 @@
    "published": "2026-12-03T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0233/018",
    "title": "Bid For Cleaning Work Kar Bhawan, Ambedkar Circle, Commercial Taxes Department , Jaipur, Rajasthan 2026-27"
   },
@@ -648176,7 +648312,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Services/2026-27/0236/018",
    "title": "Procurement of Consultancy and Professional Services"
   },
@@ -648239,17 +648376,19 @@
   },
   "Works/2026-27/0001/4177": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -648511,13 +648650,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Works/2026-27/0011/065",
    "title": "उप कारागृह, छोटी सादड़ी पर छत की मरम्मत का कार्य"
   },
   "Works/2026-27/0011/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -648572,7 +648712,7 @@
   },
   "Works/2026-27/0012/065": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -648629,7 +648769,7 @@
   },
   "Works/2026-27/0012/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 3 days left"
@@ -648644,6 +648784,7 @@
     "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 3 दिन शेष",
     "relevance": 0,
     "risk_flags": [
+     "closes in 3 days",
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
     ],
     "sector": "Irrigation",
@@ -648684,7 +648825,7 @@
   },
   "Works/2026-27/0013/065": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -648739,7 +648880,7 @@
   },
   "Works/2026-27/0014/065": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -648794,7 +648935,7 @@
   },
   "Works/2026-27/0014/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -648849,7 +648990,7 @@
   },
   "Works/2026-27/0015/065": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -648904,7 +649045,7 @@
   },
   "Works/2026-27/0015/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -648959,7 +649100,7 @@
   },
   "Works/2026-27/0016/065": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -649014,7 +649155,7 @@
   },
   "Works/2026-27/0016/214": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -649069,7 +649210,7 @@
   },
   "Works/2026-27/0017/214": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -649124,7 +649265,7 @@
   },
   "Works/2026-27/0018/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -649179,7 +649320,7 @@
   },
   "Works/2026-27/0018/214": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -649234,7 +649375,7 @@
   },
   "Works/2026-27/0019/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -649289,7 +649430,7 @@
   },
   "Works/2026-27/0019/214": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -649401,17 +649542,19 @@
   },
   "Works/2026-27/0020/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -649454,7 +649597,7 @@
   },
   "Works/2026-27/0020/214": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -649507,7 +649650,7 @@
   },
   "Works/2026-27/0021/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -649571,17 +649714,19 @@
   },
   "Works/2026-27/0021/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -649624,7 +649769,7 @@
   },
   "Works/2026-27/0022/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -649688,17 +649833,19 @@
   },
   "Works/2026-27/0022/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -649741,7 +649888,7 @@
   },
   "Works/2026-27/0023/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -649805,17 +649952,19 @@
   },
   "Works/2026-27/0023/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -649858,17 +650007,19 @@
   },
   "Works/2026-27/0024/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -649967,17 +650118,19 @@
   },
   "Works/2026-27/0025/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -650078,7 +650231,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Works/2026-27/0026/064",
    "title": "Work of Repairing of Handpump at Jen Section Wazeerpur under Rural Sub Division Gangapur City"
   },
@@ -650142,13 +650296,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Works/2026-27/0027/064",
    "title": "Work of Repairing of Handpump at Jen Section Mahukalan under Rural Sub Division Gangapur City"
   },
   "Works/2026-27/0027/091": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -650259,13 +650414,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Works/2026-27/0028/064",
    "title": "Work of Repairing of Handpump at Jen Section Udaikalan under Rural Sub Division Gangapur City"
   },
   "Works/2026-27/0028/091": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -650376,13 +650532,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Works/2026-27/0029/064",
    "title": "Work of Leakage Removal of all Pipe line size at Jen Section Wazeerpur under Rural Sub Division Gangapur City"
   },
   "Works/2026-27/0029/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -650493,13 +650650,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Works/2026-27/0030/064",
    "title": "Work of Leakage Removal of all Pipe line size at Jen Section Mahu Kalan under Rural Sub Division Gangapur City"
   },
   "Works/2026-27/0030/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -650610,13 +650768,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Works/2026-27/0031/064",
    "title": "Work of Leakage Removal of all Pipe line size at Jen Section Udai Kalan under Rural Sub Division Gangapur City"
   },
   "Works/2026-27/0031/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -650669,7 +650828,7 @@
   },
   "Works/2026-27/0032/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -650733,7 +650892,7 @@
   },
   "Works/2026-27/0032/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -650844,7 +651003,8 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Works/2026-27/0033/064",
    "title": "Proposal for repairing of handpump work jen section bamanwas under sub Division Bamanwas"
   },
@@ -650910,7 +651070,7 @@
   },
   "Works/2026-27/0035/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -651033,7 +651193,7 @@
   },
   "Works/2026-27/0037/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651147,7 +651307,7 @@
   },
   "Works/2026-27/0040/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651211,7 +651371,7 @@
   },
   "Works/2026-27/0041/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651275,7 +651435,7 @@
   },
   "Works/2026-27/0042/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651338,7 +651498,7 @@
   },
   "Works/2026-27/0043/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -651391,7 +651551,7 @@
   },
   "Works/2026-27/0043/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651454,7 +651614,7 @@
   },
   "Works/2026-27/0044/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651518,7 +651678,7 @@
   },
   "Works/2026-27/0045/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651582,7 +651742,7 @@
   },
   "Works/2026-27/0045/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -651635,7 +651795,7 @@
   },
   "Works/2026-27/0046/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651690,7 +651850,7 @@
   },
   "Works/2026-27/0046/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651754,7 +651914,7 @@
   },
   "Works/2026-27/0046/098": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -651807,7 +651967,7 @@
   },
   "Works/2026-27/0047/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651919,7 +652079,7 @@
   },
   "Works/2026-27/0048/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -651974,7 +652134,7 @@
   },
   "Works/2026-27/0049/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -652084,7 +652244,7 @@
   },
   "Works/2026-27/0051/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -652139,7 +652299,7 @@
   },
   "Works/2026-27/0051/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed",
@@ -652205,7 +652365,7 @@
   },
   "Works/2026-27/0052/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -652260,7 +652420,7 @@
   },
   "Works/2026-27/0053/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed",
@@ -652317,7 +652477,7 @@
   },
   "Works/2026-27/0053/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -652372,7 +652532,7 @@
   },
   "Works/2026-27/0054/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -652427,7 +652587,7 @@
   },
   "Works/2026-27/0055/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -652482,17 +652642,19 @@
   },
   "Works/2026-27/0056/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -652535,7 +652697,7 @@
   },
   "Works/2026-27/0056/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -652588,7 +652750,7 @@
   },
   "Works/2026-27/0057/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -652641,7 +652803,7 @@
   },
   "Works/2026-27/0057/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -652744,13 +652906,14 @@
    "published": "2026-12-10T00:00",
    "ref_no": "",
    "source": "shpp",
-   "status": "active",
+   "status": "closed",
+   "status_changed": "2026-12-18T06:21",
    "tender_id": "Works/2026-27/0058/035",
    "title": "Construction of anicut at bichun under range dudu"
   },
   "Works/2026-27/0059/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -652805,7 +652968,7 @@
   },
   "Works/2026-27/0059/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -652858,7 +653021,7 @@
   },
   "Works/2026-27/0060/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -652911,7 +653074,7 @@
   },
   "Works/2026-27/0061/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -652964,7 +653127,7 @@
   },
   "Works/2026-27/0062/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -653020,7 +653183,7 @@
   },
   "Works/2026-27/0062/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653073,7 +653236,7 @@
   },
   "Works/2026-27/0063/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -653129,7 +653292,7 @@
   },
   "Works/2026-27/0063/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653182,7 +653345,7 @@
   },
   "Works/2026-27/0064/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653235,7 +653398,7 @@
   },
   "Works/2026-27/0065/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653288,7 +653451,7 @@
   },
   "Works/2026-27/0065/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653341,7 +653504,7 @@
   },
   "Works/2026-27/0066/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653394,17 +653557,19 @@
   },
   "Works/2026-27/0067/035": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
-     "works / labour contract (needs contractor registration or fleet)"
+     "works / labour contract (needs contractor registration or fleet)",
+     "only 5 days left"
     ],
     "blockers_hi": [
-     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)"
+     "निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+     "केवल 5 दिन शेष"
     ],
     "decision": "skip",
     "key_requirements": [],
-    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet)",
-    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए)",
+    "reason": "Not feasible yet: works / labour contract (needs contractor registration or fleet); only 5 days left",
+    "reason_hi": "अभी संभव नहीं: निर्माण / श्रम कार्य (ठेकेदार पंजीकरण या वाहन चाहिए); केवल 5 दिन शेष",
     "relevance": 0,
     "risk_flags": [
      "SHPP: value, EMD and eligibility are in the bid document (SSO login)"
@@ -653447,7 +653612,7 @@
   },
   "Works/2026-27/0067/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653500,7 +653665,7 @@
   },
   "Works/2026-27/0068/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -653555,7 +653720,7 @@
   },
   "Works/2026-27/0069/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -653610,7 +653775,7 @@
   },
   "Works/2026-27/0070/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653663,7 +653828,7 @@
   },
   "Works/2026-27/0071/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653716,7 +653881,7 @@
   },
   "Works/2026-27/0072/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653769,7 +653934,7 @@
   },
   "Works/2026-27/0073/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -653824,7 +653989,7 @@
   },
   "Works/2026-27/0074/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653877,7 +654042,7 @@
   },
   "Works/2026-27/0075/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653930,7 +654095,7 @@
   },
   "Works/2026-27/0076/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653983,7 +654148,7 @@
   },
   "Works/2026-27/0077/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654036,7 +654201,7 @@
   },
   "Works/2026-27/0078/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654089,7 +654254,7 @@
   },
   "Works/2026-27/0079/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654142,7 +654307,7 @@
   },
   "Works/2026-27/0080/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654195,7 +654360,7 @@
   },
   "Works/2026-27/0081/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654248,7 +654413,7 @@
   },
   "Works/2026-27/0082/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654301,7 +654466,7 @@
   },
   "Works/2026-27/0083/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654354,7 +654519,7 @@
   },
   "Works/2026-27/0084/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654407,7 +654572,7 @@
   },
   "Works/2026-27/0085/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654460,7 +654625,7 @@
   },
   "Works/2026-27/0086/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -654515,7 +654680,7 @@
   },
   "Works/2026-27/0087/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654568,7 +654733,7 @@
   },
   "Works/2026-27/0088/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654621,7 +654786,7 @@
   },
   "Works/2026-27/0089/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654674,7 +654839,7 @@
   },
   "Works/2026-27/0090/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654727,7 +654892,7 @@
   },
   "Works/2026-27/0091/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -654780,7 +654945,7 @@
   },
   "Works/2026-27/0092/064": {
    "analysis": {
-    "analysed_at": "2026-12-17T13:48",
+    "analysed_at": "2026-12-18T06:21",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
