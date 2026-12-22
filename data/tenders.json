@@ -18,65 +18,6 @@
     "picks": 6,
     "source": "template"
    },
-   "duration_seconds": 403,
-   "eproc_error": "RuntimeError: GET https://eproc.rajasthan.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page failed after 3 attempts: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "error": null,
-   "gem": {
-    "error": "no fresh GeM snapshot (data/gem_bids.json); run the 'GeM bids (this PC)' workflow"
-   },
-   "pruned": 0,
-   "requests": 0,
-   "shpp": {
-    "already_closed": 93,
-    "cancelled": 451,
-    "closed": 42,
-    "complete": false,
-    "fetched_at": "2026-12-11T16:09",
-    "from_snapshot": true,
-    "listed": 409,
-    "new": 88,
-    "pages": 38,
-    "removed": 0,
-    "requests": 0,
-    "rows": 869,
-    "tabs": {
-     "Cancelled Bids": {
-      "rows": 451,
-      "total": 451
-     },
-     "Latest Bids": {
-      "rows": 204,
-      "total": 4656
-     },
-     "Latest Corrigendum": {
-      "rows": 214,
-      "total": 224
-     }
-    },
-    "unchanged": 149,
-    "updated": 17
-   },
-   "started": "2026-12-11T16:19",
-   "status": "ok"
-  },
-  {
-   "active": 385,
-   "analysis": {
-    "llm": 0,
-    "llm_disabled": true,
-    "llm_error": null,
-    "model": null,
-    "personalised": {
-     "photocopy": 23,
-     "vehicles": 10
-    },
-    "rules": 385
-   },
-   "attempts": 2,
-   "briefing": {
-    "picks": 6,
-    "source": "template"
-   },
    "duration_seconds": 398,
    "eproc_error": "RuntimeError: GET https://eproc.rajasthan.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page failed after 3 attempts: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
    "error": null,
@@ -3188,6 +3129,38 @@
    },
    "started": "2026-12-22T12:22",
    "status": "crawl_failed"
+  },
+  {
+   "active": 418,
+   "analysis": {
+    "llm": 0,
+    "llm_disabled": true,
+    "llm_error": null,
+    "model": null,
+    "personalised": {
+     "photocopy": 16,
+     "vehicles": 8
+    },
+    "rules": 418
+   },
+   "attempts": 2,
+   "briefing": {
+    "picks": 6,
+    "source": "template"
+   },
+   "duration_seconds": 307,
+   "eproc_error": "RuntimeError: organisation list is empty - page layout may have changed",
+   "error": "SHPP: no fresh SHPP snapshot from the owner's PC",
+   "gem": {
+    "error": "no fresh GeM snapshot (data/gem_bids.json); run the 'GeM bids (this PC)' workflow"
+   },
+   "pruned": 0,
+   "requests": 1,
+   "shpp": {
+    "error": "no fresh SHPP snapshot from the owner's PC"
+   },
+   "started": "2026-12-22T14:13",
+   "status": "crawl_failed"
   }
  ],
  "tenders": {
@@ -3294,7 +3267,7 @@
   },
   "2022_JVVNL_270741_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -42606,7 +42579,7 @@
   },
   "2026_CEPWD_603043_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -42715,7 +42688,7 @@
   },
   "2026_CEPWD_603043_2": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -69918,7 +69891,7 @@
   },
   "2026_CEPWD_603745_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -70028,7 +70001,7 @@
   },
   "2026_CEPWD_603745_2": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -70138,7 +70111,7 @@
   },
   "2026_CEPWD_603745_3": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -70248,7 +70221,7 @@
   },
   "2026_CEPWD_603745_4": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)",
@@ -70360,7 +70333,7 @@
   },
   "2026_CEPWD_603745_5": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)",
@@ -70472,7 +70445,7 @@
   },
   "2026_CEPWD_603745_6": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)",
@@ -70584,7 +70557,7 @@
   },
   "2026_CEPWD_603745_7": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "too large for a first order (stock funding)",
@@ -70696,7 +70669,7 @@
   },
   "2026_CEPWD_603745_8": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -109080,7 +109053,7 @@
   },
   "2026_CEPWD_605546_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -109189,7 +109162,7 @@
   },
   "2026_CEPWD_605546_2": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -109298,7 +109271,7 @@
   },
   "2026_CEPWD_605546_3": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -342517,7 +342490,7 @@
   },
   "2026_JMRC_606385_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)",
@@ -401706,7 +401679,7 @@
   },
   "2026_PHCJO_594733_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -412273,7 +412246,7 @@
   },
   "2026_PHCJ_538133_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs AA class registration",
@@ -447683,7 +447656,7 @@
   },
   "2026_RRVPN_590148_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "needs A class and above registration",
@@ -450163,7 +450136,7 @@
   },
   "2026_RRVUN_558763_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "above Rs 1 crore (no startup relaxation)"
@@ -495256,7 +495229,7 @@
   },
   "2026_TECET_601412_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495363,7 +495336,7 @@
   },
   "2026_TECET_601421_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495470,7 +495443,7 @@
   },
   "2026_TECET_601427_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)"
     ],
@@ -495575,7 +495548,7 @@
   },
   "2026_TECET_601437_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495682,7 +495655,7 @@
   },
   "2026_TECET_601439_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495789,7 +495762,7 @@
   },
   "2026_TECET_601440_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -495896,7 +495869,7 @@
   },
   "2026_TECET_601442_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -496003,7 +495976,7 @@
   },
   "2026_TECET_601444_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -496110,7 +496083,7 @@
   },
   "2026_TECET_601445_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -496217,7 +496190,7 @@
   },
   "2026_TECET_602832_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -496324,7 +496297,7 @@
   },
   "2026_TECET_602839_1": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "above Rs 1 crore (no startup relaxation)",
      "about Rs 10,005,000 cash needed to bid"
@@ -616413,7 +616386,7 @@
   },
   "Goods/2026-27/0001/013": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -616469,7 +616442,7 @@
   },
   "Goods/2026-27/0001/048": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -616523,7 +616496,7 @@
   },
   "Goods/2026-27/0001/056": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -616628,7 +616601,7 @@
   },
   "Goods/2026-27/0001/100190": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -616806,7 +616779,7 @@
   },
   "Goods/2026-27/0002/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -616910,7 +616883,7 @@
   },
   "Goods/2026-27/0002/4299": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -617027,7 +617000,7 @@
   },
   "Goods/2026-27/0003/100139": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -617190,7 +617163,7 @@
   },
   "Goods/2026-27/0003/208": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -617415,7 +617388,7 @@
   },
   "Goods/2026-27/0004/208": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -617579,7 +617552,7 @@
   },
   "Goods/2026-27/0005/208": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -617856,7 +617829,7 @@
   },
   "Goods/2026-27/0006/200": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -618255,7 +618228,7 @@
   },
   "Goods/2026-27/0008/188": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -618419,7 +618392,7 @@
   },
   "Goods/2026-27/0009/198": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -618541,7 +618514,7 @@
   },
   "Goods/2026-27/0010/198": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -618763,7 +618736,7 @@
   },
   "Goods/2026-27/0011/198": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -618818,7 +618791,7 @@
   },
   "Goods/2026-27/0011/4052": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -619057,7 +619030,7 @@
   },
   "Goods/2026-27/0012/4052": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -619226,7 +619199,7 @@
   },
   "Goods/2026-27/0013/100081": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -619935,7 +619908,7 @@
   },
   "Goods/2026-27/0020/073": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -620825,7 +620798,7 @@
   },
   "Goods/2026-27/0026/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -620935,7 +620908,7 @@
   },
   "Goods/2026-27/0027/070": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -621052,7 +621025,7 @@
   },
   "Goods/2026-27/0027/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -621107,7 +621080,7 @@
   },
   "Goods/2026-27/0028/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -621162,7 +621135,7 @@
   },
   "Goods/2026-27/0028/201": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -621337,7 +621310,7 @@
   },
   "Goods/2026-27/0029/201": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -621390,7 +621363,7 @@
   },
   "Goods/2026-27/0030/007": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -621626,7 +621599,7 @@
   },
   "Goods/2026-27/0030/201": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -621682,7 +621655,7 @@
   },
   "Goods/2026-27/0031/070": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -621804,7 +621777,7 @@
   },
   "Goods/2026-27/0031/160": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -621853,7 +621826,7 @@
   },
   "Goods/2026-27/0033/045": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -622063,7 +622036,7 @@
   },
   "Goods/2026-27/0033/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -622291,7 +622264,7 @@
   },
   "Goods/2026-27/0034/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -622346,7 +622319,7 @@
   },
   "Goods/2026-27/0034/160": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -622514,7 +622487,7 @@
   },
   "Goods/2026-27/0035/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -622626,7 +622599,7 @@
   },
   "Goods/2026-27/0036/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -622795,7 +622768,7 @@
   },
   "Goods/2026-27/0037/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -623473,7 +623446,7 @@
   },
   "Goods/2026-27/0040/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -623752,7 +623725,7 @@
   },
   "Goods/2026-27/0041/073": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -623808,7 +623781,7 @@
   },
   "Goods/2026-27/0041/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -624022,7 +623995,7 @@
   },
   "Goods/2026-27/0043/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -624298,7 +624271,7 @@
   },
   "Goods/2026-27/0044/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -624403,7 +624376,7 @@
   },
   "Goods/2026-27/0045/073": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -624457,7 +624430,7 @@
   },
   "Goods/2026-27/0046/073": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -624568,7 +624541,7 @@
   },
   "Goods/2026-27/0047/073": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -624677,7 +624650,7 @@
   },
   "Goods/2026-27/0048/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -625082,7 +625055,7 @@
   },
   "Goods/2026-27/0051/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -625311,7 +625284,7 @@
   },
   "Goods/2026-27/0052/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -625765,7 +625738,7 @@
   },
   "Goods/2026-27/0058/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -625821,7 +625794,7 @@
   },
   "Goods/2026-27/0059/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -625934,7 +625907,7 @@
   },
   "Goods/2026-27/0060/025": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -625990,7 +625963,7 @@
   },
   "Goods/2026-27/0060/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -626047,7 +626020,7 @@
   },
   "Goods/2026-27/0060/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -626103,7 +626076,7 @@
   },
   "Goods/2026-27/0061/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -626158,7 +626131,7 @@
   },
   "Goods/2026-27/0061/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -626211,7 +626184,7 @@
   },
   "Goods/2026-27/0061/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -626265,7 +626238,7 @@
   },
   "Goods/2026-27/0062/025": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -626378,7 +626351,7 @@
   },
   "Goods/2026-27/0062/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -626427,7 +626400,7 @@
   },
   "Goods/2026-27/0062/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -626483,7 +626456,7 @@
   },
   "Goods/2026-27/0063/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -626532,7 +626505,7 @@
   },
   "Goods/2026-27/0063/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -626588,7 +626561,7 @@
   },
   "Goods/2026-27/0064/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -626642,7 +626615,7 @@
   },
   "Goods/2026-27/0064/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -626691,7 +626664,7 @@
   },
   "Goods/2026-27/0064/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -626747,7 +626720,7 @@
   },
   "Goods/2026-27/0065/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -626796,7 +626769,7 @@
   },
   "Goods/2026-27/0065/206": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -626847,7 +626820,7 @@
   },
   "Goods/2026-27/0066/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -626901,7 +626874,7 @@
   },
   "Goods/2026-27/0066/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -627111,7 +627084,7 @@
   },
   "Goods/2026-27/0074/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -627160,7 +627133,7 @@
   },
   "Goods/2026-27/0074/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -627216,7 +627189,7 @@
   },
   "Goods/2026-27/0075/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -627265,7 +627238,7 @@
   },
   "Goods/2026-27/0076/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -627369,7 +627342,7 @@
   },
   "Goods/2026-27/0077/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -627423,7 +627396,7 @@
   },
   "Goods/2026-27/0077/195": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -627591,7 +627564,7 @@
   },
   "Goods/2026-27/0082/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -627933,7 +627906,7 @@
   },
   "Goods/2026-27/0086/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -628102,7 +628075,7 @@
   },
   "Goods/2026-27/0090/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -628278,7 +628251,7 @@
   },
   "Goods/2026-27/0092/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -628389,7 +628362,7 @@
   },
   "Goods/2026-27/0093/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -628503,7 +628476,7 @@
   },
   "Goods/2026-27/0094/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -628681,7 +628654,7 @@
   },
   "Goods/2026-27/0095/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -628730,7 +628703,7 @@
   },
   "Goods/2026-27/0096/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -628838,7 +628811,7 @@
   },
   "Goods/2026-27/0097/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -628965,7 +628938,7 @@
   },
   "Goods/2026-27/0098/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -629076,7 +629049,7 @@
   },
   "Goods/2026-27/0099/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -629182,7 +629155,7 @@
   },
   "Goods/2026-27/0099/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -629295,7 +629268,7 @@
   },
   "Goods/2026-27/0100/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -629344,7 +629317,7 @@
   },
   "Goods/2026-27/0100/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -629468,7 +629441,7 @@
   },
   "Goods/2026-27/0101/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -629585,7 +629558,7 @@
   },
   "Goods/2026-27/0102/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -629689,7 +629662,7 @@
   },
   "Goods/2026-27/0103/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -630025,7 +629998,7 @@
   },
   "Goods/2026-27/0107/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -630076,7 +630049,7 @@
   },
   "Goods/2026-27/0108/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 3 days left"
     ],
@@ -630186,7 +630159,7 @@
   },
   "Goods/2026-27/0109/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -630595,7 +630568,7 @@
   },
   "Goods/2026-27/0112/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 4 days left"
     ],
@@ -630706,7 +630679,7 @@
   },
   "Goods/2026-27/0113/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -630872,7 +630845,7 @@
   },
   "Goods/2026-27/0115/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -631158,7 +631131,7 @@
   },
   "Goods/2026-27/0118/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -631554,7 +631527,7 @@
   },
   "Goods/2026-27/0120/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -631904,7 +631877,7 @@
   },
   "Goods/2026-27/0122/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -632073,7 +632046,7 @@
   },
   "Goods/2026-27/0123/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -632122,7 +632095,7 @@
   },
   "Goods/2026-27/0124/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -632233,7 +632206,7 @@
   },
   "Goods/2026-27/0124/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -632287,7 +632260,7 @@
   },
   "Goods/2026-27/0125/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -632458,7 +632431,7 @@
   },
   "Goods/2026-27/0126/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -632516,7 +632489,7 @@
   },
   "Goods/2026-27/0126/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -632569,7 +632542,7 @@
   },
   "Goods/2026-27/0126/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -632623,7 +632596,7 @@
   },
   "Goods/2026-27/0127/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -632674,7 +632647,7 @@
   },
   "Goods/2026-27/0127/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -632728,7 +632701,7 @@
   },
   "Goods/2026-27/0128/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -632898,7 +632871,7 @@
   },
   "Goods/2026-27/0131/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -633006,7 +632979,7 @@
   },
   "Goods/2026-27/0132/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -633166,7 +633139,7 @@
   },
   "Goods/2026-27/0133/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -633279,7 +633252,7 @@
   },
   "Goods/2026-27/0135/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -633490,7 +633463,7 @@
   },
   "Goods/2026-27/0138/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -633823,7 +633796,7 @@
   },
   "Goods/2026-27/0143/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -633874,7 +633847,7 @@
   },
   "Goods/2026-27/0143/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -634040,7 +634013,7 @@
   },
   "Goods/2026-27/0144/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -634269,7 +634242,7 @@
   },
   "Goods/2026-27/0146/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -634494,7 +634467,7 @@
   },
   "Goods/2026-27/0149/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -634607,7 +634580,7 @@
   },
   "Goods/2026-27/0151/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -634662,7 +634635,7 @@
   },
   "Goods/2026-27/0152/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -634831,7 +634804,7 @@
   },
   "Goods/2026-27/0153/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -635068,7 +635041,7 @@
   },
   "Goods/2026-27/0155/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -635176,7 +635149,7 @@
   },
   "Goods/2026-27/0155/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -635295,7 +635268,7 @@
   },
   "Goods/2026-27/0156/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -635408,7 +635381,7 @@
   },
   "Goods/2026-27/0157/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -635514,7 +635487,7 @@
   },
   "Goods/2026-27/0158/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -635736,7 +635709,7 @@
   },
   "Goods/2026-27/0161/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -636488,7 +636461,7 @@
   },
   "Goods/2026-27/0176/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -636544,7 +636517,7 @@
   },
   "Goods/2026-27/0178/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -636602,7 +636575,7 @@
   },
   "Goods/2026-27/0181/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -636714,7 +636687,7 @@
   },
   "Goods/2026-27/0183/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -636770,7 +636743,7 @@
   },
   "Goods/2026-27/0184/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -636828,7 +636801,7 @@
   },
   "Goods/2026-27/0184/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -636946,7 +636919,7 @@
   },
   "Goods/2026-27/0185/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -637108,7 +637081,7 @@
   },
   "Goods/2026-27/0188/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -637341,7 +637314,7 @@
   },
   "Goods/2026-27/0193/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -637397,7 +637370,7 @@
   },
   "Goods/2026-27/0193/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -637619,7 +637592,7 @@
   },
   "Goods/2026-27/0196/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -637732,7 +637705,7 @@
   },
   "Goods/2026-27/0197/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -637789,7 +637762,7 @@
   },
   "Goods/2026-27/0198/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -637847,7 +637820,7 @@
   },
   "Goods/2026-27/0199/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -637960,7 +637933,7 @@
   },
   "Goods/2026-27/0201/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -638014,7 +637987,7 @@
   },
   "Goods/2026-27/0203/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -638070,7 +638043,7 @@
   },
   "Goods/2026-27/0203/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 1 days left"
@@ -638128,7 +638101,7 @@
   },
   "Goods/2026-27/0204/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -638181,7 +638154,7 @@
   },
   "Goods/2026-27/0204/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -638237,7 +638210,7 @@
   },
   "Goods/2026-27/0205/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -638290,7 +638263,7 @@
   },
   "Goods/2026-27/0205/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -638343,7 +638316,7 @@
   },
   "Goods/2026-27/0206/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -638456,7 +638429,7 @@
   },
   "Goods/2026-27/0208/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -638509,7 +638482,7 @@
   },
   "Goods/2026-27/0210/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -638566,7 +638539,7 @@
   },
   "Goods/2026-27/0214/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -638620,7 +638593,7 @@
   },
   "Goods/2026-27/0215/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -638669,7 +638642,7 @@
   },
   "Goods/2026-27/0216/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -638775,7 +638748,7 @@
   },
   "Goods/2026-27/0217/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 3 days left"
     ],
@@ -638944,7 +638917,7 @@
   },
   "Goods/2026-27/0222/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -638997,7 +638970,7 @@
   },
   "Goods/2026-27/0223/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 3 days left"
@@ -639054,7 +639027,7 @@
   },
   "Goods/2026-27/0225/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -639270,7 +639243,7 @@
   },
   "Goods/2026-27/0235/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -639325,7 +639298,7 @@
   },
   "Goods/2026-27/0236/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -639380,7 +639353,7 @@
   },
   "Services/2026-27/0001/100024": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -639708,7 +639681,7 @@
   },
   "Services/2026-27/0001/4191": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -639817,7 +639790,7 @@
   },
   "Services/2026-27/0002/056": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -639870,7 +639843,7 @@
   },
   "Services/2026-27/0002/100041": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -640038,7 +640011,7 @@
   },
   "Services/2026-27/0002/114": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -640321,7 +640294,7 @@
   },
   "Services/2026-27/0003/019": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -640372,7 +640345,7 @@
   },
   "Services/2026-27/0003/056": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -640655,7 +640628,7 @@
   },
   "Services/2026-27/0003/227": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -640873,7 +640846,7 @@
   },
   "Services/2026-27/0004/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -640938,7 +640911,7 @@
   },
   "Services/2026-27/0004/200": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -641056,7 +641029,7 @@
   },
   "Services/2026-27/0004/4168": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -641110,7 +641083,7 @@
   },
   "Services/2026-27/0005/067": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -641166,7 +641139,7 @@
   },
   "Services/2026-27/0005/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -641229,7 +641202,7 @@
   },
   "Services/2026-27/0005/200": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -641339,7 +641312,7 @@
   },
   "Services/2026-27/0006/067": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -641395,7 +641368,7 @@
   },
   "Services/2026-27/0006/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -641516,7 +641489,7 @@
   },
   "Services/2026-27/0007/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -641579,7 +641552,7 @@
   },
   "Services/2026-27/0008/067": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -641635,7 +641608,7 @@
   },
   "Services/2026-27/0008/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -641871,7 +641844,7 @@
   },
   "Services/2026-27/0009/067": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -641927,7 +641900,7 @@
   },
   "Services/2026-27/0009/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -642160,7 +642133,7 @@
   },
   "Services/2026-27/0010/067": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -642216,7 +642189,7 @@
   },
   "Services/2026-27/0010/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -642339,7 +642312,7 @@
   },
   "Services/2026-27/0011/034": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -642508,7 +642481,7 @@
   },
   "Services/2026-27/0011/067": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -642559,7 +642532,7 @@
   },
   "Services/2026-27/0011/102": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -642670,7 +642643,7 @@
   },
   "Services/2026-27/0011/4039": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -642721,7 +642694,7 @@
   },
   "Services/2026-27/0012/034": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -642776,7 +642749,7 @@
   },
   "Services/2026-27/0012/4039": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -642939,7 +642912,7 @@
   },
   "Services/2026-27/0013/4039": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -643108,7 +643081,7 @@
   },
   "Services/2026-27/0014/4039": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -643324,7 +643297,7 @@
   },
   "Services/2026-27/0015/4039": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -643608,7 +643581,7 @@
   },
   "Services/2026-27/0016/4039": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -643777,7 +643750,7 @@
   },
   "Services/2026-27/0017/4039": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -644235,7 +644208,7 @@
   },
   "Services/2026-27/0019/201": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -644511,7 +644484,7 @@
   },
   "Services/2026-27/0020/201": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -645305,7 +645278,7 @@
   },
   "Services/2026-27/0023/201": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -645538,7 +645511,7 @@
   },
   "Services/2026-27/0024/201": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -645880,7 +645853,7 @@
   },
   "Services/2026-27/0025/201": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -646323,7 +646296,7 @@
   },
   "Services/2026-27/0027/052": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -646496,7 +646469,7 @@
   },
   "Services/2026-27/0027/201": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -646836,7 +646809,7 @@
   },
   "Services/2026-27/0029/007": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -646890,7 +646863,7 @@
   },
   "Services/2026-27/0029/045": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -646943,7 +646916,7 @@
   },
   "Services/2026-27/0029/052": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -647058,7 +647031,7 @@
   },
   "Services/2026-27/0030/045": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -647390,7 +647363,7 @@
   },
   "Services/2026-27/0032/160": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -647558,7 +647531,7 @@
   },
   "Services/2026-27/0033/160": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -647670,7 +647643,7 @@
   },
   "Services/2026-27/0034/045": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -647778,7 +647751,7 @@
   },
   "Services/2026-27/0035/160": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -647883,7 +647856,7 @@
   },
   "Services/2026-27/0036/160": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -648328,7 +648301,7 @@
   },
   "Services/2026-27/0039/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -648441,7 +648414,7 @@
   },
   "Services/2026-27/0041/070": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -649580,7 +649553,7 @@
   },
   "Services/2026-27/0047/040": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -649636,7 +649609,7 @@
   },
   "Services/2026-27/0047/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -649854,7 +649827,7 @@
   },
   "Services/2026-27/0048/040": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -650074,7 +650047,7 @@
   },
   "Services/2026-27/0049/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -650235,7 +650208,7 @@
   },
   "Services/2026-27/0050/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -650454,7 +650427,7 @@
   },
   "Services/2026-27/0051/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -650558,7 +650531,7 @@
   },
   "Services/2026-27/0052/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -650779,7 +650752,7 @@
   },
   "Services/2026-27/0053/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -650883,7 +650856,7 @@
   },
   "Services/2026-27/0054/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -650932,7 +650905,7 @@
   },
   "Services/2026-27/0054/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -651155,7 +651128,7 @@
   },
   "Services/2026-27/0055/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -651204,7 +651177,7 @@
   },
   "Services/2026-27/0055/202": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -651312,7 +651285,7 @@
   },
   "Services/2026-27/0056/025": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -651425,7 +651398,7 @@
   },
   "Services/2026-27/0056/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -651474,7 +651447,7 @@
   },
   "Services/2026-27/0056/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -651529,7 +651502,7 @@
   },
   "Services/2026-27/0056/202": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -651698,7 +651671,7 @@
   },
   "Services/2026-27/0057/202": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -651806,7 +651779,7 @@
   },
   "Services/2026-27/0058/025": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -651855,7 +651828,7 @@
   },
   "Services/2026-27/0058/202": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -651963,7 +651936,7 @@
   },
   "Services/2026-27/0059/025": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -652078,7 +652051,7 @@
   },
   "Services/2026-27/0059/202": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -652243,7 +652216,7 @@
   },
   "Services/2026-27/0062/206": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -652356,7 +652329,7 @@
   },
   "Services/2026-27/0063/206": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -652465,7 +652438,7 @@
   },
   "Services/2026-27/0065/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -652577,7 +652550,7 @@
   },
   "Services/2026-27/0066/206": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -652686,7 +652659,7 @@
   },
   "Services/2026-27/0068/043": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -652790,7 +652763,7 @@
   },
   "Services/2026-27/0069/043": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -652896,7 +652869,7 @@
   },
   "Services/2026-27/0071/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 4 days left"
@@ -652951,7 +652924,7 @@
   },
   "Services/2026-27/0072/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653004,7 +652977,7 @@
   },
   "Services/2026-27/0073/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 4 days left"
     ],
@@ -653116,7 +653089,7 @@
   },
   "Services/2026-27/0078/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -653324,7 +653297,7 @@
   },
   "Services/2026-27/0087/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653377,7 +653350,7 @@
   },
   "Services/2026-27/0088/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653548,7 +653521,7 @@
   },
   "Services/2026-27/0089/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -653821,7 +653794,7 @@
   },
   "Services/2026-27/0095/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -653874,7 +653847,7 @@
   },
   "Services/2026-27/0096/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -654093,7 +654066,7 @@
   },
   "Services/2026-27/0104/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -654142,7 +654115,7 @@
   },
   "Services/2026-27/0105/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -654647,7 +654620,7 @@
   },
   "Services/2026-27/0110/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -655317,7 +655290,7 @@
   },
   "Services/2026-27/0122/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -655427,7 +655400,7 @@
   },
   "Services/2026-27/0123/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -655709,7 +655682,7 @@
   },
   "Services/2026-27/0129/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -655817,7 +655790,7 @@
   },
   "Services/2026-27/0129/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -656043,7 +656016,7 @@
   },
   "Services/2026-27/0131/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -656097,7 +656070,7 @@
   },
   "Services/2026-27/0132/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -656201,7 +656174,7 @@
   },
   "Services/2026-27/0133/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 4 days left"
     ],
@@ -656254,7 +656227,7 @@
   },
   "Services/2026-27/0134/012": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -656879,7 +656852,7 @@
   },
   "Services/2026-27/0140/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -656992,7 +656965,7 @@
   },
   "Services/2026-27/0142/167": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -657163,7 +657136,7 @@
   },
   "Services/2026-27/0144/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -657278,7 +657251,7 @@
   },
   "Services/2026-27/0145/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -657607,7 +657580,7 @@
   },
   "Services/2026-27/0150/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -657720,7 +657693,7 @@
   },
   "Services/2026-27/0151/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -657833,7 +657806,7 @@
   },
   "Services/2026-27/0153/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -657887,7 +657860,7 @@
   },
   "Services/2026-27/0154/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -657995,7 +657968,7 @@
   },
   "Services/2026-27/0156/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -658267,7 +658240,7 @@
   },
   "Services/2026-27/0159/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -658373,7 +658346,7 @@
   },
   "Services/2026-27/0160/015": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -658482,7 +658455,7 @@
   },
   "Services/2026-27/0161/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -658591,7 +658564,7 @@
   },
   "Services/2026-27/0162/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -659322,7 +659295,7 @@
   },
   "Services/2026-27/0174/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -659377,7 +659350,7 @@
   },
   "Services/2026-27/0174/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -659486,7 +659459,7 @@
   },
   "Services/2026-27/0176/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 0 days left"
@@ -659544,7 +659517,7 @@
   },
   "Services/2026-27/0177/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -659997,7 +659970,7 @@
   },
   "Services/2026-27/0182/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 3 days left"
     ],
@@ -660050,7 +660023,7 @@
   },
   "Services/2026-27/0182/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 4 days left"
     ],
@@ -660160,7 +660133,7 @@
   },
   "Services/2026-27/0186/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -660211,7 +660184,7 @@
   },
   "Services/2026-27/0186/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -660265,7 +660238,7 @@
   },
   "Services/2026-27/0187/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 3 days left"
     ],
@@ -660320,7 +660293,7 @@
   },
   "Services/2026-27/0188/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -660542,7 +660515,7 @@
   },
   "Services/2026-27/0192/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -660596,7 +660569,7 @@
   },
   "Services/2026-27/0192/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -660709,7 +660682,7 @@
   },
   "Services/2026-27/0195/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -660763,7 +660736,7 @@
   },
   "Services/2026-27/0196/088": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 3 days left"
     ],
@@ -660926,7 +660899,7 @@
   },
   "Services/2026-27/0200/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 4 days left"
@@ -660983,7 +660956,7 @@
   },
   "Services/2026-27/0206/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -661034,7 +661007,7 @@
   },
   "Services/2026-27/0207/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -661088,7 +661061,7 @@
   },
   "Services/2026-27/0210/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 1 days left"
     ],
@@ -661144,7 +661117,7 @@
   },
   "Services/2026-27/0211/002": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -661193,7 +661166,7 @@
   },
   "Services/2026-27/0211/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -661305,7 +661278,7 @@
   },
   "Services/2026-27/0212/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed",
      "only 2 days left"
@@ -661363,7 +661336,7 @@
   },
   "Services/2026-27/0213/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 2 days left"
     ],
@@ -661419,7 +661392,7 @@
   },
   "Services/2026-27/0215/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 3 days left"
     ],
@@ -661474,7 +661447,7 @@
   },
   "Services/2026-27/0218/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "only 0 days left"
     ],
@@ -661528,7 +661501,7 @@
   },
   "Services/2026-27/0221/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -661579,7 +661552,7 @@
   },
   "Services/2026-27/0226/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "licence / OEM authorisation likely needed"
     ],
@@ -661635,7 +661608,7 @@
   },
   "Services/2026-27/0231/058": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "maybe",
@@ -661791,7 +661764,7 @@
   },
   "Services/2026-27/0236/018": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "worth_reading",
@@ -661963,7 +661936,7 @@
   },
   "Services/2026-27/0243/018": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [],
     "blockers_hi": [],
     "decision": "skip",
@@ -662012,7 +661985,7 @@
   },
   "Works/2026-27/0001/047": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -662068,7 +662041,7 @@
   },
   "Works/2026-27/0001/4177": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -662131,7 +662104,7 @@
   },
   "Works/2026-27/0002/4177": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -662928,7 +662901,7 @@
   },
   "Works/2026-27/0016/214": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -662992,7 +662965,7 @@
   },
   "Works/2026-27/0017/214": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -663104,7 +663077,7 @@
   },
   "Works/2026-27/0018/214": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -663216,7 +663189,7 @@
   },
   "Works/2026-27/0019/214": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -663328,7 +663301,7 @@
   },
   "Works/2026-27/0020/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -663384,7 +663357,7 @@
   },
   "Works/2026-27/0020/214": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -663503,7 +663476,7 @@
   },
   "Works/2026-27/0021/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -663559,7 +663532,7 @@
   },
   "Works/2026-27/0021/214": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -663688,7 +663661,7 @@
   },
   "Works/2026-27/0022/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -663744,7 +663717,7 @@
   },
   "Works/2026-27/0022/214": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -663873,7 +663846,7 @@
   },
   "Works/2026-27/0023/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -663929,7 +663902,7 @@
   },
   "Works/2026-27/0023/214": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -663982,7 +663955,7 @@
   },
   "Works/2026-27/0024/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -664094,7 +664067,7 @@
   },
   "Works/2026-27/0025/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -664292,7 +664265,7 @@
   },
   "Works/2026-27/0027/091": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -664416,7 +664389,7 @@
   },
   "Works/2026-27/0028/091": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -664540,7 +664513,7 @@
   },
   "Works/2026-27/0029/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -664664,7 +664637,7 @@
   },
   "Works/2026-27/0030/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -664788,7 +664761,7 @@
   },
   "Works/2026-27/0031/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -664906,7 +664879,7 @@
   },
   "Works/2026-27/0032/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -665090,7 +665063,7 @@
   },
   "Works/2026-27/0035/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed",
@@ -665527,7 +665500,7 @@
   },
   "Works/2026-27/0043/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -665775,7 +665748,7 @@
   },
   "Works/2026-27/0045/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 3 days left"
@@ -665952,7 +665925,7 @@
   },
   "Works/2026-27/0046/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 3 days left"
@@ -666121,7 +666094,7 @@
   },
   "Works/2026-27/0047/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -666231,7 +666204,7 @@
   },
   "Works/2026-27/0049/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -666401,7 +666374,7 @@
   },
   "Works/2026-27/0051/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed",
@@ -666760,7 +666733,7 @@
   },
   "Works/2026-27/0056/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -666816,7 +666789,7 @@
   },
   "Works/2026-27/0056/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -666869,7 +666842,7 @@
   },
   "Works/2026-27/0057/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -666925,7 +666898,7 @@
   },
   "Works/2026-27/0057/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -666978,7 +666951,7 @@
   },
   "Works/2026-27/0057/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667088,7 +667061,7 @@
   },
   "Works/2026-27/0058/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667198,7 +667171,7 @@
   },
   "Works/2026-27/0059/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667251,7 +667224,7 @@
   },
   "Works/2026-27/0060/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667304,7 +667277,7 @@
   },
   "Works/2026-27/0060/098": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667357,7 +667330,7 @@
   },
   "Works/2026-27/0060/206": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667410,7 +667383,7 @@
   },
   "Works/2026-27/0061/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667463,7 +667436,7 @@
   },
   "Works/2026-27/0062/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -667528,7 +667501,7 @@
   },
   "Works/2026-27/0062/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667638,7 +667611,7 @@
   },
   "Works/2026-27/0063/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667691,7 +667664,7 @@
   },
   "Works/2026-27/0064/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667744,7 +667717,7 @@
   },
   "Works/2026-27/0065/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -667800,7 +667773,7 @@
   },
   "Works/2026-27/0065/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667853,7 +667826,7 @@
   },
   "Works/2026-27/0066/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -667906,7 +667879,7 @@
   },
   "Works/2026-27/0067/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 0 days left"
@@ -667962,7 +667935,7 @@
   },
   "Works/2026-27/0067/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668015,7 +667988,7 @@
   },
   "Works/2026-27/0068/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668068,7 +668041,7 @@
   },
   "Works/2026-27/0068/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -668123,7 +668096,7 @@
   },
   "Works/2026-27/0069/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668176,7 +668149,7 @@
   },
   "Works/2026-27/0069/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -668231,7 +668204,7 @@
   },
   "Works/2026-27/0070/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -668288,7 +668261,7 @@
   },
   "Works/2026-27/0070/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668341,7 +668314,7 @@
   },
   "Works/2026-27/0071/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -668397,7 +668370,7 @@
   },
   "Works/2026-27/0071/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668450,7 +668423,7 @@
   },
   "Works/2026-27/0072/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -668506,7 +668479,7 @@
   },
   "Works/2026-27/0072/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668559,7 +668532,7 @@
   },
   "Works/2026-27/0073/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 2 days left"
@@ -668615,7 +668588,7 @@
   },
   "Works/2026-27/0073/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -668670,7 +668643,7 @@
   },
   "Works/2026-27/0074/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668723,7 +668696,7 @@
   },
   "Works/2026-27/0075/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668776,7 +668749,7 @@
   },
   "Works/2026-27/0076/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668829,7 +668802,7 @@
   },
   "Works/2026-27/0077/035": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668882,7 +668855,7 @@
   },
   "Works/2026-27/0077/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668935,7 +668908,7 @@
   },
   "Works/2026-27/0078/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -668988,7 +668961,7 @@
   },
   "Works/2026-27/0079/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669041,7 +669014,7 @@
   },
   "Works/2026-27/0080/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669094,7 +669067,7 @@
   },
   "Works/2026-27/0081/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669147,7 +669120,7 @@
   },
   "Works/2026-27/0082/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669200,7 +669173,7 @@
   },
   "Works/2026-27/0083/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669253,7 +669226,7 @@
   },
   "Works/2026-27/0084/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669306,7 +669279,7 @@
   },
   "Works/2026-27/0085/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669359,7 +669332,7 @@
   },
   "Works/2026-27/0086/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
@@ -669414,7 +669387,7 @@
   },
   "Works/2026-27/0087/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669467,7 +669440,7 @@
   },
   "Works/2026-27/0088/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669520,7 +669493,7 @@
   },
   "Works/2026-27/0089/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669573,7 +669546,7 @@
   },
   "Works/2026-27/0090/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669626,7 +669599,7 @@
   },
   "Works/2026-27/0091/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669679,7 +669652,7 @@
   },
   "Works/2026-27/0092/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669732,7 +669705,7 @@
   },
   "Works/2026-27/0093/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -669788,7 +669761,7 @@
   },
   "Works/2026-27/0094/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "only 1 days left"
@@ -669844,7 +669817,7 @@
   },
   "Works/2026-27/0097/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)"
     ],
@@ -669898,7 +669871,7 @@
   },
   "Works/2026-27/0098/064": {
    "analysis": {
-    "analysed_at": "2026-12-22T12:22",
+    "analysed_at": "2026-12-22T14:13",
     "blockers": [
      "works / labour contract (needs contractor registration or fleet)",
      "licence / OEM authorisation likely needed"
