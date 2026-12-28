@@ -1,11 +1,11 @@
 {
-"fetched_at": "2026-12-28T12:27",
+"fetched_at": "2026-12-28T12:51",
 "stats": {
 "pages": 13,
 "tabs": {
 "Latest Bids": {
-"rows": 468,
-"total": 468
+"rows": 465,
+"total": 465
 },
 "Latest Corrigendum": {
 "rows": 0,
@@ -17,7 +17,7 @@
 }
 },
 "complete": true,
-"rows": 1103,
+"rows": 1100,
 "requests": 0
 },
 "rows": [
@@ -1549,16 +1549,6 @@
 "category": "Goods",
 "published": "17-12-2026",
 "closing": "06-01-2027",
-"published_at": "SHPP"
-},
-{
-"title": "Procurement of Printing of Stationary and Other Items",
-"department": "Ayurved Department, Ajmer",
-"ubn": "Goods/2026-27/0030/007",
-"location": "Government Ayurveda Yoga and Naturopathy Integrated College Bharatpur",
-"category": "Goods",
-"published": "20-12-2026",
-"closing": "28-12-2026",
 "published_at": "SHPP"
 },
 {
@@ -7032,16 +7022,6 @@
 "published_at": "SHPP"
 },
 {
-"title": "Procurement of Logistics and Transportation Services",
-"department": "Ayurved Department, Ajmer",
-"ubn": "Services/2026-27/0037/007",
-"location": "Dy. Director Ayurved Deptt.District Hanumangarh",
-"category": "Services",
-"published": "24-12-2026",
-"closing": "28-12-2026",
-"published_at": "SHPP"
-},
-{
 "title": "Cancellation of Cleaning and Maintenance of Sewer Lines / Manholes at SMS Medical College and hostels, Jaipur",
 "department": "S.M.S. Medical College and Associated Group of Hospitals, Jaipur",
 "ubn": "Services/2026-27/0037/202",
@@ -7239,16 +7219,6 @@
 "category": "Services",
 "published": "28-09-2026",
 "closing": "06-10-2026",
-"published_at": "SHPP"
-},
-{
-"title": "Development in Saksham awc in Jalore",
-"department": "Integrated Child Development Services, Jaipur",
-"ubn": "Services/2026-27/0047/167",
-"location": "Deputy Director,Women and Child Development,Jalore",
-"category": "Services",
-"published": "15-12-2026",
-"closing": "28-12-2026",
 "published_at": "SHPP"
 },
 {
